@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDUzMjcn\"",
+  "dataAreaId": "glo",
+  "TaxPeriodId": "MES",
+  "FromDate": "2019-08-01T12:00:00Z",
+  "ToDate": "2019-08-31T12:00:00Z",
+  "NumberOfUnit": 1,
+  "TaxPaymentVersion": 0,
+  "TaxAuthorityId": "TGR",
+  "PeriodInterval": "Month",
+  "Description": "MENSUAL",
+  "PaymentTermId": ""
+}

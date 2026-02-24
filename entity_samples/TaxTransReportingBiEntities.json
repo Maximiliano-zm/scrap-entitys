@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzI5MTMyOTQzMSw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "IsTransactionReversal": "Unknown",
+  "IsOriginalDocumentCreditNote": "Unknown",
+  "TaxTrans": 5639081826,
+  "IsReversedOnSameDate": "Unknown",
+  "LedgerJournalType": "Daily",
+  "IsTaxTransCreditNote": "Unknown",
+  "VendTrans": 5637863076
+}

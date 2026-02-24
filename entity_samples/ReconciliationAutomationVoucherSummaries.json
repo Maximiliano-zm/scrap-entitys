@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "SubledgerReportingCurrencyAmount": 0,
+  "AgentExecutionCount": 0,
+  "MainAccountName": "BANCO DE CHILE VENTA DE USADOS",
+  "Voucher": "DCB-0218932",
+  "MainAccountId": "110001215",
+  "LedgerReportingCurrencyAmount": 0,
+  "Company": "glo",
+  "AccountingDate": "2024-02-01T12:00:00Z",
+  "AccountingCurrency": "CLP",
+  "FiscalCalendarPeriod": 5637148328,
+  "LedgerJournalId": "GLO-3396789",
+  "ReconciliationAutomationVoucherStatus": "Reconciled",
+  "ReconciliationModule": "Bank",
+  "ReconciliationAutomationExceptionCategory": "Unknown",
+  "IsCorrection": "No",
+  "LedgerAccountingCurrencyAmount": 62821497,
+  "SubledgerAccountingCurrencyAmount": 62821497,
+  "Ledger": 5637145326,
+  "ReportingCurrency": ""
+}

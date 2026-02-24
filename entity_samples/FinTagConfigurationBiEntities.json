@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzIwMzY5MDgxNTIsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Ordinal": 1,
+  "ValueType": "Text",
+  "BackingEntityTableId": 0,
+  "BackingEntityLabel": "",
+  "Active": "Yes",
+  "FinTagColumnName": "TAG01",
+  "BackingEntityFieldId": 0,
+  "TagName": "TAG1"
+}

@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzYn\"",
+  "JobId": "ADMINISTRATIVO DE FACTURACIÓN",
+  "MarketPriceSource": "",
+  "CompensationSurveyCompanyId": "",
+  "Description": "ADMINISTRATIVO DE FACTURACIÓN",
+  "AllowUnlimitedPositions": "Yes",
+  "JobDescription": "",
+  "JobFamilyId": "",
+  "MaximumNumberOfPositions": 2147483647,
+  "FullTimeEquivalent": 0,
+  "FunctionId": "",
+  "PaidHourly": "No",
+  "Effective": "2019-08-01T00:00:00Z",
+  "CompensationLevelId": "",
+  "MarketPriceLowThreshold": 0,
+  "TitleId": "ADMINISTRATIVO DE FACTURACIÓN",
+  "MarketPriceControlPoint": 0,
+  "JobTypeId": "",
+  "MarketPriceHighThreshold": 0,
+  "Expiration": "2154-12-31T00:00:00Z",
+  "CompensationReferenceJob": ""
+}

@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "InvoiceTableId": 4892,
+  "InvoiceRecId": 5637518918,
+  "DataArea": "glo",
+  "ReasonRefRecID": 5637358326,
+  "CorrectedInvoiceRecId": 5637507729,
+  "CustVendCorrectedInvoiceDate": "2022-04-29T12:00:00Z",
+  "TaxInvoiceOperation": "None"
+}

@@ -1,0 +1,22 @@
+{
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "CategoryGroupId": "ARTICULO",
+  "Active": "Yes",
+  "CategoryType": "Item",
+  "SysDataAreaId": "glo",
+  "SysRecVersion": 1819024803,
+  "TaxServiceCodeId_BR": "",
+  "TaxItemGroupId": "IMP",
+  "SetupEstimate": "No",
+  "Exempt_IN": "No",
+  "ProjCategoryEmplOption": "Never",
+  "PSAIndirectComponent": "No",
+  "Name": "ACCESORIOS",
+  "CategoryId": "ACCESORIOS",
+  "SetupSubscription": "No",
+  "TsAbsence": "No",
+  "PSACustPaymentRetention": "No",
+  "SysModifiedDateTime": "2019-07-09T16:53:23Z",
+  "SysRowVersionNumber": 0
+}

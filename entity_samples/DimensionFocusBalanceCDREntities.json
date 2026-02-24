@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzODI1MzEwMCc=\"",
+  "SourceKey": 5638253100,
+  "CreditReportingCurrencyAmount": 0,
+  "FocusLedgerDimensionValuesJson": "[{\"MAINACCOUNT\":\"304000131\"}]",
+  "CreditAccountingCurrencyAmount": -18755092,
+  "FocusLedgerDimension": 5637457284,
+  "FiscalCalendarPeriodType": "Operating",
+  "AccountingDate": "2021-03-31T12:00:00Z",
+  "IsSystemGeneratedUltimo": "No",
+  "DebitReportingCurrencyAmount": 0,
+  "PostingLayer": "Current",
+  "DebitAccountingCurrencyAmount": 18755092,
+  "Quantity": 0
+}

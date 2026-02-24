@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE2MzM4NSc=\"",
+  "LegalEntityId": "dat",
+  "ReferenceTableID": 12680,
+  "ExpenseFieldName": "23",
+  "Area": "Common",
+  "FieldName": "Txt2",
+  "VisibilityType": "Recommended",
+  "LabelName": "Propósito",
+  "LocalisedLabelName": "Propósito"
+}

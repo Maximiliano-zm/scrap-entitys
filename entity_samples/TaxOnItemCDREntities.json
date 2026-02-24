@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzE1NjY5MjQ0ODksNTYzNzE0NTMyOCc=\"",
+  "SourceKey": 5637145328,
+  "TaxationCodeTable_BR": 0,
+  "CustomsChargeAsExpensePercent_IN": 0,
+  "WithoutTaxCredit_BR": "No",
+  "TaxCode": "EXE_0",
+  "SysDataAreaId": "rar",
+  "LoadOnInventory_IN": "No",
+  "TaxExemptCode": "",
+  "LoadOnInventoryPercent_IN": 0,
+  "SysModifiedDateTime": "2023-02-10T02:39:35Z",
+  "TaxItemGroup": "EXE",
+  "SysCreatedDateTime": "2023-02-10T02:39:35Z",
+  "ExemptTax_BR": "No",
+  "AbatementPercent_IN": 0
+}

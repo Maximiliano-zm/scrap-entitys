@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzE3MzM0ODMwNjcsNTYzNzE0NDU3Njs5OTc0NjkyMyw1NjM3MTQ0NTc3Jw==\"",
+  "dataAreaId": "glo",
+  "PostingProfile": "CHCARTER",
+  "AccountCode": "GroupId",
+  "AccountOrGroupNumber": "CLI_NAC",
+  "InterestCode": "",
+  "SummaryMainAccountIdDisplayValue": "110005213",
+  "SettleAccountDisplayValue": "",
+  "Description": "CHEQUE CARTERA",
+  "CollectionLetterSequence": "",
+  "ExportSaleDisplayValue": "",
+  "HierarchyType": "AccountStructure",
+  "LiabilitiesForDiscountMainAccountIdDisplayValue": "",
+  "TaxTransferAccountDisplayValue": "",
+  "SalesTaxPrepaymentsMainAccountIdDisplayValue": "",
+  "FineAccountDisplayValue": "",
+  "HierarchyStatus": null,
+  "HierarchyName": "",
+  "EndorseMainAccountIdDisplayValue": "",
+  "FinancialInterestAccountDisplayValue": "",
+  "WriteOffMainAccountIdDisplayValue": ""
+}

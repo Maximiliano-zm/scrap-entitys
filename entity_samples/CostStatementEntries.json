@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "rar",
+  "CostStatementType": "Inventory",
+  "AccountingDate": "2019-07-31T12:00:00Z",
+  "LevelOneCostStatementLineCategoryName": "NetUsage",
+  "LevelTwoCostStatementLineCategoryName": "Disposed",
+  "LevelThreeCostStatementLineCategoryName": "None",
+  "OperationalSiteId": "RAR",
+  "CostResourceType": "Material",
+  "CostResourceId": "AD5070E50414S00-1",
+  "ProductConfigurationId": "",
+  "ProductColorId": "AZUL",
+  "ProductSizeId": "",
+  "ProductStyleId": "",
+  "CostResourceGroupId": "VEH",
+  "CostAmount": 17748031,
+  "Quantity": 1
+}

@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEwODQ1MDU4ODYsNTYzNzE0NDU3NjsxNjM0MTMwMjE5LDU2MzcxNDQ1NzY7MSw1NjM3MTY1NTAyOzAsMDswLDAn\"",
+  "dataAreaId": "glo",
+  "ProjectContractID": "OS-000001",
+  "AddressDescription": "GAMA LEASING OPERATIVO SPA",
+  "CurrencyCode": "CLP",
+  "ExchangeRate": 0,
+  "AddressCity": "13101",
+  "AddressLine2": "",
+  "AddressLine1": "AV. AMERICO VESPUCIO",
+  "CustomerAccount": "99525100-0",
+  "SourceDataID": "",
+  "PaymentTerms": "30D",
+  "CustomerReference": "",
+  "AddressZipCode": "8320000",
+  "Name": "CONTRATO BASE OTS",
+  "AddressCountryRegionId": "CHL",
+  "AddressState": "RM"
+}

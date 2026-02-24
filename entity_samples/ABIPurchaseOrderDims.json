@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzE1MzM1OTY1NCw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "PurchId": "799600",
+  "ServiceDate": "1900-01-01T12:00:00Z",
+  "PurchStatus": "Invoiced",
+  "OrderAccount": "76269056-K",
+  "PriceGroupId": "",
+  "DeviceId": "",
+  "DeliveryDate": "2019-08-06T12:00:00Z",
+  "DeliveryPostalAddress": 5637149843,
+  "Email": "rbernales@gmail.com",
+  "PurchName": "TOBERO SPA",
+  "ProjId": "",
+  "PurchPoolId": "",
+  "DeliveryType": "None"
+}

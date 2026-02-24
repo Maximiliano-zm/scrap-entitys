@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "gsf",
+  "IsSeparateTaxExemptBalanceInForms": "No",
+  "SalesTaxSpecification": "None",
+  "PrintTaxExemptNumberOnInvoice": "No",
+  "Totals": "First",
+  "InventoryDimensionsForPrintingInvoice": 0,
+  "PrintAmountInEuroCurrency": "No"
+}

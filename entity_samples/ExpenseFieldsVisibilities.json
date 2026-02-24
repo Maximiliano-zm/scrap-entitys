@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE2MzMyNic=\"",
+  "dataAreaId": "dat",
+  "LegalEntityId": "dat",
+  "TableName": "TrvEnhancedCarRentalData",
+  "FieldName": "CarRentalCheckOutDate",
+  "VisibilityType": "DoNotDisplay",
+  "Area": "CarRental"
+}

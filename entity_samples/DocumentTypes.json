@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "dat",
+  "ID": "Note",
+  "FileRemovalConfirmation": "No",
+  "DocuStructureType": "None",
+  "FilePlace": "Database",
+  "TypeGroup": "Note",
+  "Name": "",
+  "ActionClassName": "DocuActionNote",
+  "Site": "",
+  "Host": "",
+  "RemoveOption": "DocumentOnly",
+  "Parameters": null,
+  "FolderPath": ""
+}

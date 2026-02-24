@@ -1,0 +1,14 @@
+{
+  "FinancialDimension": "FLUJO_EFE",
+  "LegalEntityId": "",
+  "DimensionValue": "001",
+  "GroupDimension": "",
+  "IsSuspended": "No",
+  "IsBlockedForManualEntry": "No",
+  "IsTotal": "No",
+  "Description": "RECAUDACION CLIENTES",
+  "ActiveFrom": "1900-01-01T12:00:00Z",
+  "ActiveTo": "1900-01-01T12:00:00Z",
+  "Owner": "",
+  "IsBalancing_PSN": "No"
+}

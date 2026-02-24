@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzY2MjQyNzE1OCw1NjM3MTQ0NTc3Jw==\"",
+  "Ledger": 5637145326,
+  "PostingLayer": "Current",
+  "FiscalCalendarPeriod": 5637144652,
+  "AccountingEvent": 5637144577,
+  "Type": "SaleOrReturn",
+  "Status": "Transferred",
+  "SysModifiedDateTime": "2026-01-27T11:51:59Z",
+  "DocumentDate": "1900-01-01T12:00:00Z",
+  "VoucherDataAreaId": "GLO",
+  "SysRecVersion": 662427158,
+  "Voucher": "FSR-30000000",
+  "SourceKey": 5637144577,
+  "DocumentNumber": "",
+  "TransTxt": "VENTA BATERIA",
+  "SysCreatedTransactionId": 0,
+  "ReferenceIdentityTransferStatus": "Transferred",
+  "JournalNumber": "GLO-000000002",
+  "TransferId": 5637144577
+}

@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE1NTM2MjIyODYsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Key": 0,
+  "UpdateEndCollectionUsage": "No",
+  "DefaultCollectionPeriod": "Mensual",
+  "CollectionCloseUsageType": null,
+  "AutoCloseCollection": "Yes",
+  "ExcludeFromCreditMan": "No",
+  "AllowOpenJournals": "No",
+  "DefaultIndexGroupId": "",
+  "SkipUpdateFromPriceBase": "No"
+}

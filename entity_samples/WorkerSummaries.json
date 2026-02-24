@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PersonnelNumber": "10009824-5",
+  "ValidFrom": "2018-12-07T00:00:00Z",
+  "ValidTo": "2154-12-31T00:00:00Z",
+  "AnniversaryDateTime": "1900-01-01T00:00:00Z",
+  "WorksFromHome": "No",
+  "TitleId": "GERENTE GENERAL",
+  "OriginalHireDateTime": "1900-01-01T00:00:00Z",
+  "OfficeLocation": "",
+  "BuildingAddressId": "",
+  "SeniorityDate": "1900-01-01T00:00:00Z"
+}

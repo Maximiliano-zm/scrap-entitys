@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzI2OTIxMDg0Niw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "GroupId": "STOCK_TRA",
+  "CaseComment": "No",
+  "Name": "STOCK TRANSITO",
+  "SeverityExpiration": 1095,
+  "Severity": "Warning",
+  "DefaultNote": "STOCK TRANSITO",
+  "DisplayOnWeb": "No"
+}

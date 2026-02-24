@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "Name": "ContactPersonId",
+  "QuantityOfNumbers": 10,
+  "Description": "@SYS16201",
+  "ToAHigherNumber": "No",
+  "DataType": 5314,
+  "Continuous": "No",
+  "Reference": "@SYS14142",
+  "NumberSequenceArea": "General",
+  "TypeID": 0,
+  "PartitionKey": 5637144576,
+  "Manual": "No",
+  "Group": "No",
+  "ScopeType": 1,
+  "Lowest": 1,
+  "Highest": 999999,
+  "ID": 0,
+  "Sorting": 2,
+  "ToALowerNumber": "No"
+}

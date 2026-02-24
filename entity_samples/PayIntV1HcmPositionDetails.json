@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PositionId": "000004",
+  "ValidFrom": "2019-08-01T04:00:00Z",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "PositionTypeId": "",
+  "Description": "SUBGERENTE DE PLANIFICACION Y GESTION",
+  "DepartmentNumber": "00000009",
+  "JobId": "SUBGERENTE DE PLANIFICACION Y GESTION",
+  "JobFamilyId": "",
+  "FullTimeEquivalent": 0,
+  "TitleId": "SUBGERENTE DE PLANIFICACION Y GESTION",
+  "AvailableForAssignment": "1900-01-01T00:00:00Z",
+  "CompensationRegionId": ""
+}

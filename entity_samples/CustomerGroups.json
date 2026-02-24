@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "CustomerGroupId": "CLI_FI",
+  "ClearingPeriodPaymentTermName": "",
+  "CustomerAccountNumberSequence": "",
+  "DefaultDimensionDisplayValue": "",
+  "AccountingCurrencyExchangeRateType": "",
+  "IsSalesTaxIncludedInPrice": "No",
+  "Description": "CLIENTES FILIALES",
+  "WriteOffReason": "",
+  "ReportingCurrencyExchangeRateType": "",
+  "PaymentTermId": "",
+  "TaxGroupId": "",
+  "IsPublicSector_IT": "No"
+}

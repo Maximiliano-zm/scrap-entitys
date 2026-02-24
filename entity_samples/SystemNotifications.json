@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzODg1MDA3Nic=\"",
+  "RuleId": "NewFeatureAlert27\\01\\2026",
+  "Title": "59 features have been added",
+  "State": "Active",
+  "Message": "View the list of new features in the Feature management workspace.",
+  "SequenceId": 639051109736848300,
+  "Severity": "Informational",
+  "ReminderInterval": 0,
+  "ExpirationDateTime": "2026-02-26T11:42:53Z",
+  "Type": "Alert",
+  "SystemNotificationId": 5638850076
+}

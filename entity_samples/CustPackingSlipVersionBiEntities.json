@@ -1,0 +1,13 @@
+{
+  "CustPackingSlipJour": 5637144576,
+  "VersionDateTime": "2019-08-06T21:31:34Z",
+  "SysRecVersion": 1,
+  "LedgerVoucher": "REMR-1000000",
+  "Qty": 1,
+  "InternalPackingSlipId": "REM-000001.1",
+  "SourceKey": 5637144576,
+  "AccountingDate": "2019-08-06T12:00:00Z",
+  "Weight": 0,
+  "Volume": 0,
+  "ParmId": "GLO-006775"
+}

@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NjA3Nic=\"",
+  "SourceKey": 5637146076,
+  "AccountCategoryRef": 1,
+  "AccountType": "Blank",
+  "Closed": "No",
+  "Description": "Efectivo y equivalentes al efectivo",
+  "AccountCategoryDisplayOrder": 1,
+  "AccountCategory": "EEFEQ"
+}

@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEyNTM1MjU2NzUsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "DRMId": "DRM-000001",
+  "ItemId": "TAG",
+  "ProjInvoiceId": "",
+  "CustName": "NEY EDUARDO FAURÉ CAÑAS",
+  "ProjPeriodLine_PeriodFrom": "1900-01-01T12:00:00Z",
+  "DirectInvoice": "No",
+  "ProjGroupId": "TAG",
+  "ProjPeriodLine_PeriodId": "",
+  "WorkerResponsible_PersonnelNumber": "10860567-7",
+  "CustAccount": "10009824-5",
+  "Registration": "Yes",
+  "JournalNameId": "TAG",
+  "ProjPeriodLine_PeriodTo": "1900-01-01T12:00:00Z",
+  "JournalNum": "DINV-0013209",
+  "ProjProposalId": ""
+}

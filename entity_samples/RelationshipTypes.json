@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "ID": "ContactPerson",
+  "PartyAType": "Person",
+  "Description": "Contact",
+  "RelationshipBToA": "Has contact",
+  "PartyBType": "Organization",
+  "RelationshipAToB": "Contact for",
+  "SystemType": "ContactPerson",
+  "Symmetric": "No"
+}

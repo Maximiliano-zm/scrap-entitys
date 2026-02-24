@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "BudgetId": "PPT000001",
+  "LineNumber": 1,
+  "ProspectID": "",
+  "TransactionStatus": "Confirmado",
+  "CustName": "CONSORCIO EI-OSSA S.A.",
+  "ProjectID": "PRY000815",
+  "Deductible": 0,
+  "ProspectName": "",
+  "CustAccount": "76272866-4",
+  "BudgetTransactionType": "Presupuesto de proyecto",
+  "CreatedDate": "02-12-2014",
+  "ModifiedDate": "25-02-2015 00:57:07",
+  "BudgetName": "CONSORCIO EI-OSSA S.A.",
+  "Type": "SPOT",
+  "PrjContractID": "76272866-4",
+  "ResponsibleName": "5637144584"
+}

@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjszMjA5NzcxMjYsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "dat",
+  "LegalEntityId": "dat",
+  "SourceDocumentType": 0,
+  "TransferMode": "ScheduledBatch",
+  "NotificationGroup": "",
+  "SummarizeAccountingEntries": "Yes"
+}

@@ -1,0 +1,8 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "DeviceType": 2,
+  "ZoneType": "ButtonGrid",
+  "ZoneId": "WelcomeScreen1",
+  "ZoneName": "Welcome screen 1",
+  "LayoutType": "MPOSFull"
+}

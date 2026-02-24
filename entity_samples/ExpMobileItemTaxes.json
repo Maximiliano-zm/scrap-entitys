@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE0MjY5ODQ4MDYsNTYzNzE0NTMyNyc=\"",
+  "dataAreaId": "rar",
+  "ItemSalesTaxGroup": "EXE",
+  "ReportingType": "NotAssigned",
+  "DeferredVAT": "No",
+  "Source": "Manual",
+  "ReverseChargePercentage": 0,
+  "Company": "rar",
+  "AccruePayableServiceTaxAtInvoicing": "No",
+  "Description": "EXENTO",
+  "AccountingBasis": "CashBasis"
+}

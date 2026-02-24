@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcyMDk4MjY7NzM5NjA0MTAzLDU2Mzc0MTgzNDU7MCwwOzAsMDswLDA7ODc1OTE4NjYsNTYzNzcwNTA4Myc=\"",
+  "EntRecId": 5637144576,
+  "NotificationLine1": "Informe GLO-009051 'Visita Suc Antofagasta 03&04abri24' recibido para aprobación de CAROLINA CEPEDA DEL RIO",
+  "ExpNumber": "GLO-009051",
+  "EventType": "WorkItemAssigned",
+  "NotifiedEmailId": "nataly.vasquez@gamaleasing.cl",
+  "ReferenceDataAreaId": "glo",
+  "EventTimeStamp": "2024-04-05T10:47:15Z",
+  "NotificationType": "Approvals",
+  "DocumentType": "ExpenseReport",
+  "ExpTransNumber": "",
+  "MarkedRead": "No"
+}

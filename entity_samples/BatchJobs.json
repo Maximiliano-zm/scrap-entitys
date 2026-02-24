@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzM1NDQyMTA4MCw1NjM3MTQ0NTc2Jw==\"",
+  "BatchJobRecId": 5637144576,
+  "ExecutingBy": "Admin",
+  "OrigStartDateTime": "2026-02-24T07:44:55Z",
+  "Status": "Finished",
+  "StartDate": "2026-02-24T12:00:00Z",
+  "Recurrence": null,
+  "SaveJobToHistory": "Always",
+  "StartTime": 27895,
+  "Finishing": 0,
+  "CompanyAccounts": "dat",
+  "EndDateTime": "2021-07-12T21:35:25Z",
+  "PartitionKey": "initial",
+  "CanceledBy": "",
+  "RuntimeJob": false,
+  "StartDateTime": "2021-07-12T21:35:02Z",
+  "JobDescription": "Named user license count reports processing"
+}

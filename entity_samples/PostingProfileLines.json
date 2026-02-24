@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzY4MTA1NDQyOSw1NjM3MTQ0NTc2OzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "PostingProfile": "ANTICIPO",
+  "AccountCode": "GroupId",
+  "AccountGroupNumber": "PR_HON",
+  "Description": "ANTICIPO",
+  "HierarchyName": "",
+  "FineAccountDisplayValue": "",
+  "HierarchyType": "AccountStructure",
+  "OffsetAccountDisplayValue": "",
+  "TaxTransferAccountDisplayValue": "",
+  "HierarchyStatus": null,
+  "SalesTaxPrepaymentsAccountDisplayValue": "",
+  "ArrivalAccountDisplayValue": "",
+  "FinancialInterestAccountDisplayValue": "",
+  "SettleAccountDisplayValue": "",
+  "SummaryAccountDisplayValue": "304000117"
+}

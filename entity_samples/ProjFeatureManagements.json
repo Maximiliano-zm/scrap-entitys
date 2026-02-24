@@ -1,0 +1,16 @@
+{
+  "FeatureState_Name": "Dynamics.AX.Application.ExpenseManagementGlobalEnableFeature",
+  "CanDisable": "Yes",
+  "DisplayName": "Informes de gastos reinventados",
+  "EnableDate": "2026-01-27T12:00:00Z",
+  "Label": "@Expense:ExpenseManagementGlobalEnableFeatureLabel",
+  "Module": "TravelAndExpense",
+  "IsEnabledByDefault": "Yes",
+  "LifecycleStage": "OnByDefault",
+  "DeployedDate": "2019-07-24T12:00:00Z",
+  "EnabledByLifecycleDate": "2026-01-27T12:00:00Z",
+  "LearnMoreUrl": "https://aka.ms/ExpenseReimagined",
+  "Comment": "",
+  "Summary": "@Expense:ExpenseManagementGlobalEnableFeatureSummary",
+  "IsEnabled": "Yes"
+}

@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SequenceNumber": "000001",
+  "Module": "Project",
+  "AssociationType": "Company",
+  "Name": "Revisar presupuestos de proyecto",
+  "DataArea": "glo",
+  "DefaultConfiguration": "Yes",
+  "CategoryName": "Project",
+  "Type": "Definition",
+  "TemplateName": "PSAProjQuotationTemplate",
+  "DocumentTableName": "SalesQuotationTable"
+}

@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "InvoiceId": "GLO-00000001",
+  "ExpNumber": "GLO-000053",
+  "ExpTransNumber": "00000055",
+  "PaymentStatus": "NotStarted",
+  "PaymentVoucher": "",
+  "CheckNum": "",
+  "PaymentDate": "1900-01-01T12:00:00Z",
+  "SentDataToExternalDate": "1900-01-01T12:00:00Z"
+}

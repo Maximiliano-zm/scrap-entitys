@@ -1,0 +1,22 @@
+{
+  "dataAreaId": "glo",
+  "ItemNumber": "V02-028-N-PTSXV",
+  "CostingVersionId": "",
+  "PriceType": "Cost",
+  "FromDate": "2021-11-12T12:00:00Z",
+  "PriceSiteId": "GLO",
+  "ProductConfigurationId": "",
+  "ProductColorId": "",
+  "ProductSizeId": "",
+  "ProductStyleId": "",
+  "ProductVersionId": "",
+  "IsActive": "Yes",
+  "PriceCreatedDateTime": "2021-11-12T11:24:07Z",
+  "ProductUnitSymbol": "un",
+  "PriceChargesQuantity": 0,
+  "PriceQuantity": 1,
+  "Price": 267033,
+  "FixedPriceCharges": 0,
+  "CalculationNumber": "",
+  "IsPriceIncludingCharges": "No"
+}

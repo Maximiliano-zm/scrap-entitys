@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzE2MTE2MjI1MDcsNTYzNzE0NDU3Nic=\"",
+  "UserId": "Admin",
+  "ApplyPreOpsFilter": "Yes",
+  "UserPreferredTimeZone": "GMT_COORDINATEDUNIVERSALTIME",
+  "UserPreferredLanguage": "es",
+  "UserPreferredLegalEntity": "DAT",
+  "UserPreferredHelpLanguage": "en-us",
+  "UserNetworkAlias": "congroupadmin@gamaleasingcsp.onmicrosoft.com",
+  "CreatingWorker": 0,
+  "IsReimaginedUIEnabled": "Yes",
+  "UserPreferredLocale": "",
+  "UserName": "Admin",
+  "IsExpenseOCREnabled": "Yes",
+  "IsAbilityToItemizeRecurringExpensesQuicklyEnabled": "Yes",
+  "IsReImaginedPerDiemEnabled": "Yes",
+  "UserPreferredTimeZoneId": "UTC",
+  "WorkerDefaultTaxGroup": ""
+}

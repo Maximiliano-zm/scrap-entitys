@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE3NzI3NzIxMSw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "Key": 0,
+  "PurchaseTaxTolerance": 1,
+  "MergeInvoiceIdWithFolio": "Yes",
+  "RUTForCustAccountNumber": "Yes",
+  "RUTForVendAccountNumber": "Yes",
+  "TaxCodeNC": "",
+  "MonetaryCorrectionInvZeroFactor": "No",
+  "RUTForHcmWorkerPersonnelNum": "Yes",
+  "DaysToValidateNC": 0
+}

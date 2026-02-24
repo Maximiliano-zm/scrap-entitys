@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzQyMzM3NTUzNSw1NjM3Mjc0NTc2Jw==\"",
+  "UserID": "PV",
+  "DefaultPartition": true,
+  "AccountType": "ClaimsUser",
+  "UserInfo_language": "es",
+  "NetworkDomain": "https://sts.windows.net/congroup.cl",
+  "PartitionKey": "initial",
+  "PersonName": "EVELYN ANDREA ZABALA SALGADO",
+  "Alias": "pedro.villalon@congroup.cl",
+  "UserName": "PV|",
+  "Enabled": true,
+  "Helplanguage": "es"
+}

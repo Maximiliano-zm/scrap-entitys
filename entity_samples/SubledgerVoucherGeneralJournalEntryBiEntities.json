@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "RecordId": 5637144576,
+  "Voucher": "DGC-0000001",
+  "RecordVersion": 1,
+  "GeneralJournalEntry": 5637144576,
+  "TransferId": 0,
+  "SubledgerJournalEntry": 0,
+  "VoucherDataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "PartitionId": 5637144576,
+  "AccountingDate": "2019-07-31T12:00:00Z"
+}

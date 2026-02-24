@@ -1,0 +1,23 @@
+{
+  "TransactionNumber": "GLO-000001",
+  "PrimaryLedger": 5637145326,
+  "WorkflowStatus": "None",
+  "TransactionStatus": "Completed",
+  "SysCreatedBy": "felipe.castro",
+  "DocumentDate": "2026-02-11T12:00:00Z",
+  "SysModifiedBy": "felipe.castro",
+  "TransferSourceNumber": "",
+  "SysRecVersion": 1063537997,
+  "SourceKey": 5637144576,
+  "BudgetTransactionType": "OriginalBudget",
+  "InUseBy": "",
+  "BudgetModelId": "2026",
+  "IsOneTimeAmendment": "No",
+  "BudgetTransactionCode": 5637144576,
+  "BudgetSubModelId": "2026",
+  "BudgetModelType": "Heading",
+  "ReasonTableRef": 0,
+  "BudgetModelDataAreaId": "GLO",
+  "SysModifiedDateTime": "2026-02-11T17:36:12Z",
+  "CreatedOn": "2026-02-11T13:52:34Z"
+}

@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzE1MjkzNjQ2MDUsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Key": 0,
+  "DefaultClaimPreApproveNameId": "",
+  "DefaultClaimGroup": "",
+  "DefaultClaimPreConfirmNameId": "",
+  "DefaultClaimConfirmNameId": "",
+  "ClaimLedgerJournal": "",
+  "DefaultClaimSettlementNameId": "",
+  "DefaultClaimInvoiceNameId": "",
+  "ClaimPostingProfileInbound": "",
+  "ClaimLinePropertyId": "NO FACTURA",
+  "ClaimPostingProfileOutbound": ""
+}

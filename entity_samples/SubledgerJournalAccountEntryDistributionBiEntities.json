@@ -1,0 +1,12 @@
+{
+  "AccountingDistribution": 5637145328,
+  "SubledgerJournalAccountEntry": 5637144578,
+  "AccountingCurrencyAmount": 10000,
+  "ParentDistribution": 0,
+  "SysRecVersion": 1,
+  "ReportingCurrencyAmount": 0,
+  "SourceKey": 5637144576,
+  "SourceDocumentLine": 5637146827,
+  "CreatedOn": "2021-05-01T04:40:03Z",
+  "SysCreatedTransactionId": 0
+}

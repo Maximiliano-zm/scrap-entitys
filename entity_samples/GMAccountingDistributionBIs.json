@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEzNTYwODg1MjUsNTYzNzE0NDU3OCc=\"",
+  "Number": 1,
+  "ReferenceDistribution_Number": 0,
+  "MonetaryAmount": "ExtendedPrice",
+  "AccountingDate": "2019-08-06T12:00:00Z",
+  "SourceDocumentLineBI": 5637145330,
+  "TransactionCurrencyAmount": 32700,
+  "ReferenceRole": "None",
+  "TransactionCurrency": "CLP",
+  "AccountingLegalEntity_DataArea": "GLO",
+  "Type": "Original",
+  "AllocationFactor": 1,
+  "AccountingLegalEntity_PartyNumber": "000000002",
+  "AmountSource": "PrimaryAmount",
+  "SourceDocumentLine": 5637145330,
+  "LedgerDimensionDisplayValue": "120001020----",
+  "ParentDistribution_Number": 0
+}

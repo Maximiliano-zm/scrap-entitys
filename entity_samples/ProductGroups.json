@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzY3ODIyOTcwOSw1NjM3MTQ0NTc2OzAsMCc=\"",
+  "dataAreaId": "glo",
+  "GroupId": "ACC",
+  "DefaultForecastAllocationKeyId": "",
+  "GroupName": "ACCESORIOS",
+  "DefaultSalesSalesTaxItemGroupCode": "IMP",
+  "DefaultPurchaseSalesTaxItemGroupCode": "IMP",
+  "ShipmentPhysicalLoadTemplateId": "",
+  "RevRecMedianPriceMaximumTolerance": 0,
+  "RevRecMedianPrice": "No",
+  "RevRecDefaultRevenueRecognitionSchedule": "",
+  "RevRecExcludeFromCarveOut": "No",
+  "RevRecMedianPriceMinimumTolerance": 0,
+  "RevRecRevenueRecognitionEnabled": "No",
+  "RevRecRevenueType": "Essential",
+  "AMFixedAssetGroup": ""
+}

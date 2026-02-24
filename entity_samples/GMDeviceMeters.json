@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzY7MSw1NjM3MjE0OTE4OzEsNTYzNzE0NDU3Nic=\"",
+  "DeviceMasterId": "MG0000001",
+  "MeterId": "100000",
+  "RegistrationType": "RealUsage",
+  "TransDate": "2019-08-28T12:00:00Z",
+  "ValidFrom": "2014-01-01T12:00:00Z",
+  "IsPrimary": "Yes",
+  "GMCity": "",
+  "UsageQty": 50314,
+  "MeterDescription": "",
+  "ReferenceId": "OS-218332",
+  "OldMeterId": "",
+  "AssignmentDescription": "",
+  "ReferenceDataAreaId": "GLO",
+  "ReferenceType": "Case",
+  "ValidTo": "2154-12-31T12:00:00Z",
+  "Unit": "km"
+}

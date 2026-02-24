@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "gsf",
+  "CollectionRefType": "Contract",
+  "CollectionRefTransId": "LCF-001558800",
+  "ServicePlanUsageDueDate": "No",
+  "AMCollectionSchemeTable_Description": "",
+  "CollectionDate": "2019-05-31T12:00:00Z",
+  "AMCollectionSchemeTable_SchemeId": "",
+  "CurrencyCode": "CLF",
+  "CollectionRefId": "NCF-0000001",
+  "InvoicingRuleId": "",
+  "ServicePlanReferenceRecId": 0,
+  "DayCountConvention": "RuleActual_Actual",
+  "Type": "PaymentSchedule",
+  "ResidualAmount": 0.98,
+  "Balance": 435.47,
+  "CollectionPeriodId": "Mensual",
+  "StartDate": "2019-05-15T12:00:00Z",
+  "InterestRateGroupId": "INT_10",
+  "ServicePlanId": "",
+  "EndDate": "2023-05-15T12:00:00Z"
+}

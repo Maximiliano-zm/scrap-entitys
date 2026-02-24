@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzkxNjE1NDQyMiw1NjM3MTQ0NTc2OzkwOTY4OTc1MSw1NjM3MTQ3NTc2OzAsMDswLDAn\"",
+  "dataAreaId": "glo",
+  "CurrencyCode": "CLP",
+  "CustAccount": "84708300-K",
+  "ItemId": "908-SIN-N-SIN02",
+  "QuotationId": "COT-000291",
+  "WorkerSalesResponsible": 5637144768,
+  "WorkerSalesTaker": 5637144768,
+  "AMDeviceId": "",
+  "InventLocationId": "REP_MATRIZ",
+  "TransDate": "1900-01-01T12:00:00Z",
+  "DiscountIntervalID": 0,
+  "DataAreaId1": "glo",
+  "QtyOrdered": 1,
+  "LineDisc": 0,
+  "SalesPrice": 111000,
+  "LineAmount": 111000
+}

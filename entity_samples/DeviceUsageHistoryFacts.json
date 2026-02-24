@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzExOTM4Mjc5NzcsNTYzNzE0NDU3NjsxNTYzMzc3NjU0LDU2MzcxNDQ1NzY7MSw1NjM3MjE0OTE4OzAsMDsxLDU2MzcxNDk4MzUn\"",
+  "dataAreaId": "glo",
+  "DeviceMasterId": "MG0000001",
+  "MeterId": "100000",
+  "RegistrationType": "RealUsage",
+  "TransDate": "2019-08-28T12:00:00Z",
+  "ItemId": "BR0000000000000-1",
+  "DeviceId": "BGST20",
+  "RegistrationType_Label": "RealUsage",
+  "ReferenceType_Label": "",
+  "UsageQty": 50314,
+  "ReferenceId": "OS-218332",
+  "DeviceUsageRecId": 5637214918,
+  "UsageUnit": "km",
+  "DefaultDimension": 0,
+  "ReferenceDataAreaId": "GLO",
+  "ReferenceType": "Case"
+}

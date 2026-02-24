@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzY0NDk3NDcxLDU2MzcxNDUzMjY7MCwwJw==\"",
+  "dataAreaId": "GLO",
+  "DocumentId": "e3023377-9f44-4443-b31b-24be79b33e54",
+  "FileContents": null,
+  "FileType": "",
+  "Name": "CARGAR REPUESTOS",
+  "TypeId": "Nota",
+  "Restriction": "Internal",
+  "RefTableId": 15814,
+  "StorageProviderId": "None",
+  "Notes": "CARGAR Y CONSUMIR PLUMILLAS DESDE BODEGA MATRIZ.",
+  "RefCompanyId": "glo",
+  "RefRecId": 5637145326,
+  "FileName": "",
+  "DefaultAttachment": "No"
+}

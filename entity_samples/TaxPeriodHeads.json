@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "TaxPeriodId": "MES",
+  "Duration": 1,
+  "TaxAuthority": "TGR",
+  "Name": "MENSUAL",
+  "DurationUnit": "Month",
+  "PaymentTerms": "",
+  "IncludeZeroLines_IT": "No",
+  "ReportInTaxCurrency_IT": "No",
+  "AttachReportToSalesTaxBookStatus_IT": "No",
+  "IncludeReverseTrans_IT": "No"
+}

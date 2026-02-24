@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTY1MjU2NDA5MjsxLDM2MTswLDA7MSwxNTM5Myc=\"",
+  "SecurityRoleIdentifier": "018BA5A2-13C8-4436-B2EA-6493E0E515FA",
+  "SecurityDutyIdentifier": "",
+  "SecurityDutyName": "",
+  "SecurityPrivilegeIdentifier": "7E0B48D8-8880-450B-BC5C-31DA40E1A2F1",
+  "SecurityPrivilegeName": "GM Mantener grupos de uso de dispositivo",
+  "SecurityPrivilege": 15393,
+  "SecurityRoleName": "GM Corregir Uso"
+}

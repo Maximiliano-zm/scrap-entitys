@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzIwMjg1OTk0ODIsNTYzNzE0NDU3Njs1NzI2OTYwOSw1NjM3MTQ0NTc2OzEsNTYzNzE0NDU3NjswLDAn\"",
+  "ProductCategoryHierarchyName": "CATEGORIAS DE COMPRAS",
+  "CategoryName": "CATEGORIA DE COMPRA",
+  "DefaultProjectGlobalCategoryId": "",
+  "IsCategoryInheritingParentProductAttributes": "No",
+  "CategoryCode": "CATEGORIA DE COMPRA",
+  "CategoryDescription": "",
+  "CategoryKeywords": "",
+  "CategoryRecordId": 5637144576,
+  "ExternalId": "00000000-0000-0000-0000-000000000000",
+  "ParentProductCategoryCode": "",
+  "PKWiUCode": "",
+  "ParentProductCategoryName": "",
+  "FriendlyCategoryName": "CATEGORIA DE COMPRA",
+  "ParentProductCategoryHierarchyName": "",
+  "IsTangibleProduct": "No",
+  "ProjectCategoryName": "",
+  "IsCategoryInheritingParentCategoryAttributes": "No",
+  "ProductTemplateIdWornReman": "",
+  "AMProductTemplateId": "",
+  "ProductTemplateIdRemanRefund": ""
+}

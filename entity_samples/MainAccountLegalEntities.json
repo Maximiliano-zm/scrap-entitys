@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NTMyNjsxLDU2MzcxNTgwNzYn\"",
+  "MainAccountId": "304002111",
+  "ChartOfAccounts": "COMPARTIDO",
+  "LegalEntityId": "GLO",
+  "ActiveTo": "1900-01-01T12:00:00Z",
+  "ActiveFrom": "1900-01-01T12:00:00Z",
+  "IsExempt": "No",
+  "IsSuspended": "No",
+  "ValidateSalesTax": "Optional",
+  "SalesTaxGroup": "",
+  "DoNotAllowManualEntry": "No",
+  "ExchangeAdjustmentRateType": "",
+  "TaxTableLegalEntity": "",
+  "AutoAllocate": "No",
+  "ItemSalesTaxGroup": "",
+  "SalesTaxCode": "",
+  "FixedDimensionsDisplayValue": "",
+  "SalesTaxDirection": "None",
+  "ItemSalesTaxGroupHeadingLegalEntity": "",
+  "DefaultDimensionDisplayValue": "",
+  "ReportingExchangeAdjustmentRateType": ""
+}

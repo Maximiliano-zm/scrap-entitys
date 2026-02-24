@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "DeviceMasterId": "MG0000010",
+  "MeterId": "100009",
+  "RegistrationType": "RealUsage",
+  "TransDate": "2015-03-23T12:00:00Z",
+  "UsageQty": 161615,
+  "ReferenceType": "None",
+  "ReferenceId": "PS-0128767",
+  "MeasuredBy": "",
+  "MeasuredOn": "1900-01-01T00:00:00Z",
+  "UsageUnit": "km",
+  "ReferenceDataAreaId": "GLO"
+}

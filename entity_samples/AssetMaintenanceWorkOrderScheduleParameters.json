@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "ReqPlanIdSched": "",
+  "WorkOrderPriority": 5,
+  "PreferredWorker": 20,
+  "DefaultScheduledStartDate": "ExpectedStartDateFromHeader",
+  "MaintenanceAssetLocation": 100,
+  "ResponsibleWorkerGroup": 10,
+  "WorkOrderStartDate": 10,
+  "WorkOrderCriticality": 2,
+  "ResponsibleWorker": 20,
+  "TimeFenceSchedule": 30,
+  "WorkerStartDate": 10,
+  "PreferredWorkerGroup": 10
+}

@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NTMyNic=\"",
+  "AppletID": "Microsoft.Dynamics.Platform.Integration.Office.WordDesignerApplet",
+  "DependentOn": "",
+  "RelativeUrl": "/OfficeApps/Applets/WordTemplateDesigner/Word.html",
+  "Name": "@ApplicationPlatform:OfficeAppTemplateDesignerAppletName",
+  "SupportedApplications": 2,
+  "RequiredAppVersion": "1.0.0.0",
+  "Description": "@ApplicationPlatform:OfficeAppTemplateDesignerAppletDescription"
+}

@@ -1,0 +1,12 @@
+{
+  "dataAreaId": "glo",
+  "InventTransId": "GLO-000029",
+  "ItemInventDimId": "AllBlank",
+  "RecordId": 5637144604,
+  "IsExcludedFromInventoryValue": "No",
+  "ReferenceId": "DINV-0000002",
+  "ItemId": "M100-P5M-N-CIB91",
+  "Party": 0,
+  "CompanyCode": "glo",
+  "ReferenceCategory": "InventTransaction"
+}

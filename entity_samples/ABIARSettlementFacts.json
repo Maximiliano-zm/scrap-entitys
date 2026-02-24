@@ -1,0 +1,10 @@
+{
+  "DataAreaId1": "glo",
+  "InvoiceDate": "2022-06-22T12:00:00Z",
+  "InvoiceAccount": "76283523-1",
+  "OrderAccount": "76283523-1",
+  "SettledAmount": 0,
+  "dataAreaId": "glo",
+  "InvoiceAmount": 322,
+  "LastSettledDate": "1900-01-01T12:00:00Z"
+}

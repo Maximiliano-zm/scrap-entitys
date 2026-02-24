@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "AgreementId": "MEDIO",
+  "ServiceRequestResponseHours": 0,
+  "ServiceRequestResponseDays": 1,
+  "ServiceRequestResponseMinutes": 0,
+  "AgreementDescription": "RESOLUCIÓN MEDIA",
+  "IsAgreementSuspended": "No",
+  "AgreementWorkCalendarId": "LEASING"
+}

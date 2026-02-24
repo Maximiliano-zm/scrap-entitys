@@ -1,0 +1,22 @@
+{
+  "dataAreaId": "glo",
+  "ItemNumber": "100-5PM-N-JGPT6",
+  "ProductColorId": "",
+  "ProductConfigurationId": "",
+  "ProductSizeId": "",
+  "ProductStyleId": "",
+  "ProductVersionId": "",
+  "InventorySiteId": "GLO",
+  "InventoryWarehouseId": "REP_CALAMA",
+  "InventoryStatusId": "",
+  "AvailableOnHandQuantity": 0,
+  "ReservedOnHandQuantity": 0,
+  "AvailableOrderedQuantity": 0,
+  "ProductName": "JUEGO PLUMILLAS DELANTERA VW TRANSPORTER T6",
+  "ReservedOrderedQuantity": 0,
+  "OnHandQuantity": 0,
+  "AreWarehouseManagementProcessesUsed": "No",
+  "OrderedQuantity": 0,
+  "OnOrderQuantity": 1,
+  "TotalAvailableQuantity": -1
+}

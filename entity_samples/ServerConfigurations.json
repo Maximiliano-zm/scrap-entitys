@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE2MjU3Nic=\"",
+  "AOSInstanceName": "SF:AOS3",
+  "LoadBalancer": "No",
+  "ClusterName": "Non Load Balanced AOS Instances",
+  "MaxConcurrentSessions": 2000,
+  "ServerGUID": "00000000-0000-0000-0000-000000000000",
+  "TimeAlive": 0,
+  "isRoleIdle": "No",
+  "AzureDeploymentId": "",
+  "IsBatchServer": "Yes"
+}

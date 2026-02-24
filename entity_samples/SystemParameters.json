@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzE3MDczOTExNjUsNTYzNzE0NDU3Nic=\"",
+  "ID": 0,
+  "ChartOfAccountsDelimiter": "Hyphen",
+  "Increment": 1,
+  "ThaiSoftwareSequenceNumber": "",
+  "SystemLanguage": "es",
+  "MaximumRowsOfSSRSReports": 0,
+  "SystemExchangeRateTypeId": "Observado",
+  "SystemCurrencyCode": "CLP"
+}

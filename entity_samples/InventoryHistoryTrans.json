@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "rar",
+  "ItemId": "NISSAN",
+  "LineNumber": 1,
+  "SerialNumber": "FPJD66",
+  "CostAmountPhysical": -4248750,
+  "StatusReceipt": "None",
+  "InventColorId": "",
+  "Number": "DVU_000003",
+  "PdsCWUnitId": "",
+  "AMDeviceModelId": "TERRANO 4X2",
+  "wMSLocationId": "A0",
+  "InventLocationId": "Scl_Ppal",
+  "Type": "Transacción",
+  "CostAmountPosted": -4248750,
+  "CostAmountAdjusted": 0,
+  "InventQty": -1,
+  "InventSiteId": "GVU",
+  "StatusIssue": "Sold",
+  "PdsCWQty": -4248750
+}

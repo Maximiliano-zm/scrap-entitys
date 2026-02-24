@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE1MjA3Nic=\"",
+  "Type": "Phone",
+  "Description": "",
+  "Locator": "+56227574443",
+  "DataArea": "GSF",
+  "IsMobilePhone": "No",
+  "CountryRegionCode": "",
+  "Purpose": "Business",
+  "LocatorExtension": "",
+  "LocationId": "000001102",
+  "IsPrimary": "No",
+  "IsPrivate": "No"
+}

@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NjA3Nic=\"",
+  "DirPartyTable_FK_PartyNumber": "000000003",
+  "LogisticsLocation_FK_LocationId": "000000003",
+  "LogisticsLocationRole_FK_Name": "Invoice",
+  "SkipUpdateLocationRoles": "No"
+}

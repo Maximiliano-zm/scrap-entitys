@@ -1,0 +1,8 @@
+{
+  "@odata.etag": "W/\"JzQ5Nzg1OTU5Niw1NjM3MTQ0NTc2Jw==\"",
+  "Key": 0,
+  "ValidateZipCode": "No",
+  "DisableCountyValidation": "No",
+  "ValidateDistrict": "No",
+  "ValidateCity": "Yes"
+}

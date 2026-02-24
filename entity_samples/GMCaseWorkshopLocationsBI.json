@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEyNjYyOTk0NDksNTYzNzE0NTMyNic=\"",
+  "dataAreaId": "glo",
+  "LocationId": "12567904_A",
+  "PostalAddress_ValidFrom": "1900-01-01T00:00:00Z",
+  "CalendarId": "TALLER",
+  "WorkerResponsible_PersonnelNumber": "11595782-1",
+  "PlanningColors": null,
+  "ReservationThreshold": 0,
+  "BPLLocationTable_LocationId": "",
+  "DirPartyTable1_PartyNumber": "",
+  "DirPerson_FK_PartyNumber": "000000758",
+  "Name": "TALLER ALEJANDRA CASTRO TAL TAL",
+  "Location_LocationId": "",
+  "TimeslotLength": 0
+}

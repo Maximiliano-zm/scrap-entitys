@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzE1ODczNTM3OTcsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "ActiveTo": "1900-01-01T12:00:00Z",
+  "ActiveFrom": "1900-01-01T12:00:00Z",
+  "IsSuspended": "Yes",
+  "HashKey": "d2e464ce-9598-4a2c-a9de-98133e5a2857",
+  "BackingRecordDataAreaId": "",
+  "DisplayValue": "GLO-GAF-ADFI",
+  "SysCreatedDateTime": "2019-07-24T16:22:51Z",
+  "IsDeleted": "Yes",
+  "CachedInvariantName": "",
+  "CachedDisplayValue": "",
+  "GroupDimension": "",
+  "IsTotal": "No",
+  "PendingSuccessfulDeleteValidation": "No",
+  "CachedName": "",
+  "IsBlockedForManualEntry": "No",
+  "SysModifiedDateTime": "2019-08-06T12:34:13Z",
+  "Owner": 0,
+  "IsBalancing_PSN": "No"
+}

@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU4Mic=\"",
+  "dataAreaId": "glo",
+  "LineNum": 1,
+  "InputType": "RESPECTO A LA INSPECCION LLEGADA",
+  "ToValue": 0,
+  "CheckFail": "No",
+  "InputValue": "DETALLES",
+  "CheckPass": "Yes",
+  "FromValue": 0,
+  "CheckObservation": "No"
+}

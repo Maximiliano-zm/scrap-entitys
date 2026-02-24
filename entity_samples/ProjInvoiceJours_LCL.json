@@ -1,0 +1,12 @@
+{
+  "dataAreaId": "glo",
+  "ProjInvoiceId": "EDP-33-000117882",
+  "InvoiceDate": "2019-08-18T12:00:00Z",
+  "InvoiceAccount": "14118710-4",
+  "VoidedFolioNum": 0,
+  "VoidedLegalCodeId": "",
+  "Folio": 117882,
+  "SalesTypeId": "33",
+  "VoidedInvoiceDate": "1900-01-01T12:00:00Z",
+  "LegalCodeId": "33"
+}

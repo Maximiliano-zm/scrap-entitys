@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzExMTM4NjYxMDIsNTYzNzE0NTMyNic=\"",
+  "DimensionName": "CENTRO_COSTO",
+  "ReportColumnName": "CCO",
+  "CopyValuesOnCreate": "No",
+  "GiveDerivedDimensionsPrecedence": "No",
+  "UseValuesFrom": "< Dimensión personalizada >",
+  "DimensionValueMask": "",
+  "BalancingDimension_PSN": 0,
+  "IsBalancing_PSN": "No"
+}

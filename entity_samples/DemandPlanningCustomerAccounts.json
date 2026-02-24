@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"Jzg0MTMwMDE0Miw1NjM3MTQ0NTc2OzEyOTY4MDgwMjcsNTYzNzE0NTMyNjsxMzIzMDYyMDkzLDU2MzcxNDQ1NzYn\"",
+  "CustomerAccount": "76238714-K",
+  "CustomerDataAreaId": "glo",
+  "NameAlias": "GAMA SERVICIOS FINAN",
+  "PartyType": "LegalEntity",
+  "AddressCity": "13124",
+  "PartyNumber": "000000001",
+  "FullPrimaryAddress": "AMÉRICO VESPUCIO NORTE EXPRESS\n1300 PUDAHUEL, \nREGIÓN METROPOLITANA DE SANTIAGO, %1",
+  "AddressValidTo": "2154-12-31T23:59:59Z",
+  "AddressCounty": "131",
+  "AddressZipCode": "",
+  "Name": "GAMA SERVICIOS FINANCIEROS S.A.",
+  "AddressStreet": "AMÉRICO VESPUCIO NORTE EXPRESS",
+  "CustomerGroupId": "CLI_FI",
+  "AddressCountryRegionId": "CHL",
+  "SalesCurrencyCode": "CLP",
+  "AddressState": "RM",
+  "SalesSegmentId": "SERVICIOS",
+  "AddressValidFrom": "2019-08-03T16:45:32Z"
+}

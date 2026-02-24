@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzY7MCwwOzAsMDswLDAn\"",
+  "UnitSymbol": "1/2 cu. in",
+  "IsFixedUnitSymbolAssigned": "No",
+  "SystemOfUnits": "US",
+  "IsSystemUnit": "No",
+  "FixedUnitSymbolAssignment": "Pieces",
+  "UnitClass": "DryVolume",
+  "UnitDescription": "1/2 cubic inch",
+  "IsBaseUnit": "No",
+  "DecimalPrecision": 0,
+  "NationalCode": ""
+}

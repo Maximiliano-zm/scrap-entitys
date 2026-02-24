@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "GMCaseTypeMaintenancePlan_TypeMaintenancePlanId": "PM-00000001",
+  "GMCaseKilometersMaintenance_GMDeviceUsageQty": 5000,
+  "LineNumber": 1,
+  "ItemId": "905-M01-N-00001",
+  "Description": "Aceite",
+  "ProjCategoryId": "LUBRICANTES",
+  "GMCaseTypeMaintenancePlan_DeviceGroupId": "CAMIONETA",
+  "Activity": "R",
+  "GMCaseTypeMaintenancePlan_DriveTrainId": "4X4",
+  "GMCaseTypeMaintenancePlan_GMUseType": "SevereF"
+}

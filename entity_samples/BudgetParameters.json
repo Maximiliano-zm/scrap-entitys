@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "dat",
+  "UseRulesForBudgetTransfers": "No",
+  "DoCompleteRegisterEntriesOnTransferFromFixedAssets": "No",
+  "TimePeriodForBudgetBalances": "FiscalPeriod",
+  "DoCompleteRegisterEntriesOnTransferFromProject": "No",
+  "DoCompleteRegisterEntriesOnTransferFromSupplyForecast": "No",
+  "UseFrenchPublicSectorAccountingRules": "No",
+  "DoCompleteRegisterEntriesOnTransferFromFixedAssetsRU": "No",
+  "AllocationKey": "",
+  "DoCompleteRegisterEntriesOnTransferFromDemandForecast": "No",
+  "DeriveAccountStructureFromCombination": "No",
+  "UseGeneralBudgetReservationPublicSectorAccountingRules": "No",
+  "CheckRevenueBudgetForZeroBudgetBalances": "None",
+  "BudgetJournal": ""
+}

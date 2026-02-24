@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzYn\"",
+  "JobId": "ADMINISTRATIVO DE FACTURACIÓN",
+  "MaximumNumberOfPositions": 2147483647,
+  "JobDescription": "",
+  "TitleId": "ADMINISTRATIVO DE FACTURACIÓN",
+  "JobTypeId": "",
+  "ValidTo": "2154-12-31T00:00:00Z",
+  "JobFunctionId": "",
+  "Description": "ADMINISTRATIVO DE FACTURACIÓN",
+  "AllowUnlimitedPositions": "Yes",
+  "DefaultFullTimeEquivalency": 0,
+  "ValidFrom": "2019-08-01T00:00:00Z"
+}

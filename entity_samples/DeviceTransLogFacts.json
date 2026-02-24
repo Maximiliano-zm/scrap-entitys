@@ -1,0 +1,23 @@
+{
+  "dataAreaId": "glo",
+  "DeviceId": "CJKW59",
+  "ItemId": "BR0000000000000-1",
+  "LifecycleId": "",
+  "LogCategory": "Service",
+  "LogType": "CasePartReplacement",
+  "MajorStatus": "None",
+  "NextLogCategory": "None",
+  "NextLogType": "None",
+  "NextMajorStatus": "None",
+  "NextPurchStatus": "None",
+  "NextSalesStatus": "None",
+  "Vendor": "",
+  "PurchStatus": "None",
+  "Customer": "",
+  "SalesStatus": "None",
+  "TransLogDate": "2019-08-04T12:00:00Z",
+  "DataAreaId1": "glo",
+  "Warehouse": "",
+  "CurrentProcessingTime": 0,
+  "TransProcessingTime": 0
+}

@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxODEwNzM2NjcsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "ProjectContractId": "OS-000001",
+  "Priority": 1,
+  "ProjectId": "",
+  "ActivityNumber": "",
+  "TransactionType": "All",
+  "CategoryId": "",
+  "CategoryGroupId": "",
+  "ItemId": "",
+  "EndDate": "1900-01-01T12:00:00Z",
+  "StartDate": "1900-01-01T12:00:00Z",
+  "ResourceId": "",
+  "FundingSourceId": "GAMA LEASING OPERA",
+  "AllocateRounding": "Yes",
+  "AllocationPercentage": 100
+}

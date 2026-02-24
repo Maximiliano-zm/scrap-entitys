@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzIzMzQ4MTU5MSw1NjM3MTQ2ODI2OzE4MDkwOTE4MTgsNTYzNzE0NjgyNic=\"",
+  "RequisitionNumber": "000042",
+  "DefaultAccountingDate": "2022-07-26T12:00:00Z",
+  "RequisitionPurpose": "Consumption",
+  "DefaultBusinessJustificationDetails": "Zapatos",
+  "DefaultRequestedDate": "2022-07-26T12:00:00Z",
+  "RequisitionName": "Zapatos",
+  "PreparerPersonnelNumber": "17773398-9",
+  "DefaultBusinessJustificationCode": "ARTÍCULOS",
+  "ProjectBuyingLegalEntityId": "",
+  "RequisitionStatus": "Closed",
+  "IsPurchaseRequisitionOnHold": "No",
+  "DefaultProjectId": "",
+  "OnHoldExplanation": ""
+}

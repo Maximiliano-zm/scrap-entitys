@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzE1NjMzNzc2NTQsNTYzNzE0NDU3Nic=\"",
+  "DeviceMasterId": "MG0000001",
+  "MeterId": "100000",
+  "UsageUnit": "km",
+  "ReferenceDataAreaId": "glo",
+  "RegistrationType": "RealUsage",
+  "ReferenceType": "Case",
+  "TransDate": "2020-02-21T12:00:00Z",
+  "ReferenceId": "OS-218332",
+  "UsageQty": 50314
+}

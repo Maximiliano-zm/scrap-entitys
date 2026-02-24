@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzY3ODIyOTcwOSw1NjM3MTQ0NTc2Jw==\"",
+  "SourceKey": 5637144576,
+  "TaxItemGroupIdPurch": "IMP",
+  "SysDataAreaId": "glo",
+  "RetailSAFTStandardVATCode": "",
+  "LoadTemplateId": "",
+  "DueDateLimitGroupId_ES": "",
+  "AssetGroup_IN": "No",
+  "StandardItemAllocateId": "",
+  "Name": "ACCESORIOS",
+  "ItemGroupId": "ACC",
+  "TaxItemGroupIdSales": "IMP",
+  "SysModifiedDateTime": "2019-07-10T06:13:29Z",
+  "RevRecMedianPriceMaximumTolerance": 0,
+  "RevRecMedianPrice": "No",
+  "RevRecDefaultRevenueRecognitionSchedule": "",
+  "RevRecExcludeFromCarveOut": "No",
+  "RevRecMedianPriceMinimumTolerance": 0,
+  "RevRecRevenueRecognitionEnabled": "No",
+  "RevRecRevenueType": "Essential"
+}

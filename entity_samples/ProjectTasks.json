@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzkwNjgwMDI3MSw1NjM3MTQ0NTc2OzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "ProjectId": "OS",
+  "TaskId": "GLO-000001",
+  "TaskTimeType": "InProgress",
+  "TaskOutlineLevel": 0,
+  "TaskDisplaySequence": 1,
+  "TaskName": "OS",
+  "ParentTaskElementId": "",
+  "TaskElementId": "GLO-000001",
+  "TaskStatus": "Busy"
+}

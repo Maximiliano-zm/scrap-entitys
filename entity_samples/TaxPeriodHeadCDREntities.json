@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "TaxAuthority": "TGR",
+  "ReportAdjustment": "No",
+  "UseBatch": "No",
+  "SysDataAreaId": "glo",
+  "PeriodUnit": "Month",
+  "PaymentCode": "",
+  "TaxPeriod": "MES",
+  "TaxID": 0,
+  "BatchJobActivePeriod": "",
+  "NotGenerateOffsetTaxTrans": "No",
+  "Name": "MENSUAL",
+  "LaterReg_HU": "No",
+  "TaxCode": "",
+  "QtyUnit": 1
+}

@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "ReportingCurrency": "",
+  "FiscalCalendar": 0,
+  "BudgetExchangeRateType": 0,
+  "AccountingCurrency": "",
+  "Name": "dat",
+  "IsBudgetControlEnabled": "No",
+  "ChartOfAccounts": 0,
+  "Description": "Company accounts data",
+  "SysModifiedDateTime": "2018-11-21T20:58:55Z",
+  "SysCreatedDateTime": "2019-07-24T16:23:01Z",
+  "DefaultExchangeRateType": 0,
+  "ReportingCurrencyExchangeRateType": 0,
+  "PrimaryForLegalEntity": 5637144576,
+  "MostRecentYearEndClose": "1900-01-01T12:00:00Z"
+}

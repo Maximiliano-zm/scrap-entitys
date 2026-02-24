@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Key": 0,
+  "CustomerInsightsCustomerAttribute1": "",
+  "CustomerInsightsInstanceId": "",
+  "CustomerInsightsCustomerAttribute2": "",
+  "CustomerInsightsApplicationId": "",
+  "CustomerInsightsAuthorityUri": "",
+  "CustomerInsightsAlternativeCustomerIdFieldName": "",
+  "CustomerInsightsCustomerAttribute3": "",
+  "CustomerInsightsApplicationSecretName": "",
+  "CustomerInsightsEnableIntegration": "No"
+}

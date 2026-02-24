@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzE0MjY5ODQ4MDYsNTYzNzE0NTMyNyc=\"",
+  "SourceKey": 5637145327,
+  "Name": "EXENTO",
+  "ReverseChargePercentage_IN": 0,
+  "Continuous_HU": "No",
+  "Source": "Manual",
+  "EUSalesListType": "NotAssigned",
+  "SysDataAreaId": "rar",
+  "ServiceTaxBasis_IN": "CashBasis",
+  "AccruePayableAtInvoicing_IN": "No",
+  "SysModifiedDateTime": "2023-02-10T02:39:35Z",
+  "TaxItemGroup": "EXE"
+}

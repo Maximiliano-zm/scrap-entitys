@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzEzNTY2Mjg4NzIsNTYzNzE0NDU3OCc=\"",
+  "dataAreaId": "gsf",
+  "Name": "15D",
+  "Description": "15 DIAS",
+  "NumberOfMonths": 0,
+  "CutoffDayOfMonth": 0,
+  "CreditCardCreditCheckType": "Normal",
+  "PaymentScheduleName": "",
+  "IsDefaultPaymentTerm": "No",
+  "CreditCardPaymentType": "NA",
+  "IsCashPayment": "No",
+  "NumberOfDays": 15,
+  "CustomerDueDateUpdatePolicy": "NoUpdate",
+  "PaymentDayName": "",
+  "VendorDueDateUpdatePolicy": "NoUpdate",
+  "PostOffsettingAR": "No",
+  "PaymentMethodType": "Net",
+  "CashPaymentMainAccountIdDisplayValue": "",
+  "IsCertifiedCompanyCheck": "No",
+  "AdditionalMonthsForCutoffDate": 0
+}

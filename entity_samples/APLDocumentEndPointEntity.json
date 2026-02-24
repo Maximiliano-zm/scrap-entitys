@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzE4NDgzMzA1MjIsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "DocumentTypeId": "custInsurance",
+  "EndPointType": "Viewer",
+  "TableName": "",
+  "Record": "",
+  "Key": "",
+  "Active": "Yes",
+  "ConProperties": "07fd0000000707fdff0000000707fdff0000000707fdffff",
+  "ClassName": "APLDocumentViewer_Integrated"
+}

@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "IsRebateAndDeductionsActivated": "No",
+  "Key": 0,
+  "IsClaimProcessEnabled": "No",
+  "WillRebateDealPostingAutomaticallyPostFreeTextInvoice": "No",
+  "RebateDealPostingOrderRebateReferenceDefaultingOption": "None",
+  "WillRebateDealPostingPostByFinancialDimension": "No",
+  "PreviouslyProcessedErrorLevel": "Warning",
+  "WillRebateDealPostingAutomaticallyPostJournal": "No",
+  "DefaultRebateAndDeductionsStatusId": "",
+  "WillRebateDealPostingIncludeOrderJournal": "No"
+}

@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "FromUnitOfMeasure": 5637144576,
+  "Product": 0,
+  "InnerOffset": 0,
+  "OuterOffset": 0,
+  "Rounding": "Nearest",
+  "Numerator": 1,
+  "ToUnitOfMeasure": 5637144581,
+  "Factor": 8,
+  "Denominator": 1,
+  "SysModifiedDateTime": "2018-11-30T17:09:37Z"
+}

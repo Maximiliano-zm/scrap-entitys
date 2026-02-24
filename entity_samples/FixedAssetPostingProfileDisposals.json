@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "PostingProfileId": "GENERAL",
+  "SaleOrScrap": "Sold",
+  "ValueModelId": "FINANCIERO",
+  "AccountGroupings": "GroupId",
+  "AccountRelation": "CONSTR",
+  "PostValue": "DepThisYear",
+  "SalesValueType": "All",
+  "MainAccountIdDisplayValue": "230500014",
+  "OffsetMainAccountIdDisplayValue": "230500013"
+}

@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEyNzA5NzE3NTQsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "LinePropertyId": "FACTURA",
+  "AddToNormBillable": "No",
+  "PrintZeroSalesPriceOnInvoice": "No",
+  "AddToEfficientHours": "Yes",
+  "Name": "FACTURABLE",
+  "IsChargeable": "Yes",
+  "PrintZeroSalesPriceOnQuotation": "No",
+  "CostPercentage": 0,
+  "AddToNormEfficiency": "No",
+  "EnabledCapitalizeCost": false,
+  "EnableAccrueRevenue": false,
+  "SalesPercentage": 0
+}

@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEwMDY1OTAxOTAsNTYzNzE0NjA4Mic=\"",
+  "SourceKey": 5637146082,
+  "TaxationCodeTable_BR": 0,
+  "UseTax": "No",
+  "TaxCode": "IMP_19",
+  "ReverseCharge_W": "No",
+  "IntracomVAT": "No",
+  "TaxGroup": "NAC",
+  "SysDataAreaId": "rar",
+  "TaxExemptCode": "",
+  "SysModifiedDateTime": "2023-02-10T02:39:34Z",
+  "SysCreatedDateTime": "2023-02-10T02:39:34Z",
+  "VATScheduleName_IN": 0,
+  "ExemptTax": "No"
+}

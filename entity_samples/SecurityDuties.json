@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsMTsxLDIyNDsxLDE2MzQ7MSwyOzEsMTI5ODgn\"",
+  "SecurityRoleIdentifier": "BATCHJOBMANAGER",
+  "SecurityDutyIdentifier": "BATCHJOBMAINTAIN",
+  "SecurityDutyName": "Mantener trabajos por lotes",
+  "SecurityPrivilegeIdentifier": "BATCHCHANGESTATUS",
+  "SecurityPrivilegeName": "Cambiar estado del trabajo por lotes",
+  "SecurityPrivilege": 12988,
+  "SecurityRoleName": "Administrador de trabajos por lotes"
+}

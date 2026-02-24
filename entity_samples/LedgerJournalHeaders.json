@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE4NjUyMjM5MDIsNTYzNzE0NDU3OCc=\"",
+  "dataAreaId": "glo",
+  "JournalBatchNumber": "GLO-000003",
+  "AccountingCurrency": "CLP",
+  "JournalName": "DGenCO",
+  "IntegrationKey": "",
+  "Description": "SALDOS INICIALES",
+  "PostingLayer": "Current",
+  "IsPosted": "Yes",
+  "JournalTotalCredit": 226680272485,
+  "JournalTotalDebit": 226680272485
+}

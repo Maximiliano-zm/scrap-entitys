@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzE0NDk0MzEwNjAsNTYzNzE0NDU3Nic=\"",
+  "Name": "Default",
+  "RetailCDXDataGroup_Name": "Default",
+  "StoreConnectRelation_Name": "",
+  "StoreSystemSyncStatus": "",
+  "RetailCDXSchedulerInterval_Name": "",
+  "Password": "",
+  "UserName": "",
+  "SelfServicePackageInfo_PackageFriendlyName": "",
+  "DataStoreData": "",
+  "DataStoreType": "ChannelDatabase",
+  "SelfServicePackageInfo_PackageVersion": "",
+  "Version": null,
+  "SelfServicePackageInfo_PackageType": "HardwareStation",
+  "Server": "",
+  "CurrentVersion": "",
+  "Database": ""
+}

@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEwNzI0NjY2NzcsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "LocationId": "SANTIAGO",
+  "PhoneMobile": "",
+  "TeleFax": "",
+  "isServiceCenter": "No",
+  "LocationType": "",
+  "LocationName": "",
+  "PhoneLocal": "",
+  "LogisticsLocation_LocationId": "",
+  "WMSlocationIdDefaultInspection": "",
+  "InventLocationId": "",
+  "Email": "",
+  "WMSlocationIdDefaultStaging": "",
+  "InventSiteId": "",
+  "IsWarehouseEnabled": "No",
+  "SMS": "",
+  "DeviceLocationId": "",
+  "BPLLocationId": "",
+  "Phone": "",
+  "URL": ""
+}

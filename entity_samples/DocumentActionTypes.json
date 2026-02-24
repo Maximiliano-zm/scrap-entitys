@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"Jzk1MDA3MDUyNCw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "DocumentTypeId": "custInsurance",
+  "OnEnqueueProcessingType": "None",
+  "DocumentGroupId": "SEGUROS",
+  "Name": "CARGA SEGUROS Y CUSTODIOS",
+  "RequestDocumentTypeId": "custInsurance",
+  "Active": "Yes",
+  "DefinitionId": "EXCEL",
+  "DocumentDirection": "Inbound"
+}

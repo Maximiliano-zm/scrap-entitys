@@ -1,0 +1,8 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "UserId": "FRServiceUser",
+  "SecurityRoleIdentifier": "SYSTEMUSER",
+  "AssignmentStatus": "Enabled",
+  "AssignmentMode": "Manual",
+  "SecurityRoleName": "System user"
+}

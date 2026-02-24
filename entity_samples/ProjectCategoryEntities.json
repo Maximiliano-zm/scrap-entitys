@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzE4MTkwMjQ4MDMsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Category": "ACCESORIOS",
+  "FiscalInformationServiceCode": "",
+  "Subscription": "No",
+  "Absence": "No",
+  "CategoryName": "ACCESORIOS",
+  "IndirectCostComponent": "No",
+  "Estimate": "No",
+  "CustomerPaymentRetention": "No",
+  "ItemSalesTaxGroup": "IMP",
+  "ActiveInJournals": "Yes",
+  "CategoryGroup": "ARTICULO",
+  "TransactionType": "Item",
+  "ItemWithholdingTaxGroupId": "",
+  "TaxRateTypeName": "",
+  "Worker": "Never",
+  "AMClaimMiscCode": "",
+  "AMClaimTransformations": "None"
+}

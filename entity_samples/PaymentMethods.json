@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "PayMethod": "EFECTIVO",
+  "PayedByTxt": "",
+  "CostOwner": "Employee",
+  "AutomaticPayment": "No",
+  "PostMethod": "Employee",
+  "OffsetLedgerDimensionDisplayValue": ""
+}

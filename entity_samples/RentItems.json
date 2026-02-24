@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "RentItemId": "AD5070E50414S00-1",
+  "CreateFromPurchase": "No",
+  "Stopped": "No",
+  "Name": "AUDI|Q5 TFSI SW 3.0B AT 4X4",
+  "ClassId": "LOPSUVSDEJ",
+  "CreateFixedAsset": "No",
+  "TransportCodeId": "",
+  "StartDate": "1900-01-01T12:00:00Z",
+  "EndDate": "1900-01-01T12:00:00Z",
+  "ItemType": "Device",
+  "RentDeviceGroupId": "DISPONIBLE",
+  "ModelId": "ADEJE00001",
+  "AssetGroupId": "",
+  "FuelTankCapacity": 0,
+  "CalendarId": "LEASING",
+  "ItemId": "AD5070E50414S00-1"
+}

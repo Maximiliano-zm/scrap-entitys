@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzE3OTkzNDM0OTksNTY0MTY0ODkzMyc=\"",
+  "SourceDocumentLine": 5650185541,
+  "DistributionNumber": 1,
+  "WorkItemRecId": 5637705762,
+  "ItemNumber": "506-DIM-N-SEREV",
+  "LineNumber": 1,
+  "TransactionCurrencyAmount": 11610,
+  "TransactionCurrency": "CLP",
+  "LedgerAccount": "625508016-SCL-GLO-GVU-CGOP",
+  "LegalEntity": "glo",
+  "PurchaseOrderNumber": "966953",
+  "ApprovalUser": "claudia.martinez"
+}

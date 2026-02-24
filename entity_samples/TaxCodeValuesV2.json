@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzE1Mjc1MTM0ODMsNTYzNzE0NjA3Nic=\"",
+  "dataAreaId": "rar",
+  "TaxCodeId": "EXE_0",
+  "FromDate": "1900-01-01T12:00:00Z",
+  "ToDate": "1900-01-01T12:00:00Z",
+  "MinimumLimit": 0,
+  "MaximumLimit": 0,
+  "Value": 0,
+  "Duty": 0,
+  "NonDeductiblePercentage": 0,
+  "SubstitutionMarkupPercentage": 0,
+  "ReductionPercentage": 0
+}

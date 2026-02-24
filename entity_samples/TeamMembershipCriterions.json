@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "Name": "Cobros",
+  "AllowVendor": "No",
+  "AllowEmployee": "Yes",
+  "IsSystemCriterion": "No",
+  "AllowContractor": "Yes",
+  "AllowContact": "No",
+  "AllowCustomer": "No",
+  "RequiresAXUser": "No"
+}

@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzE4MDA4MDc4NDEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "AccountCode": "GroupId",
+  "BookId": "FINANCIERO",
+  "OffsetLedgerDimension": 0,
+  "DepreciationGroupId_RU": "",
+  "OffsetLedgerDimensionValuesJson": "",
+  "PostingProfile": "GENERAL",
+  "LedgerDimension": 5637147580,
+  "TransType": "Acquisition",
+  "SysDataAreaId": "glo",
+  "SysModifiedDateTime": "2019-08-03T22:24:58Z",
+  "AssetAllocationRule": 0,
+  "LedgerDimensionValuesJson": "[{\"MAINACCOUNT\":\"230500032\"}]",
+  "AccountRelation": "EQ COMP"
+}

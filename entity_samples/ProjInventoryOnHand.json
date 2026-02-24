@@ -1,0 +1,20 @@
+{
+  "dataAreaId": "glo",
+  "ItemNumber": "V13-R13-N-145H3",
+  "SiteId": "GLO",
+  "WarehouseId": "REP_CONCEP",
+  "ProductConfigurationId": "",
+  "ProductColorId": "",
+  "ProductSizeId": "",
+  "ProductStyleId": "",
+  "InventoryStatus": "",
+  "InventoryStatusId": "",
+  "CalculatedAvailablePhysical": 0,
+  "SerialNumber": "",
+  "BatchNumber": "",
+  "IsWarehouseItem": "No",
+  "AvailPhysical": 0,
+  "LocationId": "A0",
+  "LicensePlateId": "",
+  "Owner": ""
+}

@@ -1,0 +1,10 @@
+{
+  "dataAreaId": "glo",
+  "InventLocationId": "REP_TRAWHS",
+  "InventSiteName": "Gama Leasing Operativo",
+  "InventLocationType": "Transit",
+  "InventSite": "GLO : Gama Leasing Operativo",
+  "Name": "TRANSITO REPUESTOS",
+  "InventLocation": "REP_TRAWHS : TRANSITO REPUESTOS",
+  "InventSiteId": "GLO"
+}

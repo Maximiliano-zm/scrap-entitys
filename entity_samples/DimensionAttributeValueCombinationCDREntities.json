@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "DataAreaForCreation": "",
+  "ImpliedDataAreaId": "",
+  "DisplayValue": "110001213",
+  "HashVersion": "HashV1",
+  "LedgerDimensionType": "DefaultAccount",
+  "SysCreatedDateTime": "2019-08-03T16:40:22Z",
+  "DimensionValuesJson": "[{\"MAINACCOUNT\":\"110001213\"}]",
+  "SysModifiedDateTime": "2019-08-03T16:40:22Z",
+  "Hash": "1SmC1Mv4wSbWoAjpPMBNHJWdLrg=",
+  "MainAccount": 5637144592,
+  "MainAccountValue": "110001213"
+}

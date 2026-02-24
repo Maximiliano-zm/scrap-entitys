@@ -1,0 +1,15 @@
+{
+  "BIDateDimension": 5637144576,
+  "EmptyDateFilter": "1901-01-01T12:00:00Z",
+  "HYTDGroup": "Other",
+  "L12Mths": "Other",
+  "MTDGroup": "Other",
+  "Name": "Date",
+  "QTDGroup": "Other",
+  "RelMth": "Other",
+  "TransDate": "1900-01-01T12:00:00Z",
+  "TTDGroup": "Other",
+  "YTDGroup": "Other",
+  "DataAreaId1": "glo",
+  "NumberOfDays": 1
+}

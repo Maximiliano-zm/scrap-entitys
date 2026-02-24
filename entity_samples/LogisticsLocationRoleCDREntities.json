@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzI2OTgyNjk0OCw1NjM3MTQ0NTc2Jw==\"",
+  "SourceKey": 5637144576,
+  "Name": "Invoice",
+  "IsPostalAddress": "Yes",
+  "IsContactInfo": "Yes",
+  "Type": "Invoice",
+  "DisableAddOrEditInEmployeeSelfService": "No"
+}

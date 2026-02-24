@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzgyNTczNzY4MCw1NjM3MTQ0NzYwOzgxMTM0ODU4OCw1NjM3NTM5ODczOzAsMCc=\"",
+  "dataAreaId": "glo",
+  "DeviceId": "CSGH89",
+  "SalesCustAccount": "76746606-4",
+  "SalesInvoiceAccount": "76746606-4",
+  "ItemId": "CT4588E5031200-3",
+  "SalesId": "PV-000071880",
+  "PurchId": "DINV-0012815",
+  "PurchDlvDate": "2020-10-21T12:00:00Z",
+  "SalesDlvDate": "2020-11-23T12:00:00Z",
+  "EstimatedArrivalDate": "2020-10-21T12:00:00Z",
+  "EstimatedDeliveryDate": "2020-11-23T12:00:00Z",
+  "FirstEstimatedDeliveryDate": "2020-11-23T12:00:00Z",
+  "ReceiptDateRequested": "1900-01-01T12:00:00Z",
+  "DataAreaId1": "glo",
+  "DaysReceiptDateRequestedToSalesDlv": 0,
+  "DaysFirstEstimatedDeliveryToSalesDlv": 0,
+  "DaysEstimatedArrivalToPurchDlv": 0,
+  "DaysEstimatedDeliveryToSalesDlv": 0
+}

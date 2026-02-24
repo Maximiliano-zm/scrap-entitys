@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzE3MzM0ODMwNjcsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "AccountCode": "GroupId",
+  "LiabilitiesForDiscountLedgerDimension": 0,
+  "WriteOffLedgerDimensionValuesJson": "",
+  "SysDataAreaId": "glo",
+  "LiabilitiesForDiscountLedgerDimensionValuesJson": "",
+  "SummaryLedgerDimensionValuesJson": "[{\"MAINACCOUNT\":\"110005213\"}]",
+  "ClearingLedgerDimensionValuesJson": "",
+  "WriteOffLedgerDimension": 0,
+  "ClearingLedgerDimension": 0,
+  "CollectionLetterCourse": "",
+  "Num": "CLI_NAC",
+  "SummaryLedgerDimension": 5637150577,
+  "PostingProfile": "CHCARTER",
+  "VATPrepaymentsLedgerDimension": 0,
+  "SysModifiedDateTime": "2019-08-04T01:09:23Z",
+  "VATPrepaymentsLedgerDimensionValuesJson": ""
+}

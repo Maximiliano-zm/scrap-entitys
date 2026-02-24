@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzODk5MzMyNic=\"",
+  "BusinessEventId": "BenefitWorkerLifeEventLoggedBusinessEvent",
+  "DescParam1": "",
+  "Module": "HumanResource",
+  "Contract": "BenefitWorkerLifeEventLoggedBusinessEventContract",
+  "DescParam2": "",
+  "Name": "@Benefit:BenefitWorkerLifeEventLoggedBusinessEventName",
+  "NameParam1": "",
+  "Description": "@Benefit:BenefitWorkerLifeEventLoggedBusinessEventDescription",
+  "NameParam2": ""
+}

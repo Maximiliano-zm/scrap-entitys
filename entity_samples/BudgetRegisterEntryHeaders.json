@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEwNjM1Mzc5OTcsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "GLO",
+  "LegalEntityId": "GLO",
+  "EntryNumber": "GLO-000001",
+  "ReasonCode": "",
+  "BudgetCode": "2026",
+  "Status": "Completed",
+  "WorkflowStatus": "None",
+  "BudgetType": "OriginalBudget",
+  "RevenueBudgetTotal": 0,
+  "DefaultDate": "2026-02-11T12:00:00Z",
+  "BudgetModelId": "2026",
+  "SourceDocument": "",
+  "ReasonComment": "",
+  "ExpenseBudgetTotal": 60000000,
+  "OneTimeRevision": "No"
+}

@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "ReasonCodeId": "WF Gastos",
+  "Description": "Asignacion WF Gastos",
+  "IsTerminationApplicable": "No",
+  "IsCreateNewPositionApplicable": "Yes",
+  "IsAbsenceApplicable": "No",
+  "IsCompensationApplicable": "No",
+  "Type": "Employee",
+  "IsTransferApplicable": "No",
+  "IsHireApplicable": "Yes",
+  "IsSkillMappingApplicable": "No",
+  "IsEditPositionApplicable": "Yes",
+  "IsApplicationApplicable": "No",
+  "IsBenefitsApplicable": "No",
+  "IsAbsenceAdjustmentApplicable": "No"
+}

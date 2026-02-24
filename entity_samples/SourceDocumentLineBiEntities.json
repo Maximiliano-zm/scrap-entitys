@@ -1,0 +1,20 @@
+{
+  "SourceKey": 5637144584,
+  "SourceImplementationRecId": 0,
+  "SysCreatedBy": "mario.salazar",
+  "SysModifiedBy": "mario.salazar",
+  "DraftVersion": 1889975440,
+  "SourceDocumentHeader": 5637146826,
+  "ParentSourceDocumentLine": 5637146827,
+  "SysRecVersion": 300290221,
+  "TermQuantity": 0,
+  "AccountingStatus": "Completed",
+  "ExchangeRateDate": "2019-08-02T12:00:00Z",
+  "SourceRelationType": 10006,
+  "StateContainer": null,
+  "TypeEnumName": "SourceDocumentLine_CustomerInvoice",
+  "TypeEnumValue": 2,
+  "IsFinal": "No",
+  "SysModifiedDateTime": "2019-08-06T16:25:04Z",
+  "CreatedOn": "2019-08-06T16:24:57Z"
+}

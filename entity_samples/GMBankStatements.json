@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzE5MTUyMTY2MDUsNTYzNzE0NTMyNic=\"",
+  "dataAreaId": "glo",
+  "BankStatementRecId": 5637145326,
+  "Ending": 0,
+  "NetAmount": 0,
+  "AccountIdOtherId": "66747069",
+  "BankAccountTable": "SANTANDER",
+  "SwiftNo": "",
+  "IBAN": "",
+  "TotalEntriesNumberOfEntries": 149,
+  "AccountCurrency": "CLP",
+  "FromDateTime": "2019-07-31T04:00:00Z",
+  "ToDateTime": "2019-08-09T04:00:00Z",
+  "Identification": "GLO-000021",
+  "Opening": 0,
+  "BankStatementType": "Reconciliation"
+}

@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NjA3Nic=\"",
+  "TemplateId": "010 - System Setup",
+  "Entity": "Address and contact information purpose",
+  "SysModule": "GAB",
+  "LevelInExecutionUnit": 10,
+  "FailLevelOnError": "No",
+  "Sequence": 10,
+  "EntityCategory": "Master",
+  "ValidationStatus": "No",
+  "Tags": "Address setup",
+  "FailExecutionUnitOnError": "No",
+  "ExecutionUnit": 1
+}

@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzE4MzI5NzgzMDgsNTYzNzE1MTMzODsxLDU2MzcxNTEzMzUn\"",
+  "dataAreaId": "glo",
+  "TransId": "GLO-017603",
+  "InvoiceDate": "2019-08-18T12:00:00Z",
+  "DataArea": "glo",
+  "ProjInvoiceItemRecId": 5637151338,
+  "ProjInvoiceItemTableId": 19380,
+  "TaxAmount": 0,
+  "TransDate": "2019-08-18T12:00:00Z",
+  "SalesPrice": 553519,
+  "LedgerVoucher": "GLO-180000035",
+  "ProjInvoiceId": "EDP-33-000117882",
+  "Txt": "ARRIENDO AGOSTO 2019",
+  "ItemId": "TLOP",
+  "LineAmount": 553519,
+  "Qty": 1,
+  "TaxGroupId": "NAC"
+}

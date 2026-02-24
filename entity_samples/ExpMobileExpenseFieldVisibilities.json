@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE2MzMyNic=\"",
+  "LegalEntityId": "dat",
+  "ReferenceTableID": 6493,
+  "ExpenseFieldName": "14",
+  "Area": "CarRental",
+  "FieldName": "CarRentalCheckOutDate",
+  "VisibilityType": "DoNotDisplay",
+  "LabelName": "Fecha final de alquiler de vehículo",
+  "LocalisedLabelName": "Fecha final de alquiler de vehículo"
+}

@@ -1,0 +1,20 @@
+{
+  "SourceKey": 5637144576,
+  "SystemPrivacyStatementURL": "",
+  "SysModifiedBy": "notificaciones.d365f",
+  "SysRecVersion": 1707391165,
+  "ChartOfAccountsDelimiter": "Hyphen",
+  "SystemExchangeRateType": 5637145326,
+  "ODataAllowNullForEnumKeyValue": "No",
+  "UseAdvCertificateStore": "No",
+  "SystemCurrencyCode": "CLP",
+  "Key": 0,
+  "SystemLegalTermsURL": "",
+  "ODataBuildMetadataCacheOnAosStartup": "No",
+  "UseLegacyQueryRelations": "No",
+  "SystemLineNumberIncrement": 1,
+  "ThaiSoftwareSeqNo": "",
+  "SRSMaxRow_CN": 0,
+  "SystemLanguageId": "es",
+  "SysModifiedDateTime": "2025-10-28T19:00:13Z"
+}

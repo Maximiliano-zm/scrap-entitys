@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEzNjYzMDA0Niw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "ProductNumber": "TLOP",
+  "ProductType": "Service",
+  "InventoryUnitSymbol": "Mes",
+  "InventoryUnitDecimalPrecision": 2,
+  "CurrencyCode": "CLP",
+  "SalesPrice": 0,
+  "IsSalesStopped": "No",
+  "SalesUnitDecimalPrecision": 2,
+  "FieldServiceProductType": "Service",
+  "UnitCost": 0,
+  "SalesUnitSymbol": "Mes",
+  "ProductDescription": "",
+  "ProductName": "TARIFA ALQUILER LOP",
+  "IsStockedProduct": "Yes"
+}

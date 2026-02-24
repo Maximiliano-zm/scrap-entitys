@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NTMyNic=\"",
+  "dataAreaId": "glo",
+  "PeriodId": "2021",
+  "IsWeekAutoSplit": "No",
+  "WeekDayPeriodStart": "Monday",
+  "Description": "Periodos 2021",
+  "Frequency": "Month"
+}

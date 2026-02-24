@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzkzNDc5Njc4LDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "JobListId": "LT-000001",
+  "ActivityNumber": "GLO-000009",
+  "Description": "MANT_PREV TALLER GAMA BERLINGO NIVEL 1",
+  "UseForPDI": "No",
+  "JobListCode": "AMJobList",
+  "UseForSpecDelete": "Yes",
+  "OprRelation": "CITROEN",
+  "IsPriceSimApplied": "No",
+  "UseForSpecAdd": "Yes",
+  "JobListRelation": "",
+  "JobListType": "Default",
+  "CauseCode": "",
+  "WorkCtrCapabilityName": "",
+  "ServiceCoverageComponentId": "",
+  "Notes": "",
+  "OprRelationCode": "Brand",
+  "SymptomCode": "",
+  "ResolutionCode": ""
+}

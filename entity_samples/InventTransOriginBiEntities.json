@@ -1,0 +1,13 @@
+{
+  "dataAreaId": "glo",
+  "InventTransId": "GLO-000029",
+  "ItemInventDimId": "AllBlank",
+  "SysRecVersion": 1,
+  "SysDataAreaId": "glo",
+  "IsExcludedFromInventoryValue": "No",
+  "SourceKey": 5637144604,
+  "ReferenceId": "DINV-0000002",
+  "ItemId": "M100-P5M-N-CIB91",
+  "Party": 0,
+  "ReferenceCategory": "InventTransaction"
+}

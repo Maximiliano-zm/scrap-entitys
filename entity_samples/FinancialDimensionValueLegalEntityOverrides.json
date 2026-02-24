@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzIwNzY2MDI5MSw1NjM3MTQ1MzI2Jw==\"",
+  "FinancialDimension": "CENTRO_COSTO",
+  "DimensionValue": "GLO-GAF-ABAS",
+  "LegalEntityId": "GSF",
+  "IsSuspended": "Yes",
+  "ActiveFrom": "1900-01-01T12:00:00Z",
+  "ActiveTo": "1900-01-01T12:00:00Z",
+  "Owner": ""
+}

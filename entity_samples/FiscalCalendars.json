@@ -1,0 +1,15 @@
+{
+  "LedgerGregorianDateId": "563714532646021",
+  "PeriodRecId": 5637149827,
+  "YearOffset": 0,
+  "CalendarRecId": 5637146076,
+  "PeriodName": "Período 1",
+  "YearName": "2026",
+  "Quarter": "Q1",
+  "GregorianDate": "2026-01-01T12:00:00Z",
+  "LedgerRecId": 5637145326,
+  "QuarterOffset": 0,
+  "Month": "Month1",
+  "CalendarId": "2026",
+  "PeriodOffset": -1
+}

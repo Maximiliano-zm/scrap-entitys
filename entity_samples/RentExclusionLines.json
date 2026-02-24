@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "ExclusionId": "GLO-006755",
+  "RentTransId": "LOA-0001473",
+  "FixedQty": "No",
+  "ItemId": "TLOP",
+  "InventDimId": "#00000001500111AB",
+  "LinePercent": 0,
+  "Qty": -0.94,
+  "LineDisc": 0,
+  "SalesUnit": "Mes",
+  "Price": 10.95
+}

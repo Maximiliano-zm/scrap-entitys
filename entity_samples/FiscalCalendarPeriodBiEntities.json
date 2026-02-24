@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDYzMCc=\"",
+  "Name": "Período 0",
+  "FiscalCalendarYear": 5637144583,
+  "ShortName": "",
+  "FiscalCalendar": 5637144580,
+  "StartDate": "2018-01-01T12:00:00Z",
+  "EndDate": "2018-01-01T12:00:00Z",
+  "Quarter": "Q1",
+  "Description": "",
+  "SourceKey": 5637144630,
+  "Month": "Month1",
+  "Type": "Opening"
+}

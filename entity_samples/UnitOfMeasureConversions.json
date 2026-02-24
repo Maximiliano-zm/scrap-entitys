@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "FromUnitSymbol": "1/2 cu. in",
+  "ToUnitSymbol": "1/4 cu. in",
+  "InnerOffset": 0,
+  "OuterOffset": 0,
+  "Rounding": "Nearest",
+  "Numerator": 1,
+  "Factor": 8,
+  "Denominator": 1
+}

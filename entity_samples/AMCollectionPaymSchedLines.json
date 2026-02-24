@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzE4MjYyNDAzNDIsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "gsf",
+  "CollectionRefType": "Contract",
+  "CollectionRefTransId": "LCF-00403400",
+  "PaymSequence": 59,
+  "CollectionDate": "2019-08-15T12:00:00Z",
+  "PrincipalAmount": 2.94,
+  "InterestRate": 10,
+  "CurrencyCode": "CLF",
+  "CollectionRefId": "NCF-0000001",
+  "ChargeAmount": 0,
+  "Balance": 739.73,
+  "WtdAvgInterestRate": 10,
+  "InterestAmount": 3.28,
+  "StartDate": "2019-08-15T12:00:00Z",
+  "Status": "Collected",
+  "EndDate": "2019-08-15T12:00:00Z"
+}

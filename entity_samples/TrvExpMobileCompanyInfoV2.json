@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzMyMDk3NzEyNiw1NjM3MTQ0NTc2Jw==\"",
+  "PartyID": "{1EC32AEF-F029-46AA-949A-8462017E6EBE}",
+  "Name": "dat",
+  "LegalEntityRecId": 5637144576,
+  "Company": "dat",
+  "IntercompanyLEs": "dat",
+  "IsEmployed": "No",
+  "Language": "en-us",
+  "DefaultCurrency": ""
+}

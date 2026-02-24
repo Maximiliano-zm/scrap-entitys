@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzIwNDYyMTQ0MjgsNTYzNzE0NDU5OCc=\"",
+  "dataAreaId": "glo",
+  "AMInspectionListTable_InspectionListId": "GLO-000001",
+  "LineNum": 2,
+  "AMInspectionCategory_CategoryGroupId": "LLEGADA OT",
+  "AMInspectionCategory_CategoryId": "MANUALES",
+  "Description": "MANUALES"
+}

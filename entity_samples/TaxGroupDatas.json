@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEwMDY1OTAxOTAsNTYzNzE0NjA4Mic=\"",
+  "dataAreaId": "rar",
+  "TaxGroupId": "NAC",
+  "TaxCodeId": "IMP_19",
+  "UseTax": "No",
+  "TaxExemptCodeId": "",
+  "IntracomVAT": "No",
+  "ReverseCharge": "No",
+  "BrazilianTaxationCode": "",
+  "ExemptTax": "No"
+}

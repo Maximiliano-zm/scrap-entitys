@@ -1,0 +1,18 @@
+{
+  "dataAreaId": "glo",
+  "TransactionId": "GLO-000039",
+  "ItemId": "",
+  "VendorName": "",
+  "VendorAccount": "",
+  "TotalSalesAmount": 0,
+  "LinePropertyID": "NO FACTURA",
+  "ProjectId": "INTERNO.000001",
+  "TotalCostAmount": 0,
+  "TransactionOrigin": "HourJournal",
+  "CategoryId": "HRS_REAL",
+  "TransactionType": "Hour",
+  "ResourceName": "MANUEL ANTONIO LEIVA GONZALEZ",
+  "TransactionDate": "2019-08-06T12:00:00Z",
+  "CurrencyId": "CLP",
+  "Quantity": 0.6
+}

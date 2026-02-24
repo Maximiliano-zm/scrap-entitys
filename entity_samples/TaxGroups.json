@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NTMyNic=\"",
+  "dataAreaId": "glo",
+  "TaxGroupCode": "HON",
+  "Description": "HONORARIOS",
+  "DefaultCriteriaCityId": "",
+  "DefaultCriteriaCountyId": "",
+  "TaxReverseOnCashDiscount": "Yes",
+  "DefaultCriteriaCountryId": "",
+  "MandatorySalesDate_W": "No",
+  "FillSalesDate_W": "Manually",
+  "DefaultCriteriaZipCodeId": "",
+  "EUTrade_W": "No",
+  "DateOfVATRegisterFilling": "Manually",
+  "InvoicePrintDetails": "TaxCode",
+  "RoundingBy": "TaxCode",
+  "DefaultCriteriaStateId": ""
+}

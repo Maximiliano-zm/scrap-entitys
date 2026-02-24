@@ -1,0 +1,14 @@
+{
+  "dataAreaId": "glo",
+  "ReqPlanId": "GAMA",
+  "Name": "PLAN MAESTRO GAMA ESTÁTICO",
+  "MCRReqPlanIdContinuity": "",
+  "SysRecVersion": 756227643,
+  "ForecastModelId": "",
+  "UseForecastDemand": "No",
+  "UseForecastSupply": "No",
+  "PlanType": "SchedPlan",
+  "SysDataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "ForecastReduceType": "None"
+}

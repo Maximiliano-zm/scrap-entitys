@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "OperationId": 100,
+  "EnableNotifications": "No",
+  "OperationName": "Product sale",
+  "CheckUserAccess": "Yes",
+  "UserOperation": "Yes",
+  "ActionPropertyLookupType": "RetailItem",
+  "PermissionId": 0,
+  "PermissionId2": 0
+}

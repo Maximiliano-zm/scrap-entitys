@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "BrandId": "AUDI",
+  "EngineId": "AD11.4B60",
+  "EngineKW": 0,
+  "EngineDisplacement": 1400,
+  "FuelType": "GASOLINA",
+  "EngineHP": 0,
+  "Name": "MOTOR AUDI A3 1.4B EURO_VI 0HP",
+  "NumberOfCylinders": 0,
+  "Stopped": "No",
+  "OilCapacity": 0
+}

@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Account": "GAMA",
+  "Type": "CLALIV1_SD",
+  "Description": "LOP CLASICO1 FURG. GRANDE, CAMIONETA, AUTOMOVIL SD(FULL + RC",
+  "Deductible": 0,
+  "ModuleType": "Cust",
+  "CurrencyCode": "CLF",
+  "QuotationRequestTemplateId": "",
+  "QuotationConfirmTemplateId": "",
+  "MarkupCategory": "Fixed",
+  "Name": "LOP CLASICO1 FURG. GRANDE, CAMIONETA, AUTOMOVIL SD(FULL + RC",
+  "MarkupValue": 0,
+  "MarkupCode": "",
+  "DefaultPolicy": "Yes",
+  "QuotationReceivedDocuType": "",
+  "MarkupTxt": ""
+}

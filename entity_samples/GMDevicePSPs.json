@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzExOTM4Mjc5NzcsNTYzNzE0NDU3NjsxNTYzMzc3NjU0LDU2MzcxNDQ1NzY7MTA1OTQzOTE4Nyw1NjM3MTUzNTc2OzAsMDswLDA7MCwwJw==\"",
+  "dataAreaId": "glo",
+  "DeviceId": "BGST20",
+  "DeviceGroupId": "FURPEQUEÑO",
+  "GMUseType": "Executive",
+  "ClassId": "LOPFRGPEQ",
+  "DriveTrainId": "4X2",
+  "EngineDisplacement": 0,
+  "InventDimId": "#000000015000157F",
+  "ModelYear": 2008,
+  "EngineNumber": "",
+  "ExteriorId": "BLANCO",
+  "DeviceName": "BERLINGO BM59 1.6D MT 4X2",
+  "VINSerialNumber": "000001",
+  "FuelId": "DIESEL",
+  "AMDeviceTableMaster_ClassId": "BERLINGO",
+  "TransmissionId": "MT",
+  "MasterId": "MG0000001",
+  "CustAccount": "",
+  "ChassisNumber": "VIN00000000000001",
+  "BrandId": "CITROEN"
+}

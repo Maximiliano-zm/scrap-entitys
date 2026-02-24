@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzE3ODUyNjQ4MzAsNTYzNzE0NDU3NjsxLDU2MzcxNDYwOTQ7MSw1NjM3MTQ2MDk5OzEsNTYzNzE0NjEwMzswLDAn\"",
+  "dataAreaId": "glo",
+  "DeviceSpecificationId": 5637144576,
+  "Stocked": "No",
+  "Description": "BERLINGO BM59 1.6D MT 4X2",
+  "Exclude": "No",
+  "SalesPriceHandlingDescription": "",
+  "CategoryDescription": "Standard",
+  "SalesPriceFixed": "No",
+  "StatusDate": "2019-08-04T12:00:00Z",
+  "Category": "Standard",
+  "Type": "Option",
+  "SalesPriceHandling": "ChargeSeperately",
+  "TypeDescription": "Option",
+  "Status": "Created",
+  "StatusDescription": "Created"
+}

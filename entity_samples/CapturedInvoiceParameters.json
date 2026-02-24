@@ -1,0 +1,8 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "Key": 0,
+  "CostInvoiceTargetInvoiceType": "InvoiceJournal",
+  "HeaderOnlyTargetInvoiceType": "PendingVendorInvoice",
+  "TransferAttachment": "Yes",
+  "POInvoiceTargetInvoiceType": "PendingVendorInvoice"
+}

@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzE4NDU2MjQ2MTQsNTYzNzE0NjA3NjsxNjI2MTQ5NzI2LDU2MzcxNDYwODEn\"",
+  "dataAreaId": "glo",
+  "AgingPeriodDefinition": "CARTERA POR TRAMOS",
+  "LineNum": -4,
+  "PrintDirection": "Forward",
+  "AgingIndicator": "RedX",
+  "Unit": -900,
+  "Interval": "Unlimited",
+  "Description": "CARTERA POR TRAMOS",
+  "Period": "90+"
+}

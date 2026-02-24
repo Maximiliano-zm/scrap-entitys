@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsyNjk4MjY5NDgsNTYzNzE0NDU3Nic=\"",
+  "Purpose": "Invoice",
+  "Language": "ar",
+  "ContactInfo": "Yes",
+  "Description": "الفاتورة",
+  "PostalAddress": "Yes",
+  "Type": "Invoice",
+  "DisableAddOrEditInEmployeeSelfService": "No"
+}

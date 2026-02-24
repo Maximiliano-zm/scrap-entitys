@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "Voucher": "DRB-0000025",
+  "JournalType": "VendInvoiceRegister",
+  "SysRecVersion": 1,
+  "SysDataAreaId": "glo",
+  "VoucherTemplateType": "Amount",
+  "JournalNum": "GLO-000560"
+}

@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "AlterationCode": "",
+  "ClassId": "CLOP",
+  "DeviceType": "None",
+  "FromReservationDateTime": "2019-08-01T11:00:00Z",
+  "ModelId": "",
+  "PickupLocationId": "SANTIAGO",
+  "ReferenceId": "PRY010874",
+  "ReferenceType": "Rental",
+  "RentDeviceId": "",
+  "RentDeviceLineTransId": "GLO-002133",
+  "RentItemId": "",
+  "ReservationType": "Confirmation",
+  "ReturnLocationId": "SANTIAGO",
+  "ToReservationDateTime": "2020-03-16T11:00:00Z"
+}

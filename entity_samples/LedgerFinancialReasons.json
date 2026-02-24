@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU4Myc=\"",
+  "dataAreaId": "glo",
+  "ReasonCode": "PT",
+  "ForLedgerTransactionType": "No",
+  "ForRCashTransactionType": "No",
+  "ForCustomerTransactionType": "No",
+  "ForBankTransactionType": "No",
+  "ForAssetTransactionType": "Yes",
+  "DefaultComment": "PERDIDA TOTAL",
+  "CancellationReason": "No",
+  "ForRAssetTransactionType": "No",
+  "ForVendorTransactionType": "No",
+  "PurposeCode": "No"
+}

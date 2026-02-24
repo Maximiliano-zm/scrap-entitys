@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "AddressFormat": "0001",
+  "LineNumber": 1,
+  "Separator": "",
+  "NotActive": "No",
+  "AddressApplicationObject": "StreetName",
+  "DataEntryOnly": "No",
+  "NewLine": "Yes",
+  "Expand": "No",
+  "Special": "No"
+}

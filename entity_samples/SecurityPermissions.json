@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsMTsxLDIyNCc=\"",
+  "SecurityRoleIdentifier": "BATCHJOBMANAGER",
+  "ReadAccess": 1,
+  "InvokeAccess": 0,
+  "DeleteAccess": 1,
+  "UserLicenseType": "Enterprise",
+  "ResourceType": "MenuItemDisplay",
+  "UpdateAccess": 1,
+  "CorrectAccess": 1,
+  "CreateAccess": 1,
+  "SecurityRoleName": "Administrador de trabajos por lotes",
+  "ResourceName": "BATCHALERTS"
+}

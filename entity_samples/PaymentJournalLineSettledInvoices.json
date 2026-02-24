@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzQ1MzU1NjIwMSw1NjM4NDgxMzY5Jw==\"",
+  "JournalLineCompany": "rar",
+  "JournalBatchNumber": "RAR-003095",
+  "JournalLineNumber": 1,
+  "InvoiceNumber": "",
+  "InvoiceCompany": "rar",
+  "InvoiceDueDate": "2020-06-10T12:00:00Z",
+  "InvoiceToPaymentCrossRate": 0,
+  "SettlementAmountInInvoiceCurrency": -164005,
+  "CashDiscountToTakeInInvoiceCurrency": 0,
+  "invoiceAccount": "96970070-0",
+  "AccountDisplayValue": "96970070\\-0"
+}

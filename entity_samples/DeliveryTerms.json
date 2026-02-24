@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"Jzc1MTk0MTgxOCw1NjM3MTQ0NTc2OzAsMCc=\"",
+  "dataAreaId": "gsf",
+  "TermsCode": "1",
+  "WillShipmentConfirmationTransferCharges": "No",
+  "IntrastatCode": "1",
+  "DoRetailSalesOrdersGetTransportationChargesAdded": "No",
+  "ReceiptTransactionStatus": "Empty",
+  "TermsDescription": "Despacho por Cuenta del Comprador",
+  "FreightChargeTerms": "Prepaid",
+  "IsCashOnDelivery": "No",
+  "InventoryProfile": "",
+  "SalesTaxLocationRole": "None",
+  "PortMandatory": "No",
+  "GoodsInTransitControl": "No",
+  "AMMarkupGroupNumber": ""
+}

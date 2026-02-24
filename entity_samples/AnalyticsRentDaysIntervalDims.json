@@ -1,0 +1,9 @@
+{
+  "dataAreaId": "glo",
+  "RecId1": 5637144576,
+  "DataAreaId1": "glo",
+  "IntervalDescription": "",
+  "IntervalFromValue": 0,
+  "IntervalToValue": 30,
+  "IntervalType": "RentalDaysInterval"
+}

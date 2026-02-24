@@ -1,0 +1,8 @@
+{
+  "@odata.etag": "W/\"JzQyMjk2OTg3NCw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "RoleId": "Miembro del equipo",
+  "IsCategoryDisabled": "False",
+  "DefaultResourceCategory": "True",
+  "Description": "Rol predeterminado del miembro del equipo del proyecto"
+}

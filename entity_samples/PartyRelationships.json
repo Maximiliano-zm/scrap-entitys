@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE1MTM3NjsxLDU2MzcxNDQ1NzYn\"",
+  "RelationshipType": "ContactPerson",
+  "ParentPartyId": "000002568",
+  "ChildPartyId": "000007253",
+  "LegalEntityDataArea": "",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "ValidFrom": "2019-08-04T02:30:05Z"
+}

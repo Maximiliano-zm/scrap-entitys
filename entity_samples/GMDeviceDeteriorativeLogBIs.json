@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "GMRecId": 5637144576,
+  "GMCreatedBy": "juan.pulgar",
+  "Approved": "Yes",
+  "GMDeviceDeteriorativeType": "DevaluationAdjustment",
+  "GMCreatedDateTime": "2023-06-20T13:50:00Z",
+  "Value": 100000,
+  "GMModifiedBy": "juan.pulgar",
+  "DeteriorativeDeviceRefId": 5637442356,
+  "GMDeviceDeteriorativeLogType": "Insert",
+  "GMModifiedDateTime": "2023-06-20T13:50:00Z"
+}

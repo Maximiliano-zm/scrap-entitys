@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzkwMzcyMDY3MSw1NjM3MTQ0NTc2Jw==\"",
+  "PersonnelNumber": "10009824-5",
+  "LegalEntityId": "GLO",
+  "EmploymentId": "000000001",
+  "EmploymentEndDate": "2154-12-31T23:59:59Z",
+  "EmploymentStartDate": "2018-12-06T00:00:00Z",
+  "DimensionDisplayValue": "GLO\\-GEN\\-GGENERAL---SCL-",
+  "RegulatoryEstablishmentId": "",
+  "WorkerType": "Employee",
+  "CalendarId": "",
+  "CalendarLegalEntityId": "GLO",
+  "AMWorkerSupervisor": "",
+  "AMEmplGroup": ""
+}

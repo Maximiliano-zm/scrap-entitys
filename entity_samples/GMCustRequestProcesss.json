@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzE0MjUwMjc2NzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "RequestId": "CUST-000000001",
+  "RequestDateTime": "2023-10-12T11:40:27Z",
+  "RequestType": "Prepayment",
+  "Info": "Registrando los resultados del número de lote de diario GLO-075497\tAsiento DCC-0037473\tLa información es insuficiente en una de las líneas del asiento DCC-0037473",
+  "DocumentId": "GLO-075497",
+  "RequestOriginId": "POWERAPP",
+  "RequestStatus": "Error",
+  "CustAccount": ""
+}

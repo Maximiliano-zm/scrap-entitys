@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE1MzYzNyc=\"",
+  "PersonnelNumber": "6242684-5",
+  "Type": "Email",
+  "Locator": "",
+  "Description": "COBRANZA",
+  "IsMobilePhone": "No",
+  "CountryRegionCode": "",
+  "Purpose": "Home",
+  "LocatorExtension": "",
+  "LocationId": "000003713",
+  "IsPrimary": "Yes",
+  "IsPrivate": "No"
+}

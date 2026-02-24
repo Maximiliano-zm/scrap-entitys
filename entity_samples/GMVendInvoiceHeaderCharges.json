@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE5NDEyMic=\"",
+  "dataAreaId": "gsf",
+  "VendInvoiceAccount": "76268836-0",
+  "VendInvoiceId": "1047",
+  "VendInvoiceVoucher": "FCR-110002437",
+  "ChargeLineNumber": 1,
+  "VendInvoiceDate": "2020-02-26T12:00:00Z",
+  "ProportionalChargeAmount": 0,
+  "ChargeDescription": "KIT DE ACCESORIOS",
+  "SalesTaxGroupCode": "NAC",
+  "ChargeAccountingCurrencyCode": "CLP",
+  "PurchaseChargeCode": "KIT ACC",
+  "SalesTaxItemGroupCode": "",
+  "GMVendInvoiceIdRef": "",
+  "ChargeCategory": "Fixed",
+  "PurchaseOrderNumber": "000355",
+  "IsIntercompanyCharge": "No",
+  "ChargePercentage": 0,
+  "FixedChargeAmount": -189158,
+  "ExternalChargeAmount": 0
+}

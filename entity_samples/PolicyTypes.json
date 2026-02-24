@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PolicyType": "HcmBenefitEligibilityPolicy",
+  "IsPolicyReadOnly": "No",
+  "PolicyName": "",
+  "Purpose": "BenefitEligibilityControl",
+  "DropDialog": "No",
+  "IsReassignOrganizationSupported": "No"
+}

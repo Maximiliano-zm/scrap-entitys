@@ -1,0 +1,13 @@
+{
+  "dataAreaId": "glo",
+  "SiteId": "GLO",
+  "TaxBranchRefRecId": 0,
+  "Name": "Gama Leasing Operativo",
+  "SysRecVersion": 2108421360,
+  "Timezone": "GMTMINUS0300SANTIAGO",
+  "OrderEntryDeadlineGroupId": "",
+  "SysDataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "DefaultInventStatusId": "",
+  "IsReceivingWarehouseOverrideAllowed": "No"
+}

@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Name": "2026",
+  "SysRecVersion": 1,
+  "SysModifiedBy": "felipe.castro",
+  "BudgetTransactionType": "OriginalBudget",
+  "SysCreatedBy": "felipe.castro",
+  "SysDataAreaId": "glo",
+  "Description": "2026",
+  "SourceKey": 5637144576,
+  "IsDefault": "Yes",
+  "SysModifiedDateTime": "2026-02-11T13:36:54Z",
+  "WorkflowTableSequenceNumber": "",
+  "CreatedOn": "2026-02-11T13:36:54Z",
+  "Reason": ""
+}

@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU4NCc=\"",
+  "SourceKey": 5637144584,
+  "Reported_HU": "1900-01-01T12:00:00Z",
+  "SettlementPeriodInProcessBy": "",
+  "SysDataAreaId": "gsf",
+  "ToDate": "2019-08-31T12:00:00Z",
+  "LastPeriod": "No",
+  "Closed_CZ": "No",
+  "LastPageNumPurch": 0,
+  "TaxReportPeriodCode_NO": "",
+  "Closed": "No",
+  "TaxPeriod": "MES",
+  "TaxReportingDate_RU": "1900-01-01T12:00:00Z",
+  "FromDate": "2019-08-01T12:00:00Z",
+  "Availed_IN": "No",
+  "VersionNum": 0,
+  "LastPageNumSales": 0,
+  "TaxWithholdVersion_BR": 0
+}

@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzE1MzI2OTUzMzQsNTYzNzE0NDU3Nic=\"",
+  "LedgerFiscalCloseGroupName": "Cierre Gama Leasing",
+  "LegalEntity": "GSF",
+  "TransferBalanceSheetDimensions": "Yes",
+  "ProfitLossDefaultDimensionDisplayValue": "",
+  "ProfitLossCloseDimensionDisplayValue": "Cerrar todo-Cerrar todo-Cerrar todo-Cerrar todo-Cerrar todo",
+  "RetainedEarningsMainAccount": "440004003"
+}

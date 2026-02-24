@@ -1,0 +1,20 @@
+{
+  "SourceKey": 5637144576,
+  "ServiceType": "NotSpecified",
+  "ProductType": "Service",
+  "DisplayProductNumber": "TLOP",
+  "RetailSizeGroupId": "",
+  "RetaiTotalWeight": 0,
+  "InstanceRelationType": 16593,
+  "SearchName": "CARGOS DE ALQUILER",
+  "IsProductVariantUnitConversionEnabled": "No",
+  "RetailColorGroupId": "",
+  "ProductMaster": 0,
+  "PdsCWProduct": "No",
+  "RetailStyleGroupId": "",
+  "VariantConfigurationTechnology": null,
+  "EngChgProductOwnerId": "",
+  "EngChgProductCategoryDetails": 0,
+  "EngChgProductReadinessPolicy": 0,
+  "EngChgProductReleasePolicy": 0
+}

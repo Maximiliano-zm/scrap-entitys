@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzE2NzE1MDE0NjksNTYzNzIwMzgyNyc=\"",
+  "Name": "MainEventGrid365BE-UAT",
+  "ServiceBusTopicSKU": "Standard",
+  "EventHubName": "",
+  "Description": "",
+  "AzureAppId": "b5fe9b35-4dc8-406a-911a-c58cb16668e8",
+  "ServiceBusQueueSKU": "Standard",
+  "EventHubSKU": "Standard",
+  "KeyVaultSecretName": "MainEventGrid365BE-UAT",
+  "DecryptedAzureAppSecret": "**SECRET SCRUBBED**",
+  "KeyVaultDnsName": "https://gamaintegrationskey.vault.azure.net",
+  "EventGridEndpointURL": "https://maineventgrid365be-uat.brazilsouth-1.eventgrid.azure.net/api/events",
+  "ServiceBusTopicName": "",
+  "InstanceRelationType": 21983,
+  "ProducerConsumerType": "BusinessEvents",
+  "Type": "AzureEventGrid",
+  "AzureBlobContainerName": "",
+  "ServiceBusQueueName": ""
+}

@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzY3NjI2ODc3MSw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "PolicyId": "SERV",
+  "WillRegistrationProvideVendorBatchDetails": "No",
+  "WillInventoryReservationReserveSameBatch": "No",
+  "WillInventoryReservationUseFEFOReservation": "No",
+  "DefaultSalesReservationMode": "SalesDefault",
+  "AreQuarantineManagementProcessesEnabled": "No",
+  "FEFODateControlledInventoryReservationCriteria": "ExpiryDate",
+  "IsReceivingRequired": "Yes",
+  "BatchDispositionCode": "",
+  "ShouldConsolidateSameBatchReservations": "No",
+  "IsRegistrationRequired": "No",
+  "WillInventoryReservationUseFIFOReservation": "No",
+  "PickingListBatchExpirationCheckRule": "ProductionRawMaterialDate",
+  "ApprovedVendorCheckMethod": "NoCheck",
+  "IsPickingRequired": "No",
+  "IsNegativeFinancialInventoryAllowed": "Yes",
+  "IsNegativePhysicalInventoryAllowed": "No",
+  "IsDeductionRequired": "No",
+  "ShouldFIFODateReserveBackwards": "No"
+}

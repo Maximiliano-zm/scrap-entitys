@@ -1,0 +1,22 @@
+{
+  "dataAreaId": "glo",
+  "StartDate": "2017-04-10T12:00:00Z",
+  "TransDate": "1900-01-01T12:00:00Z",
+  "EndDate": "1900-01-01T12:00:00Z",
+  "OrderDate": "2019-09-25T12:00:00Z",
+  "InvoiceDate": "1900-01-01T12:00:00Z",
+  "ReturnLocationId": "",
+  "RentDeviceId": "",
+  "CollectionPeriodId": "",
+  "PickupLocationId": "",
+  "RecIdRentClassMaster": 0,
+  "InvoiceAccount": "",
+  "CustAccount": "",
+  "NetSales": 0,
+  "DataAreaId1": "glo",
+  "ItemID": "",
+  "Discount": 0,
+  "RentId": "OA-0001203",
+  "SalesPrice": 0,
+  "Quantity": 0
+}

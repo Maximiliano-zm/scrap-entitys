@@ -1,0 +1,10 @@
+{
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "SysRecVersion": 422969874,
+  "SysRowVersionNumber": 0,
+  "SysDataAreaId": "glo",
+  "Description": "Rol predeterminado del miembro del equipo del proyecto",
+  "Disable": "False",
+  "RoleId": "Miembro del equipo"
+}

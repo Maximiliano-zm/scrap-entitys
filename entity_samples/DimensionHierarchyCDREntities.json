@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "Description": "",
+  "IsDraft": "No",
+  "StructureType": "BankAccount",
+  "DraftName": "",
+  "HashKey": "ff110312-6d94-45bb-abff-009bbaccbd10",
+  "IsSystemGenerated": "Yes",
+  "SysCreatedDateTime": "2019-07-24T16:22:52Z",
+  "DraftDescription": "",
+  "Name": "SystemGeneratedHierarchyBankAccount",
+  "DeletedVersion": 0,
+  "SysModifiedDateTime": "2019-07-24T16:22:52Z",
+  "FocusState": "NotInitialized",
+  "FocusIsAutomaticUpdateSim_IT": "No",
+  "FocusStateSim_IT": "NotInitialized"
+}

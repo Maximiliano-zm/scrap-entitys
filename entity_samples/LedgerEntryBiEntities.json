@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "PaymentMode": "PE_CHILE",
+  "IsBridgingPosting": "No",
+  "SysRecVersion": 1,
+  "IsExchangeAdjustment": "No",
+  "ConsolidatedCompany": "",
+  "BankDataAreaId": "",
+  "GeneralJournalAccountEntry": 5637219382,
+  "CompanyBankAccount": "",
+  "ThirdPartyBankAccount": ""
+}

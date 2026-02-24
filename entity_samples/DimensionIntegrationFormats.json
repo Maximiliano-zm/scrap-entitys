@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NjgyNjs0NzcwMDk5MTEsNTYzNzE0NDU3Nic=\"",
+  "DimensionFormatName": "Carga De proyectos",
+  "DimensionFormatType": "DataEntityDefaultDimensionFormat",
+  "FinancialDimensionFormat": "CENTRO_COSTO-CLIENTE-PROYECTO-SUCURSAL-FLUJO_EFE",
+  "IsActive": "Yes"
+}

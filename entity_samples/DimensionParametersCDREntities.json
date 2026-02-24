@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzE4MzU2Nzk4OTEsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "Key": 0,
+  "DefaultDimensionUpgradeBatchSize": 20000,
+  "SysModifiedDateTime": "2023-02-10T03:04:26Z",
+  "DimensionSegmentDelimiter": "Hyphen",
+  "DateLastReferenceObjectScan": "2023-02-10T03:04:26Z"
+}

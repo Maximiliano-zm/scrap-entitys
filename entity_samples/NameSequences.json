@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzYn\"",
+  "NameSequence": "FirstMiddleLast",
+  "LanguageId": "ar",
+  "Separator3": "",
+  "Separator2Spaces": 1,
+  "LastPosition": "None",
+  "Separator1Spaces": 1,
+  "SecondPosition": "MiddleName",
+  "ThirdPosition": "LastName",
+  "FirstPosition": "FirstName",
+  "Separator1": "",
+  "Description": "أول، وسط، أخير",
+  "Separator3Spaces": 0,
+  "Separator2": ""
+}

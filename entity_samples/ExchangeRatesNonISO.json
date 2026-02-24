@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzE5MTQ0MzM1MDEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzY7MSw1NjM3MTQ1MzI2Jw==\"",
+  "RateTypeName": "Observado",
+  "FromCurrency": "CLF",
+  "ToCurrency": "CLP",
+  "StartDate": "2019-07-31T12:00:00Z",
+  "Rate": 27953.42,
+  "EndDate": "2019-07-31T12:00:00Z",
+  "ConversionFactor": "One",
+  "RateTypeDescription": "Observado"
+}

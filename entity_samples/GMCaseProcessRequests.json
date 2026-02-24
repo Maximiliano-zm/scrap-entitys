@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzcxODE0NTA5NCw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "RequestId": "GLO-000000002",
+  "RequestDateTime": "2023-03-27T17:54:32Z",
+  "RequestType": "PackingSlip",
+  "Info": "",
+  "DocumentId": "REM-296833",
+  "RequestOriginId": "POWERAPP",
+  "RequestStatus": "Finished",
+  "CaseId": "OS-415081"
+}

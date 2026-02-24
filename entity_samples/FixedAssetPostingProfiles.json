@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE4MDA4MDc4NDEsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "PostingProfileId": "GENERAL",
+  "TransactionType": "Acquisition",
+  "ValueModelId": "FINANCIERO",
+  "AccountGroupings": "GroupId",
+  "AccountRelation": "EQ COMP",
+  "AllocationRuleId": "",
+  "MainAccountIdDisplayValue": "230500032",
+  "Description": "GENERAL",
+  "OffsetMainAccountIdDisplayValue": ""
+}

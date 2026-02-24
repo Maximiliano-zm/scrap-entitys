@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NzU3Nic=\"",
+  "AccountStructure": "SI",
+  "Status": "Active",
+  "Position": 1,
+  "ActiveTo": "1900-01-01T12:00:00Z",
+  "ActiveFrom": "1900-01-01T12:00:00Z",
+  "SegmentCriteria11": "",
+  "SegmentCriteria10": "",
+  "SegmentCriteria05": "\"\";*",
+  "SegmentCriteria04": "\"\";*",
+  "SegmentCriteria07": "",
+  "SegmentCriteria06": "\"\";*",
+  "SegmentCriteria01": "*",
+  "SegmentCriteria03": "\"\";*",
+  "SegmentCriteria02": "\"\";*",
+  "SegmentCriteria09": "",
+  "SegmentCriteria08": ""
+}

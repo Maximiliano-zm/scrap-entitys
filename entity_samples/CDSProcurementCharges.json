@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "gsf",
+  "ChargeCode": "KIT ACC",
+  "MaximumAllowedPurchaseOrderChargeAmount": 0,
+  "WillPurchaseDocumentComparisonIncludeCharge": "Yes",
+  "ChargeClassification": "Blank",
+  "CreditPostingMainAccountIdDisplayValue": "304002106",
+  "DebitPostingMainAccountIdDisplayValue": "",
+  "DebitPostingMethod": "Item",
+  "ChargeDescription": "KIT DE ACCESORIOS",
+  "WillIntrastatInvoiceValueIncludeChargeAmounts": "No",
+  "LedgerName": "GSF",
+  "DebitPostingType": "None",
+  "WillIntrastatStatisticalValueIncludeChargeAmounts": "No",
+  "SalesTaxItemGroupCode": "",
+  "CreditPostingMethod": "LedgerAccount",
+  "ChartOfAccountsName": "COMPARTIDO",
+  "CreditPostingType": "ProdIssue"
+}

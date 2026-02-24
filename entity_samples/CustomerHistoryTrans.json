@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "LineNum": 1,
+  "Voucher": "EURO-000002039",
+  "PaymentDate": "2015-11-03T12:00:00Z",
+  "DescripctionDType": "",
+  "DocumentDate": "2014-11-18T12:00:00Z",
+  "NameGroup": "CLIENTES NACIONALES",
+  "Currency": "CLP",
+  "InvoiceDate": "2014-11-18T12:00:00Z",
+  "CustGroup": "CLI_NAC",
+  "AccountNum": "76823410-8",
+  "Document": "",
+  "PaymentVoucher": "CLI-000682",
+  "AmountInCurrency": -2485580,
+  "Amount": -2485580,
+  "TransDate": "2014-11-18T12:00:00Z",
+  "DueDate": "2014-11-18T12:00:00Z",
+  "Name": "FEDERAL SEGURIDAD MÓVIL S.A.",
+  "DocumentType": "",
+  "Invoice": "7039"
+}

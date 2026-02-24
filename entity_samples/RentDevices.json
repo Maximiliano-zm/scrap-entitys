@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzY4ODg0NzUwNiw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "RentDeviceId": "CJXY50",
+  "ClassId": "LOPFRGPEQ",
+  "DeviceId": "CJXY50",
+  "CalendarId": "LEASING",
+  "ModelId": "CTFRG00014",
+  "RentDeviceGroupId": "PERDIDA_T",
+  "DeviceType": "Device",
+  "IsInterCompany": "No",
+  "LocationId": "SANTIAGO",
+  "Name": "CITROEN|BERLINGO BM59 1.6D MT 4X2",
+  "StartDate": "1900-01-01T12:00:00Z",
+  "Stopped": "Yes",
+  "EndDate": "1900-01-01T12:00:00Z",
+  "Location": "",
+  "FuelTankCapacity": 0,
+  "RentItemId": "BR0000000000000-1",
+  "DefaultDimensionDisplayValue": ""
+}

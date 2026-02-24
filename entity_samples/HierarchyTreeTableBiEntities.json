@@ -1,0 +1,17 @@
+{
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "SysDataAreaId": "glo",
+  "SysRecVersion": 906800271,
+  "ParentElementNumber": "",
+  "Path": "",
+  "ElementNumber": "GLO-000001",
+  "HierarchyId": "GLO-000001",
+  "IsRequired": "No",
+  "Name": "OS",
+  "Level": 0,
+  "ElementNodeType": "Node",
+  "SiblingNumber": 1,
+  "SysRowVersionNumber": 0,
+  "ReferenceElementNumber": ""
+}

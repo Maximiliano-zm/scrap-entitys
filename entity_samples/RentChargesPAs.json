@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzE3MzE3NjA5MjksNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "RentChargesItemId": "TLOP",
+  "GMCreatedBy": "AD",
+  "RentChargesGroupId": "LOP",
+  "GMItemName": "TARIFA ALQUILER LOP",
+  "GMCreatedDateTime": "2019-05-17T16:04:31Z",
+  "GMModifiedBy": "simon.almeida",
+  "CalendarId": "LEASING",
+  "GMInvoiceItemType": "TLOP",
+  "GMModifiedDateTime": "2022-01-28T14:48:48Z",
+  "SkipExclusion": "No",
+  "GMIDPriceVariables": "",
+  "GMCollectionTransferItemId": "TLOP-P",
+  "GMCollectionDRA": "No",
+  "CollectedBy": "Period"
+}

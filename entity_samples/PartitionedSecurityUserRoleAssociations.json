@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDIxNyc=\"",
+  "UserId": "FRServiceUser",
+  "SecurityRoleIdentifier": "SYSTEMUSER",
+  "PartitionKey": "initial",
+  "SecurityRoleName": "System user"
+}

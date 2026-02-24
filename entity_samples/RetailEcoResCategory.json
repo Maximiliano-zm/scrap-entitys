@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzIwMjg1OTk0ODIsNTYzNzE0NDU3Nic=\"",
+  "Name": "CATEGORIA DE COMPRA",
+  "EcoResCategoryHierarchy_Name": "CATEGORIAS DE COMPRAS",
+  "EcoResCategory1_Name": "ACTIVO FIJO",
+  "NestedSetRight": 52,
+  "CategoryHierarchy": 5637144576,
+  "DefaultThreshold_PSN": 0,
+  "NestedSetLeft": 1,
+  "IsTangible": "No",
+  "IsActive": "Yes",
+  "ParentCategory": 0,
+  "IsCategoryAttributesInherited": "No",
+  "SharedCategory_CategoryId": "",
+  "InstanceRelationType": 3338,
+  "AxRecId": 5637144576,
+  "Code": "CATEGORIA DE COMPRA",
+  "Level": 1,
+  "ChangeStatus": "NotApplicable",
+  "PKWiUCode": "",
+  "EcoResCategoryHierarchy1_Name": "CATEGORIAS DE COMPRAS"
+}

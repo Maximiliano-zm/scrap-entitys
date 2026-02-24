@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzI4NTc4ODEwLDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "DateIntervalCode": "1 año",
+  "Description": "Un año",
+  "EndFunctionAdjustment": "None",
+  "StartAdjustmentUnit": "Day",
+  "StartFunction": "Start",
+  "EndAdjustmentUnit": "Day",
+  "LockedStartDate": "1900-01-01T12:00:00Z",
+  "EndPeriodTypeAdjustment": "None",
+  "StartChange": 0,
+  "LockedEndDate": "1900-01-01T12:00:00Z",
+  "StartPeriodTypeAdjustment": "None",
+  "EndFunction": "End",
+  "EndPeriodType": "Year",
+  "EndChange": 0,
+  "StartFunctionAdjustment": "None",
+  "StartPeriodType": "Year"
+}

@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzE2ODgwOTY1OTAsNTYzNzE0NDU3Nic=\"",
+  "SourceKey": 5637144576,
+  "IsPrivate": "No",
+  "IsPrimary": "Yes",
+  "SysModifiedBy": "PV",
+  "IsRoleDelivery": "No",
+  "IsPrimaryTaxRegistration": "No",
+  "IsRoleBusiness": "No",
+  "IsPostalAddress": "Yes",
+  "Party": 5637145326,
+  "AssignmentDate": "1900-01-01T00:00:00Z",
+  "PostalAddressRoles": "Invoice",
+  "IsLocationOwner": "Yes",
+  "IsRoleHome": "No",
+  "IsRoleInvoice": "Yes",
+  "Location": 5637144576,
+  "AttentionToAddressLine": ""
+}

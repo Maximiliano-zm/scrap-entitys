@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzI0NjA3MjQ5Niw1NjM3MTQ4MzI2Jw==\"",
+  "dataAreaId": "glo",
+  "Posted": "Yes",
+  "JournalId": "GLO-10038",
+  "Description": "Diario de Recaudo de Alquiler",
+  "JournalIdOriginal": "",
+  "BlockUserId": "",
+  "CurrencyCode": "",
+  "SessionLoginDateTime": "1900-01-01T00:00:00Z",
+  "JournalType": "Rental",
+  "JournalNameId": "Alquiler",
+  "PostedDateTime": "2019-08-16T15:58:29Z",
+  "BlockUserGroupId": "",
+  "GMApproval": "Approved",
+  "SessionId": 0,
+  "NumOfLines": 1,
+  "PostedUserId": "mario.salazar",
+  "SystemBlocked": "No",
+  "DefaultDimensionDisplayValue": "GLO\\-GDR\\-VTARENT-13989977\\-6-PRY018744-SCL-",
+  "DeletePostedLines": "No"
+}

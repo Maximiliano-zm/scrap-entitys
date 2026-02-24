@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzIwNTQyNDgwMCw1NjM3MTQ0NTc3Jw==\"",
+  "dataAreaId": "gsf",
+  "PurchaseOrderNumber": "000010",
+  "PurchaseOrderLineNumber": 1,
+  "ChargeLineNumber": 1,
+  "ProportionalChargeAmount": 0,
+  "ChargeDescription": "KIT DE ACCESORIOS",
+  "SalesTaxGroupCode": "NAC",
+  "ChargeAccountingCurrencyCode": "CLP",
+  "PurchaseChargeCode": "KIT ACC",
+  "SalesTaxItemGroupCode": "",
+  "ChargeCategory": "Fixed",
+  "IsIntercompanyCharge": "No",
+  "IntercompanyChargePercentage": 0,
+  "ChargePercentage": 0,
+  "UnitChargeAmount": 0,
+  "FixedChargeAmount": 270000,
+  "ExternalChargeAmount": 0
+}

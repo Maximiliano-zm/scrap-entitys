@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzU3MDYzOTAzOCw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "VendorGroupId": "PR_ACCE_RE",
+  "Description": "PROVEEDORES ACCESORIOS REPUESTOS",
+  "DefaultTaxGroupCode": "NAC",
+  "AccountingCurrencyExchangeRateType": "",
+  "DefaultPaymentTermName": "",
+  "VendorAccountNumberSequence": "",
+  "ClearingPeriodPaymentTermName": "",
+  "IsExcludedFromSearchResults": "No",
+  "ReportingCurrencyExchangeRateType": "",
+  "DefaultDimensionDisplayValue": "",
+  "IsPublicSector_IT": "No"
+}

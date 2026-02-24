@@ -1,0 +1,23 @@
+{
+  "dataAreaId": "glo",
+  "CurrencyCode": "CLP",
+  "dataAreaId1": "glo",
+  "ItemID": "TLOP",
+  "OrderAccount": "14118710-4",
+  "InventLocationId": "VEH_MATRIZ",
+  "WorkerSalesTaker": 0,
+  "InventTransId": "GLO-028131",
+  "TransDate": "2019-08-18T12:00:00Z",
+  "SalesGroup": "",
+  "InvoiceAccount": "14118710-4",
+  "DiscountIntervalID": 0,
+  "Direction": "Debit",
+  "NetSales": 553519,
+  "InvoiceOrigin": "Project",
+  "DefaultDimension": 5637171901,
+  "Discount": 0,
+  "SalesPrice": 553519,
+  "COGS": 0,
+  "LedgerDimension": 5637146078,
+  "Quantity": 1
+}

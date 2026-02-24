@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzE1NjA3MDkwMjksNTYzNzE2NDA4NCc=\"",
+  "PostalAddressLocationId": "000021387",
+  "ElectronicAddressId": "000006762",
+  "IsInstantMessage": "No",
+  "Purpose": "Business",
+  "Locator": "https://tostaduriaelgranero.cl/",
+  "LocationId": "000021405",
+  "IsPrimary": "No",
+  "Description": "OSCAR MAXIMILIANO BRUNA MALBRAN",
+  "Extension": "",
+  "InternationalCallingCode": "",
+  "Type": "Phone",
+  "IsPrivate": "No",
+  "IsMobile": "No",
+  "RetailMarketingOptIn": "No"
+}

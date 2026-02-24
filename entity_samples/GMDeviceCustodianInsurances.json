@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "ValidFrom": "1900-01-01T12:00:00Z",
+  "GMDeviceInvoice": "103420",
+  "Deductible": 0,
+  "GMDeviceInsurancePolicy": "300074124",
+  "GMDeviceObs": "PT + RC",
+  "Product_Type": "LI_PTRC_SD",
+  "ValidTo": "2020-07-31T12:00:00Z",
+  "Product_Account": "REALE",
+  "GMDeviceEndorsement": "0",
+  "GMDeviceItem": "1",
+  "DeviceMasterId": "MG0007086",
+  "Party_PartyNumber": "000000201"
+}

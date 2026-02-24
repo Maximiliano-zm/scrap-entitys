@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "TypeId": "RVT",
+  "ApprovalLimit": 0,
+  "ApprovalLimitErrorType": null,
+  "Description": "REVISION TECNICA",
+  "SchedDirection": "Forward",
+  "SchedLink": "SS",
+  "CheckApprovalLimit": "No",
+  "GMDeviceUsageQty": 0
+}

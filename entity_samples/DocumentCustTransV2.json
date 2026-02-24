@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE2NDAzNzkyNjMsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "CustTransRecId": 5637144576,
+  "TransDate": "2019-07-31T12:00:00Z",
+  "Voucher": "DGC-0023172",
+  "Invoice": "",
+  "AmountCur": -33105,
+  "DataArea": "glo",
+  "TransType": "GeneralJournal",
+  "AccountNum": "5077097-4",
+  "TransTypeStr": "GeneralJournal"
+}

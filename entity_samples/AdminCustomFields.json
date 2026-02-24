@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU4NSc=\"",
+  "dataAreaId": "GLO",
+  "LegalEntityId": "GLO",
+  "RefTableId": 1647,
+  "RefFieldId": 75,
+  "MethodName": "",
+  "Visibility": "Display",
+  "TableName": "",
+  "ShowInForm": "Yes",
+  "LocalisedLabelName": "Id. de proyecto",
+  "LabelName": "Id. de proyecto",
+  "FieldName": "ProjId"
+}

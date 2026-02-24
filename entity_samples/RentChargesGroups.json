@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "RentChargesGroupId": "C.I.",
+  "ChargeFullUnits": "No",
+  "Name": "CUOTA INICIAL",
+  "CollectedBy": "Period",
+  "PrintOrder": 0,
+  "ApplyRelCharges": "No",
+  "RateMethod": "TradeAgreements",
+  "DisregardMinQty": "No",
+  "IsSteppedRate": "No",
+  "CalendarId": "LEASING"
+}

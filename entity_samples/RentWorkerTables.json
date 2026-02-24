@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzY3MzExMjE0OSw1NjM3MTQ0NTc2OzAsMCc=\"",
+  "dataAreaId": "glo",
+  "HcmWorker_PersonnelNumber": "10057921-9",
+  "UseFromDateOnly": "No",
+  "DefaultRentItemBrowserMode": "Hierarchy",
+  "DefaultIntercopamyLegalEntity": "",
+  "DefaultPickupTime": 28800,
+  "DefaultPeriodCode": "",
+  "HcmWorker2_PersonnelNumber": "10057921-9",
+  "DefaultReturnLocationId": "SANTIAGO",
+  "DefaultCategoryHierarchyName": "",
+  "UseDefaultsInRentalBrowser": "No",
+  "HcmWorker1_PersonnelNumber": "10057921-9",
+  "DefaultCollectionPeriodId": "Mensual",
+  "DefaultPickupLocationId": "SANTIAGO",
+  "DefaultIntercompanyLocationId": "",
+  "InspectionLocationId": "SANTIAGO",
+  "DefaultDimensionDisplayValue": "",
+  "DefaultScheduledReturnTime": 64800
+}

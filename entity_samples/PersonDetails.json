@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PartyNumber": "000000706",
+  "ValidFrom": "2012-09-11T00:00:00Z",
+  "ValidTo": "2154-12-31T00:00:00Z",
+  "MilitaryServiceEndDate": "1900-01-01T12:00:00Z",
+  "NumberOfDependents": 0,
+  "IsExpatriateRulingApplicable": "No",
+  "IsDisabledVeteran": "No",
+  "MaritalStatus": "None",
+  "ExpatriateRulingValidTo": "1900-01-01T12:00:00Z",
+  "MilitaryServiceStartDate": "1900-01-01T12:00:00Z",
+  "ExpatriateRulingValidFrom": "1900-01-01T12:00:00Z",
+  "VeteranStatusId": "",
+  "BenefitMaritalStatusDate": "1900-01-01T12:00:00Z"
+}

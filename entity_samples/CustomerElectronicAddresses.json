@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzIwODY1MDMyMDQsNTYzNzE0NjA3NjsxLDU2MzcxNTIwNzY7MSw1NjM3MTQ2ODI2Jw==\"",
+  "dataAreaId": "glo",
+  "ElectronicAddressId": "000000013",
+  "CustomerAccount": "76238714-K",
+  "IsPrivate": "No",
+  "Description": "",
+  "IsPrimary": "No",
+  "LocationId": "000001102",
+  "Locator": "+56227574443",
+  "Type": "Phone",
+  "Purpose": "Business",
+  "IsMobilePhone": "No",
+  "IsInstantMessage": "No",
+  "LocatorExtension": "",
+  "CountryRegionCode": ""
+}

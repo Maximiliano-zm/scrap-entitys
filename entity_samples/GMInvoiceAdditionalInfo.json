@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"Jzk5NzY4NTM0LDU2MzcxNDQ1NzY7NjExNjE5NTM5LDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "EInvoiceTableRecId": 5637144576,
+  "GMCreatedBy": "mario.salazar",
+  "Folio": 10412,
+  "JourType": "CreditNote",
+  "Status": "Sent",
+  "GMCreatedDateTime": "2019-08-06T16:38:54Z",
+  "PDF": "http://webdte1908.acepta.com/v01/C4AD8921213412F3E6F107DBC76C7089E3463631?k=dabe3699286044d19568477e71dfc8b0",
+  "LegalCodeId": "61",
+  "GMDataAreaId": "glo",
+  "Response": "OK|99525100-0|61|10412|2019-08-06|10044687-1|http://webdte1908.acepta.com/v01/C4AD8921213412F3E6F107DBC76C7089E3463631?k=dabe3699286044d19568477e71dfc8b0|\r",
+  "Request": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"T61F10412\"><Encabezado><IdDoc><TipoDTE>61</TipoDTE><Folio>10412</Folio><FchEmis>2019-08-06</FchEmis><FchVenc>2019-08-06</FchVenc></IdDoc><Emisor><RUTEmisor>99525100-0</RUTEmisor><RznSoc>GAMA LEASING OPERATIVO SPA</RznSoc><GiroEmis>ARRIENDO DE VEHÍCULOS AUTOMOTORES SIN CHOFER</GiroEmis><Acteco>771000</Acteco><DirOrigen>AMÉRICO VESPUCIO NORTE EXPRESS - 1300</DirOrigen><CmnaOrigen>PUDAHUEL</CmnaOrigen><CiudadOrigen>SANTIAGO</CiudadOrigen></Emisor><Receptor><RUTRecep>10044687-1</RUTRecep><RznSocRecep>PATRICIO ANDRES DURAN AVILA</RznSocRecep><GiroRecep>OTRAS ACTIV. DE SERV. PERSONALES N.C.P.</GiroRecep><CorreoRecep>patricio.duran@hotmail.com</CorreoRecep><DirRecep>CAMINO TURISTICO - 11750</DirRecep><CmnaRecep>LO BARNECHEA</CmnaRecep><CiudadRecep>SANTIAGO</CiudadRecep></Receptor><Transporte><Patente /><DirDest>CAMINO TURISTICO - 11750</DirDest><CmnaDest>LO BARNECHEA</CmnaDest><CiudadDest>SANTIAGO</CiudadDest></Transporte><Totales><MntExe>10000</MntExe><MntTotal>10000</MntTotal></Totales></Encabezado><Detalle><NroLinDet>0001</NroLinDet><NmbItem>SERVICIO</NmbItem><DscItem>NOTA DE CRÉDITO VENTA BATERÍA</DscItem><QtyItem>1.00</QtyItem><PrcItem>10000</PrcItem><MontoItem>10000</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>34</TpoDocRef><FolioRef>68700</FolioRef><FchRef>2019-08-02</FchRef><CodRef>1</CodRef></Referencia></Documento></DTE>"
+}

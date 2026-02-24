@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzE2ODgwOTY1OTAsNTYzNzE0NDU3Nic=\"",
+  "PartyNumber": "000000001",
+  "LocationId": "000000001",
+  "Purpose": "Invoice",
+  "IsLocationOwner": "Yes",
+  "IsPrimary": "Yes",
+  "IsPrivate": "No"
+}

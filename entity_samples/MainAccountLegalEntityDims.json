@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxMDk5MTU2NjAsNTYzNzE0NTMyNjsxNjU1MDQ5NjQ2LDU2MzcxNDUzMjcn\"",
+  "dataAreaId": "GLO",
+  "MainAccountLegalEntityId": "56371445765637145327",
+  "MainAccountType": "Total",
+  "Name": "ACTIVO CORRIENTE",
+  "PostingType": "None",
+  "LegalEntityRecId": 5637145327,
+  "MainAccountId": "110000000",
+  "LegalEntity": "GLO",
+  "ChartOfAccounts": "COMPARTIDO",
+  "AccountCategoryDescription": "",
+  "ChartOfAccountsRecId": 5637145326,
+  "MainAccountRecId": 5637144576,
+  "MainAccountCategory": ""
+}

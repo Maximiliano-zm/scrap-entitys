@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNSc=\"",
+  "SecurityRoleIdentifier": "HCMEMPLOYEE",
+  "ContextString": "",
+  "AccessToSensitiveData": false,
+  "Description": "Worker in employment relationship with legal entities",
+  "SecurityRoleName": "Employee",
+  "UserLicenseType": "Enterprise"
+}

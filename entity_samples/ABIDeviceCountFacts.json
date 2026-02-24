@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzExOTM4Mjc5NzcsNTYzNzE0NDU3NjswLDA7MCwwOzExMDE3NjYwNzUsNTYzNzE1MDA3OSc=\"",
+  "dataAreaId": "glo",
+  "DeviceId": "BGST20",
+  "ItemId": "BR0000000000000-1",
+  "PurchOrderDate": "1900-01-01T12:00:00Z",
+  "SalesOrderDate": "1900-01-01T12:00:00Z",
+  "SalesInvoiceDate": "1900-01-01T12:00:00Z",
+  "PurchInvoiceDate": "1900-01-01T12:00:00Z",
+  "SalesInventRefId": "",
+  "PurchId": "",
+  "SalesCustAccount": "",
+  "PurchInvoiceAccount": "",
+  "SalesInvoiceAccount": "",
+  "WorkerSalesResponsible": 0,
+  "WorkerPurchPlacer": 0,
+  "DataAreaId1": "glo",
+  "EstimatedArrivalDate": "1900-01-01T12:00:00Z",
+  "Qty": 1,
+  "VendAccount": "",
+  "RegistrationDate": "1900-01-01T12:00:00Z",
+  "InventLocationId": ""
+}

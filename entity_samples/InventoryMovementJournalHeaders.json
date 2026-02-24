@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzczNzY5NDAwOSw1NjM3MTQ0NTc3Jw==\"",
+  "dataAreaId": "glo",
+  "JournalNumber": "DINV-0000002",
+  "IsPosted": "Yes",
+  "Description": "DIARIO DE AJUSTES DE INVENTARIO",
+  "DefaultWarehouseId": "",
+  "ReservationMode": "None",
+  "PostingDetailLevel": "Detail",
+  "DefaultInventorySiteId": "",
+  "JournalNameId": "AJUSTES",
+  "VoucherNumberSelectionRule": "DateChange",
+  "PostedDateTime": "2019-08-05T01:37:01Z",
+  "VoucherNumberAllocationRule": "Post",
+  "VoucherNumberSequenceCode": "Gest_475",
+  "AreLinesDeletedAfterPosting": "No",
+  "PostedUserId": "cristian.castro"
+}

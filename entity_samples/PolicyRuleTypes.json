@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PolicyType": "ApprovalPolicy",
+  "RuleName": "DefaultSigningLimit",
+  "PolicyName": "HRPDefaultSigningLimitRule",
+  "IncludeParentRule": "Yes",
+  "IsPrecedenceSupported": "Yes",
+  "Description": ""
+}

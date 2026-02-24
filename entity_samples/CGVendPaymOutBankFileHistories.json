@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzYyODM0ODU2LDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "JournalNum": "GLO-130398",
+  "Filename": "GLO-130398_PROV_995251000_201899287_04112025_001.TXT",
+  "FileType": "Payment",
+  "Status": "Error",
+  "ErrorInfo": "",
+  "Info": "",
+  "BankAccountId": "ITAU",
+  "Observations": "",
+  "CounterRetry": 1
+}

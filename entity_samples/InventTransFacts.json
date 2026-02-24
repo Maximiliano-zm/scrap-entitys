@@ -1,0 +1,18 @@
+{
+  "dataAreaId": "glo",
+  "CurrencyCode": "CLP",
+  "dataAreaId1": "glo",
+  "TransDate": "2019-07-31T12:00:00Z",
+  "InventLocationId": "REP_CONCEP",
+  "AMDeviceId": "",
+  "ReferenceCategory": "InventTransaction",
+  "VendorAccountNum": "",
+  "ItemId": "M100-P5M-N-CIB91",
+  "PurchaseQuantity": 0,
+  "Value": 407340,
+  "Qty": 45,
+  "SalesCostValue": 0,
+  "OutflowValue": 0,
+  "PurchaseValue": 0,
+  "OutflowQuantity": 0
+}

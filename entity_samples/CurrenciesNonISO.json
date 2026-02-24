@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEyNDczNzQ2MDgsNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzYn\"",
+  "CurrencyCode": "AED",
+  "RoundingMethodPurchaseOrders": "Ordinary",
+  "RoundingMethodPrices": "Ordinary",
+  "Name": "UAE Dirham",
+  "Symbol": "",
+  "RoundingMethodSalesOrders": "Ordinary",
+  "ReferenceCurrencyForTriangulation": "No",
+  "RoundingRuleFixedAssetDepreciation": 0,
+  "CurrencyGender": "Male",
+  "RoundingRulePurchaseOrders": 0,
+  "GeneralRoundingRule": 0,
+  "RoundingMethodFixedAssetDepreciation": "Ordinary",
+  "RoundingRuleSalesOrders": 0,
+  "RoundingRulePrices": 0
+}

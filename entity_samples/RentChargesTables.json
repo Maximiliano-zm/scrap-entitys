@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzE3MzE3NjA5MjksNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "RentChargesItemId": "TLOP",
+  "RentChargesGroupId": "LOP",
+  "IncludedUsageCalcMethod": "PerPeriod",
+  "RemoveDeviceLineLink": "No",
+  "ApplyRelCharges": "No",
+  "CalendarId": "LEASING",
+  "UsageBracketCalcMethod": "Accumulative",
+  "OncePerOrder": "No",
+  "FuelCharge": "No",
+  "SkipExclusion": "No",
+  "CollectOnce": "No",
+  "TransportChargeType": "None",
+  "ExcessUsageChargesItemId": "",
+  "CollectedBy": "Period",
+  "GMCollectionDRA": "No",
+  "GMInvoiceItemType": "TLOP",
+  "GMIDPriceVariables": "",
+  "GMCollectionTransferItemId": "TLOP-P"
+}

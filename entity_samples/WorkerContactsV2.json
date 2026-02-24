@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzE4NTA4NzIxLDU2MzcxNDY5OTQ7MSw1NjM3MTYzOTYxOzEsNTYzNzE1ODcxMTsxNzMxODM1NjQ1LDU2MzcxNTQ1OTQn\"",
+  "PersonnelNumber": "8826878-4",
+  "Type": "Email",
+  "Locator": "",
+  "Description": "",
+  "IsMobilePhone": "No",
+  "CountryRegionCode": "",
+  "Purpose": "Home",
+  "LocatorExtension": "",
+  "LocationId": "000021831",
+  "IsPrimary": "Yes",
+  "IsPrivate": "No"
+}

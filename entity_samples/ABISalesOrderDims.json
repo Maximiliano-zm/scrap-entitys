@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzEyOTgyMTA2OTYsNTYzNzE0NTM2NSc=\"",
+  "dataAreaId": "rar",
+  "SalesId": "PV-000000003",
+  "SalesGroup": "",
+  "CustGroup": "CLI_NAC",
+  "ReceiptDateRequested": "2019-08-07T12:00:00Z",
+  "ProjId": "",
+  "ShippingDateConfirmed": "1900-01-01T12:00:00Z",
+  "TaxGroup": "NAC",
+  "PurchId": "",
+  "CustAccount": "11808233-8",
+  "PriceGroupId": "",
+  "SalesPoolId": "",
+  "SalesStatusName": "Invoiced",
+  "QuotationId": "",
+  "ReceiptDateConfirmed": "1900-01-01T12:00:00Z",
+  "DeliveryName": "RAMON ARTURO VILLALOBOS HENRIQUEZ",
+  "DeliveryDate": "2019-08-07T12:00:00Z",
+  "SalesStatus": "Invoiced"
+}

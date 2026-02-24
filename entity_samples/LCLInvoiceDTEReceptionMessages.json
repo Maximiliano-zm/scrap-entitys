@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzEwMDM3MDcxNDMsNTYzNzE0NDg4Mic=\"",
+  "dataAreaId": "glo",
+  "MessageId": "GLO-000001180",
+  "Notification": "Sent",
+  "PdfAzBlobId": "",
+  "ApprovalStatus": "Approved",
+  "TotalAmount": 749748,
+  "IssueDate": "2023-08-23T12:00:00Z",
+  "UriPublicPdf": "http://windte2308.acepta.com/v01/803763E3C23066223E20B47294FCD4A904094A84",
+  "Excluded": "No",
+  "Folio": "304590",
+  "NotificationResponse": "http://webdte2308.acepta.com/v01/2E6736B37B7FD13FA15ACA65937A37FC8D3505AB?k=eac65235f234eac995d11bbc897e4eb3",
+  "PurchOrder": "959015",
+  "MessageStatus": "Error",
+  "XmlAzBlobId": "92379000/92379000-33-304590.xml",
+  "TypeDoc": "33",
+  "VendorRut": "92379000-4",
+  "GMNotificationARMResponse": ""
+}

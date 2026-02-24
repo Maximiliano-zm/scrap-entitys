@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxLDU2MzcxNDYwNzYn\"",
+  "dataAreaId": "glo",
+  "Name": "HORAS",
+  "SetVoucherDateTo": "ProjPeriodEnd",
+  "Description": "REGISTRO DE HORAS",
+  "JournalType": "Hour",
+  "DetailSummary": "Detail",
+  "NewVoucherBy": "DateChange",
+  "SelectionBy": "Post",
+  "AreLinesDeletedAfterPosting": "No",
+  "Approve": "",
+  "NumberSequenceCode": "Proj_1",
+  "ShowStartOrEndTimes": "No"
+}

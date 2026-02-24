@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "Key": 0,
+  "DefaultEnrollmentReasonCodeId": "",
+  "DefaultReopenReasonCodeId": "",
+  "HideLegacyBenefitForms": "No",
+  "NewHireEnrollmentPeriod": 0,
+  "NewHireEligible": "No",
+  "LifeEventsEnabled": "No",
+  "BenefitsVerificationForEss": "",
+  "CountryRegionId": "",
+  "DefaultRateChangeReasonCodeId": "",
+  "DefaultPayFrequencyId": "",
+  "DefaultCancelReasonCodeId": "",
+  "DefaultLifeEventReasonCodeId": ""
+}

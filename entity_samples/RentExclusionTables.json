@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "ExclusionId": "GLO-006755",
+  "Description": "devuelta 02-08-19",
+  "ExclusionItem": "No",
+  "Qty": 0,
+  "RentCode": "Table",
+  "SalesUnit": "",
+  "CollectedTo": "1900-01-01T12:00:00Z",
+  "ExclusionCode": "DHEUN",
+  "ExclusionDate": "2019-08-03T12:00:00Z",
+  "EndDate": "2019-08-31T12:00:00Z",
+  "Posted": "No",
+  "RentRelations": "GLO-004151"
+}

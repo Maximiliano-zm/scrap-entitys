@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "RecallId": "GLO-10001",
+  "RecallLetterTransId": "GLO000000001",
+  "DeviceMasterId": "103233",
+  "LogisticsPostalAddress_ValidFrom": "1900-01-01T00:00:00Z",
+  "DirPartyTable_PartyNumber": "",
+  "PropertyId": "",
+  "LogisticsLocation_LocationId": "",
+  "RecallStatus": "Created",
+  "NotifiedDate": "1900-01-01T12:00:00Z",
+  "Notified": "None",
+  "WrkCtrId": "",
+  "Email": "",
+  "CaseId": "",
+  "ClosedDate": "1900-01-01T12:00:00Z",
+  "DefaultDimensionDisplayValue": "",
+  "ChassisNumber": "VR7EFBHYBLJ505486"
+}

@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzE5MDAwNTY1MDksNTYzNzE0NDU3Nic=\"",
+  "ClientID": "c0e93e62-c9bf-435e-a022-c4f9465d1d3a",
+  "TileFilterColumnName": "ID",
+  "PowerBIAPIAddress": "https://api.powerbi.com/beta/myorg",
+  "RedirectUrl": "https://gama.operations.dynamics.com/oauth",
+  "ApplicationKey": "OH6@09[Ekf0+BSWhl_XnTJOuqK-T*.t0",
+  "TenantID": "gamaleasingcsp.onmicrosoft.com",
+  "ApplyTileFilter": true,
+  "IsEnabled": true,
+  "AzureADAuthorityUri": "https://login.windows.net",
+  "TileFilterTableName": "Entities",
+  "AzureADPowerBIApiResourceUri": "https://analysis.windows.net/powerbi/api"
+}

@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzcxMzcxMDYwMiw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "RecId1": 5637144576,
+  "RecordRut_LCL": "52005075-2",
+  "RiskResolution": "Acepted",
+  "GesintelSavedDate": "2024-09-02T12:00:00Z",
+  "RecordAccount": "52005075-2",
+  "RiskCaseId": "GLO-006667",
+  "RefTableId": 7669,
+  "RiskResult": "Rejected",
+  "RecordName": "C&G ABOGADOS LIMITADA",
+  "RefTableName": "Empresas proveedoras",
+  "GesintelCheck": "Orange",
+  "PdfUrlGesintel": "https://www.amlupdate.com/mvc/getPDFBusquedaUnica/2024-26b11949-8ff8-4fe5-9fc7-97dbb95d0d2d.pdf"
+}

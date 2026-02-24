@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzI3MzQ0MSc=\"",
+  "StagingField": "DESCRIPTION",
+  "Entity": "ReferenceProcess_FiscalDocumentSourceTextEntity",
+  "TargetTable": "FiscalDocumentSourceTextEntity",
+  "ShortStagingField": "DESCRIPTION",
+  "IsAutoManual": "No",
+  "TargetField": "DESCRIPTION",
+  "RecVersionValue": 1,
+  "TargetDataSourceName": "FiscalDocumentSourceTextEntity",
+  "EntityLabel": "ReferenceProcess_FiscalDocumentSourceTextEntity",
+  "IsRequired": "No",
+  "DataSourceName": "FiscalDocumentSourceText_BR",
+  "FieldLength": 60,
+  "isFieldEnabled": "Yes",
+  "FieldAOTName": "Description",
+  "DataSourceField": "Name",
+  "FieldDataTypeValue": "String",
+  "IsSystem": "No",
+  "ArrayIndex": 1
+}

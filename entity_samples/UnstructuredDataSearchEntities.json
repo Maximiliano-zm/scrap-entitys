@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzY0NDk3NDcxLDU2MzcxNDUzMjYn\"",
+  "dataAreaId": "GLO",
+  "DocuRefRecId": "e3023377-9f44-4443-b31b-24be79b33e54",
+  "FileContents": null,
+  "FileType": "",
+  "Name": "CARGAR REPUESTOS",
+  "TypeId": "Nota",
+  "Restriction": "Internal",
+  "StorageProviderId": "None",
+  "RefTableId": 15814,
+  "ActualCompanyId": "glo",
+  "RefCompanyId": "glo",
+  "RefRecId": 5637145326,
+  "RefTableName": ""
+}

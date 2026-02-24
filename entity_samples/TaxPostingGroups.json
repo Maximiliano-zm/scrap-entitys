@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzI4ODgyNjIwMiw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "TaxPostingGroupCode": "IVA",
+  "TaxReceivableShortTermMainAccountIdDisplayValue": "",
+  "UseTaxPayableMainAccountIdDisplayValue": "",
+  "TaxFromCustomerCashDiscountMainAccountIdDisplayValue": "",
+  "Description": "REGISTRO IVA",
+  "TaxReceivableLongTermMainAccountIdDisplayValue": "",
+  "TaxSettlementMainAccountIdDisplayValue": "",
+  "TaxIncomingDifferenceMainAccountIdDisplayValue": "",
+  "TaxReceivableMainAccountIdDisplayValue": "412000300",
+  "TaxOutgoingDifferenceMainAccountIdDisplayValue": "",
+  "TaxUnrealizedReceivablesMainAccountIdDisplayValue": "",
+  "TaxFromVendorCashDiscountMainAccountIdDisplayValue": "",
+  "UseTaxMainAccountIdDisplayValue": "",
+  "TaxPayableMainAccountIdDisplayValue": "110005423",
+  "TaxOutgoingDiffOffsetMainAccountIdDisplayValue": "",
+  "TaxUnrealizedPayablesMainAccountIdDisplayValue": "",
+  "TaxIncomingDiffOffsetMainAccountIdDisplayValue": "",
+  "TaxSalesExpenseMainAccountIdDisplayValue": ""
+}

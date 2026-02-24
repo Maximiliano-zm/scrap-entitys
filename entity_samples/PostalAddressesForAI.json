@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzE3NTkxNDAzODIsNTYzNzE0NjA3Nic=\"",
+  "ValidFrom": "2019-03-13T16:05:14Z",
+  "State": "RM",
+  "County": "131",
+  "CountryRegionId": "CHL",
+  "City": "Pudahuel",
+  "PostBox": "",
+  "StreetNumber": "1300",
+  "DistrictName": "",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "Address": "AV. AMERICO VESPUCIO NORTE EXPRESS\n1300 Pudahuel, \nREGIÓN METROPOLITANA DE SANTIAGO, %1",
+  "ZipCode": "",
+  "Street": "AV. AMERICO VESPUCIO NORTE EXPRESS"
+}

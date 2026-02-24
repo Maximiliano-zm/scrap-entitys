@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEzNDY5NzA3OTksNTYzNzE1MjgyNic=\"",
+  "dataAreaId": "glo",
+  "JournalNumber": "DINV-0000211",
+  "IsPosted": "Yes",
+  "Description": "Traspaso repuestos MAT/COP",
+  "DefaultWarehouseId": "REP_MATRIZ",
+  "ReservationMode": "None",
+  "PostingDetailLevel": "Summary",
+  "DefaultInventorySiteId": "GLO",
+  "JournalNameId": "TRFINV",
+  "VoucherNumberSelectionRule": "DateChange",
+  "PostedDateTime": "2019-08-26T13:06:07Z",
+  "VoucherNumberAllocationRule": "Post",
+  "VoucherNumberSequenceCode": "Gest_475",
+  "AreLinesDeletedAfterPosting": "No",
+  "PostedUserId": "sebastian.ortega"
+}

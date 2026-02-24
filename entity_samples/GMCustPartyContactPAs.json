@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzIwODY1MDMyMDQsNTYzNzE0NjA3NjsxLDU2MzcxNTIwNzY7MCwwOzEsNTYzNzE0NjgyNjsxMjk2ODA4MDI3LDU2MzcxNDUzMjY7ODQxMzAwMTQyLDU2MzcxNDQ1NzYn\"",
+  "PartyNumber": "000000001",
+  "ElectronicAddressId": "000000013",
+  "IsMobilePhone": "No",
+  "IsInstantMessage": "No",
+  "Name": "GAMA SERVICIOS FINANCIEROS S.A.",
+  "CountryRegionCode": "",
+  "RUT": "76238714-K",
+  "Purpose": "Business",
+  "Locator": "+56227574443",
+  "LocatorExtension": "",
+  "LocationId": "000001102",
+  "Description": "",
+  "IsPrimary": "No",
+  "Type": "Phone",
+  "IsPrivate": "No"
+}

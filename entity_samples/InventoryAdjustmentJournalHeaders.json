@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzE1ODQzNTMzLDU2MzcxNDQ1OTUn\"",
+  "dataAreaId": "glo",
+  "JournalNumber": "DINV-0000020",
+  "IsPosted": "Yes",
+  "Description": "PERDIDAS Y GANANCIAS",
+  "DefaultWarehouseId": "",
+  "ReservationMode": "None",
+  "PostingDetailLevel": "Detail",
+  "DefaultInventorySiteId": "",
+  "JournalNameId": "P&G",
+  "VoucherNumberSelectionRule": "DateChange",
+  "PostedDateTime": "2019-08-05T02:02:41Z",
+  "VoucherNumberAllocationRule": "Post",
+  "VoucherNumberSequenceCode": "Gest_475",
+  "AreLinesDeletedAfterPosting": "No",
+  "PostedUserId": "cristian.castro"
+}

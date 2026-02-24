@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzE0ODcwMzg1NjUsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "CodeId": "33",
+  "LegalBookType": "PurchBook",
+  "Electronic": "No",
+  "AmountSign": "Positive",
+  "Description": "FACTURA AFECTA ELECTRÓNICA",
+  "Type": "Invoice",
+  "Exempt": "No"
+}

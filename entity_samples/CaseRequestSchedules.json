@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "AMCaseRequestTable_RequestId": "100000",
+  "DeviceId": "",
+  "DeviceDataAreaId": "glo",
+  "WrkCtrGroupId": "",
+  "CaseGroupId": "",
+  "StartDateTime": "2019-08-08T12:00:00Z",
+  "CustAccount": "96801810-8",
+  "EndDateTime": "1900-01-01T00:00:00Z",
+  "ScheduleDataAreaId": "glo",
+  "WrkCtrId": "",
+  "RentId": "",
+  "CaseTypeId": "",
+  "CaseId": "",
+  "RentDataAreaId": "",
+  "SchedDirection": "Forward"
+}

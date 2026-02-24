@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzIwODMyNzE5MzksNTYzNzE0NDU3NjsxLDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "ItemNumber": "TLOP",
+  "StorageDimensionGroupName": "SERVICIOS",
+  "ProductDefaultWarehouseId": "VEH_MATRIZ",
+  "IsWarehouseLocationDimensionActive": "No",
+  "SearchName": "CARGOS DE ALQUILER",
+  "IsAdvancedWarehouseEnabled": "No",
+  "ProductDefaultWarehouseLocationId": "",
+  "ProductDefaultSiteId": "GLO"
+}

@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzE2Mjc0OTUwMjksNTYzNzE0NDU3Nic=\"",
+  "PositionId": "000004",
+  "ValidFrom": "2019-08-01T04:00:00Z",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "ReasonCodeId": "WF Gastos",
+  "IsPrimaryPosition": "Yes",
+  "PersonnelNumber": "13989977-6"
+}

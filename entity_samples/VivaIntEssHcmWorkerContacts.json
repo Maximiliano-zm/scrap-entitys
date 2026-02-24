@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzY2OTc4NjM4LDU2MzcxNDcwNDAn\"",
+  "PersonnelNumber": "13595264-8",
+  "PrimaryContactPhoneDescription": "",
+  "PrimaryContactPhoneRoles": "Business,CC,Home,Invoice,Other,Recruit,SMS",
+  "PrimaryContactPhoneIsPrimary": "Yes",
+  "PrimaryContactPhoneCallingCode": "",
+  "PrimaryContactPhonePurpose": "Business",
+  "PrimaryPartyNumber": "000007021",
+  "PrimaryContactPhone": "988667744",
+  "PrimaryContactPhoneType": "Phone",
+  "PrimaryElectronicAddressId": "000003767",
+  "PrimaryContactPhoneExtension": ""
+}

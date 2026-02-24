@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "OriginatingLegalEntityId": "GLO",
+  "DestinationLegalEntityId": "GSF",
+  "PostInterest": "InvoiceCompany",
+  "Journal": "DInterE",
+  "DestinationDebitAccountDisplayValue": "110007318",
+  "OriginatingDebitAccountDisplayValue": "110007318",
+  "PostFine": "InvoiceCompany",
+  "DestinationCreditAccountDisplayValue": "304001120",
+  "VendorPaymentPostFinancialInterest": "InvoiceCompany",
+  "PostCurrencyExchangeGainOrLoss": "InvoiceCompany",
+  "PostCashDiscount": "InvoiceCompany",
+  "OriginatingCreditAccountDisplayValue": "304001120",
+  "VendorPaymentPostFine": "InvoiceCompany"
+}

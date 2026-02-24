@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "TaxTransRelationship": "TransactionLineAccount",
+  "AccountingCurrencyAmount": -10000,
+  "TaxTrans": 5637144577,
+  "SubledgerJournalAccountEntry": 5637144579,
+  "TransactionCurrencyAmount": 10000,
+  "TransactionCurrency": "CLP",
+  "GeneralJournalAccountEntry": 5637221827,
+  "TaxUncommitted": 0,
+  "MonetaryAmountType": "ExtendedPrice",
+  "AllocationFactor": 1
+}

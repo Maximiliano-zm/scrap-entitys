@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzEsMTsxLDIyNDsxLDEzMjQ3Jw==\"",
+  "SecurityRoleIdentifier": "BATCHJOBMANAGER",
+  "SecurityPrivilegeIdentifier": "BATCHALERTSMAINTAIN",
+  "SecurityPrivilegeName": "Mantener alertas de lotes",
+  "SecurityRoleName": "Administrador de trabajos por lotes"
+}

@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEyMTA4NjY2NzQsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Category": "LLAVE RUEDA",
+  "CategoryGroup": "LLEGADA OT",
+  "Description": "LLAVE RUEDA",
+  "Blocked": "No",
+  "CheckObservation": "No",
+  "InputType": "TIENE O NO",
+  "OnSiteRepair": "No",
+  "CheckFail": "No",
+  "CheckPass": "Yes",
+  "LineNumber": 1
+}

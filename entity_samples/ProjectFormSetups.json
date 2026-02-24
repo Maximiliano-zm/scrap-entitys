@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "SalesTaxSpecification": "None",
+  "PrintPackingSlipSpecificationsOnInvoice": "No",
+  "PrintTaxExemptNumberOnInvoice": "No",
+  "SpecifyIndexCalculation": "No",
+  "SeparateTaxExemptBalanceInForms": "No",
+  "PrePrintLevelInvoice": "BlankPaper",
+  "TotalsFirstLastPage": "First",
+  "PrintEuroAmount": "No",
+  "AssociatedPaymentAttachmentOnInvoice": "None",
+  "ItemNumberInForms": "Our",
+  "PackingSlip": 0,
+  "Invoice": 0
+}

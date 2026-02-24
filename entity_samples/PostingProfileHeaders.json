@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "PostingProfile": "ANTICIPO",
+  "IsTransactionCancelEnabled": "Yes",
+  "PostingProfileToCloseSettlement": "",
+  "Description": "ANTICIPO",
+  "IsTransactionIncludedInAutoSettlement": "Yes",
+  "AllowEmptyDimensionValue": "None"
+}

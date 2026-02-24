@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzEzNTY1NzgyMjcsNTYzNzE0NDU3Nic=\"",
+  "ID": 0,
+  "SMTPPortNumber": 587,
+  "MailerInteractiveEnabled": null,
+  "SMTPUseNTLM": "No",
+  "SMTPUserName": "notificaciones.d365fo@gamaleasing.cl",
+  "SMTPRequireSSL": "Yes",
+  "SMTPRelayServerName": "",
+  "MailerNonInteractive": "SMTP",
+  "MaximumEmailAttachmentSize": 10
+}

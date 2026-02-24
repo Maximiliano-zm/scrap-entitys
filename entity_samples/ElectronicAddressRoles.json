@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "LogisticsLocationRole_FK_Name": "Business",
+  "Type": "Phone",
+  "ElectronicAddressId": "000000001",
+  "SkipUpdateElectronicAddressRoles": "No"
+}

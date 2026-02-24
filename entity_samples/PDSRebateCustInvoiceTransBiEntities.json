@@ -1,0 +1,15 @@
+{
+  "dataAreaId": "rar",
+  "CustInvoiceTransRecId": 5637155826,
+  "SalesLineCreatedDate": "2019-08-07T12:00:00Z",
+  "SalesLinePdsExcludeFromRebate": "No",
+  "SysDataAreaId": "rar",
+  "SysRecVersion": 1,
+  "SourceKey": 5637144576,
+  "SalesLineReceiptDateRequested": "2019-08-07T12:00:00Z",
+  "SalesLinePdsItemRebateGroupId": "",
+  "SalesTablePdsRebateProgramTMAGroup": "",
+  "SalesTablePdsCustRebateGroupId": "",
+  "SalesLineShippingDateRequested": "2019-08-07T12:00:00Z",
+  "SysRowVersionNumber": 0
+}

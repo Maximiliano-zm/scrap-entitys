@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"Jzc4MTg5MzgwMiw1NjM3MTQ1MzI2Jw==\"",
+  "dataAreaId": "glo",
+  "ChargeCode": "CONVEN IVA",
+  "ChargeClassification": "Blank",
+  "CreditPostingMainAccountIdDisplayValue": "110005205",
+  "DebitPostingMainAccountIdDisplayValue": "412009190",
+  "DebitPostingMethod": "LedgerAccount",
+  "ChargeDescription": "CONVENIO IVA",
+  "WillIntrastatInvoiceValueIncludeChargeAmounts": "No",
+  "DebitPostingType": "LedgerJournal",
+  "WillIntrastatStatisticalValueIncludeChargeAmounts": "No",
+  "SalesTaxItemGroupCode": "EXE",
+  "WillSalesInvoicingProrateChargeAmounts": "No",
+  "TaxRateTypeName": "",
+  "CreditPostingMethod": "LedgerAccount",
+  "CreditPostingType": "LedgerJournal"
+}

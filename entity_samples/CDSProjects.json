@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzM2MzE5NDMzOCw1NjM3MTQ0NTc2OzAsMCc=\"",
+  "dataAreaId": "glo",
+  "ProjectID": "OS",
+  "Description": "",
+  "ProjectName": "ORDENES DE SERVICIO",
+  "ProjectGroup": "LOP",
+  "ProjectType": "TimeMaterial",
+  "CustomerAccount": "99525100-0",
+  "SourceDataID": "",
+  "ProjectedStartDate": "2019-05-10T12:00:00Z",
+  "ProjectedEndDate": "1900-01-01T12:00:00Z",
+  "ParentId": "",
+  "StartDate": "1900-01-01T12:00:00Z",
+  "EndDate": "1900-01-01T12:00:00Z",
+  "ProjectContractID": "OS-000001",
+  "DefaultDimensionDisplayValue": "-76238714\\-K-OS--",
+  "ProjectManagerPersonnelNumber": ""
+}

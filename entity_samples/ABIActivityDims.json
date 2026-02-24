@@ -1,0 +1,19 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjswLDA7MCwwOzAsMDswLDAn\"",
+  "dataAreaId": "glo",
+  "ActivityRefRecId": 5637144576,
+  "ResponsibilityDescription": "",
+  "ActivityId": "GLO-000001",
+  "ActivityPlanDescription": "",
+  "DoneByWorker": 0,
+  "StartDateTime": "2019-03-10T00:00:00Z",
+  "Closed": "No",
+  "EndDateTime": "2019-03-10T00:00:00Z",
+  "ActivityTypeDescription": "",
+  "Category": "Task",
+  "TaskPriority": "Normal",
+  "ActivityPhaseDescription": "",
+  "CreatedDateTime1": "2019-03-10T15:52:08Z",
+  "ResponsibleWorker": 0,
+  "ActualEndDateTime": "1900-01-01T00:00:00Z"
+}

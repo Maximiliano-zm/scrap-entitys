@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE1MjA3NjswLDA7MjA4NjUwMzIwNCw1NjM3MTQ2MDc2OzEsNTYzNzE0NjgyNjsxMjk2ODA4MDI3LDU2MzcxNDUzMjYn\"",
+  "PartyNumber": "000000001",
+  "Type": "Phone",
+  "Description": "",
+  "Locator": "+56227574443",
+  "IsInstantMessage": "No",
+  "IsMobilePhone": "No",
+  "CountryRegionCode": "",
+  "Purpose": "Business",
+  "LocatorExtension": "",
+  "LocationId": "000001102",
+  "IsPrimary": "No",
+  "IsPrivate": "No",
+  "RetailMarketingOptIn": "No"
+}

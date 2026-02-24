@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzE3NjE4MDg4MTIsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "TransferOrderNumber": "GLO-000000001",
+  "RequestedDeparture": "2022-12-12T18:16:31Z",
+  "RequestedArrival": "2022-12-12T18:17:54Z",
+  "WorkerResponsible_PersonnelNumber": "24780607-5",
+  "ToLocation": "652",
+  "FromLocation": "SANTIAGO",
+  "DeliveryTerms": "",
+  "DirPerson_FK_PartyNumber": "000002982",
+  "RentId": "",
+  "Notes": "",
+  "Status": "Cancelled",
+  "ModeOfDelivery": ""
+}

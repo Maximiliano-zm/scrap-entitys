@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "Voucher": "EURO-000002039",
+  "JournalNumber": "EURO-040111",
+  "LineNum": 1,
+  "LedgerAccount": "",
+  "TypeTransaction": "",
+  "PostingTypeTransaction": "Diario contable",
+  "AccountName": "ARRIENDO",
+  "DocumentDate": "2014-11-18T12:00:00Z",
+  "Debit": 2088723,
+  "AccountDisplayValue": "721001033-06-LOO1311",
+  "Credit": 0
+}

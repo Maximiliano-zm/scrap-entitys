@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NjA3Nic=\"",
+  "TemplateId": "010 - System Setup",
+  "EntityName": "Address and contact information purpose",
+  "LevelInExecutionUnit": 10,
+  "FailLevelOnError": "No",
+  "ValidationStatus": "No",
+  "FailExecutionUnitOnError": "No",
+  "ExecutionUnit": 1,
+  "SequenceInLevel": 10
+}

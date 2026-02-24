@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEyOTg2NDE2OTIsNTYzNzE0NDU3Nic=\"",
+  "Name": "BaseConfig",
+  "ProjectCategory": "Configuration",
+  "OperationType": "Import",
+  "GenerateDataPackage": "No",
+  "Description": "Configuración Inicial",
+  "TruncateEntityData": "No"
+}

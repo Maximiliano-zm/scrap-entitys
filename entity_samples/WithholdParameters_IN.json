@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzcxMzc2MTc4LDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "dat",
+  "TCSPayment": "No",
+  "TCSInvoice": "No",
+  "EnableWarningMsg": "No",
+  "TDSPayment": "No",
+  "TCSActivate": "No",
+  "CrossCompanyPayment": "No",
+  "TDSActivate": "No",
+  "TDSInvoice": "No"
+}

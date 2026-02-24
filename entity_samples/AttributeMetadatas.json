@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "AttributeName": "Html",
+  "TypeName": "HtmlDomain",
+  "XmlMetadata": "<ProductProperty IsSearchable=\"true\" IsRetrievable=\"true\" IsQueryable=\"false\" IsRefinable=\"false\" IsSortable=\"false\" IsMultiValue=\"false\" IsTokenNormalization=\"true\" IsCompleteMatch=\"true\" IsMandatory=\"false\" IsHidden=\"false\" />",
+  "XmlMetadataVersionNumber": 2
+}

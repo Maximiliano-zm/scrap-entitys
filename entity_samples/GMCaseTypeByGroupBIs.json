@@ -1,0 +1,12 @@
+{
+  "@odata.etag": "W/\"JzE2MjQ3NTQ0MzEsNTYzNzE0NDU3NjsxMjc3NzgzMjU5LDU2MzcxNDQ1NzY7MTg3NjkwMTk0MSw1NjM3MTQ3NTgwJw==\"",
+  "dataAreaId": "glo",
+  "GMRecId": 5637144576,
+  "TypeIdDescription": "SINIESTRO NO DENUNCIAD",
+  "GroupId": "SIN",
+  "GMTypeGroupWorker": "CaseGroup",
+  "TypeId": "NO_DENUNCI",
+  "GroupIdDescription": "SINIESTROS",
+  "GCInspecciones": "No",
+  "GCPSP": "Yes"
+}

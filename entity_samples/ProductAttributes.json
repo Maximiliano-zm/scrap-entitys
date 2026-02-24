@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjswLDA7MCwwOzAsMCc=\"",
+  "ProductAttributeTypeName": "HtmlDomain",
+  "AttributeName": "Html",
+  "DefaultDateTimeValue": "1900-01-01T00:00:00Z",
+  "DefaultCurrencyValue": 0,
+  "DefaultBooleanValue": "No",
+  "DefaultDecimalValue": 0,
+  "DefaultIntegerValue": 0,
+  "DefaultCurrencyCode": "",
+  "AttributeDescription": "",
+  "DefaultTextValue": "",
+  "AttributeHelpText": "",
+  "FriendlyAttributeName": "",
+  "DataType": "Text",
+  "IsEnabledAsPricingAttribute": "No"
+}

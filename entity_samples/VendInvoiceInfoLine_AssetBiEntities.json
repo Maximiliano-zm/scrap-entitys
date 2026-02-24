@@ -1,0 +1,13 @@
+{
+  "dataAreaId": "glo",
+  "VendInvoiceInfoLineRecId": 5637144576,
+  "AssetId": "",
+  "AssetGroup": "",
+  "SysRecVersion": 1,
+  "CreateFixedAsset": "No",
+  "AssetBookId": "",
+  "AssetAcquired": "No",
+  "SysDataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "AssetTransTypePurch": "Acquisition"
+}

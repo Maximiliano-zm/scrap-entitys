@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3OCc=\"",
+  "dataAreaId": "glo",
+  "TransId": "GLO-6518987",
+  "Closed": "No",
+  "FromDateTime": "2024-03-10T11:00:00Z",
+  "LocationId": "CALAMA",
+  "Qty": -1,
+  "RentItemId": "",
+  "RentDeviceId": "",
+  "SettlementTransId": "",
+  "ToDateTime": "2025-03-09T21:00:00Z",
+  "TransDateTime": "2024-03-10T11:00:00Z",
+  "TransRefId": "GLO-125414",
+  "TransType": "Rental",
+  "ReservationType": "Hard"
+}

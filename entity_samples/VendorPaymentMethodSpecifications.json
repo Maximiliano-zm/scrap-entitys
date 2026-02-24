@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzIxMDQzNTYwMzksNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "PaymentMethodName": "PE_CHILE",
+  "Name": "1",
+  "ElectronicPaymentType": "",
+  "SpecParameters": "",
+  "ElectronicPaymentSegment": "",
+  "ElectronicPaymentWay": "",
+  "ClassName": "GMVendOutPaymRecord_BancoChile",
+  "Description": "Abono en Cuenta Corriente de Banco de Chile",
+  "ElectronicPaymentValidationControl": "VendorBankAccount"
+}

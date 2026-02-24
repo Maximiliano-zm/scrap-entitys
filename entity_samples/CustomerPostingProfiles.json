@@ -1,0 +1,11 @@
+{
+  "@odata.etag": "W/\"Jzk5NzQ2OTIzLDU2MzcxNDQ1Nzcn\"",
+  "dataAreaId": "glo",
+  "PostingProfile": "CHCARTER",
+  "PostingProfileToCloseSettlement": "",
+  "Description": "CHEQUE CARTERA",
+  "IsTransactionIncludedInInterestCalculation": "Yes",
+  "IsTransactionIncludedInCollectionLetterGeneration": "Yes",
+  "IsTransactionIncludedInAutoSettlement": "Yes",
+  "AllowEmptyDimensionValue": "None"
+}

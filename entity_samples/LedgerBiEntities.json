@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "Name": "dat",
+  "ReportingCurrency": "",
+  "FiscalCalendar": 0,
+  "BudgetExchangeRateType": 0,
+  "AccountingCurrency": "",
+  "IsBudgetControlEnabled": "No",
+  "ChartOfAccounts": 0,
+  "Description": "Company accounts data",
+  "SourceKey": 5637144576,
+  "DefaultExchangeRateType": 0,
+  "ReportingCurrencyExchangeRateType": 0,
+  "PrimaryForLegalEntity": 5637144576
+}

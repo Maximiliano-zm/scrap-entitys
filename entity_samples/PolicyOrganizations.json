@@ -1,0 +1,9 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PolicyName": "Orden de Compra",
+  "PolicyType": "PurchasingPolicy",
+  "PartyNumber": "000000002",
+  "HierarchyName": "",
+  "ValidFrom": "2021-11-08T18:36:47Z",
+  "ValidTo": "2154-12-31T23:59:59Z"
+}

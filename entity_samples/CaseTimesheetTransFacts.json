@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NTM1ODsxLDU2MzcxNDU1NDAn\"",
+  "dataAreaId": "glo",
+  "CaseDate": "2019-08-07T12:00:00Z",
+  "CaseId": "OS-214014-01",
+  "CategoryId": "HRS_REAL",
+  "Currency": "CLP",
+  "CustAccount": "83156400-8",
+  "dataAreaId1": "glo",
+  "DeviceId": "JZHD53",
+  "InvoiceAccount": "83156400-8",
+  "OprId": "MC-S13-002",
+  "Posted": "Yes",
+  "PostedDate": "2019-08-07T12:00:00Z",
+  "ProjId": "PRY016055-0002",
+  "ProjTransType": "Hour",
+  "Resource": 5637145358,
+  "ResourceId": "16720575-5",
+  "ActualHours": 0.5,
+  "StandardHours": 0
+}

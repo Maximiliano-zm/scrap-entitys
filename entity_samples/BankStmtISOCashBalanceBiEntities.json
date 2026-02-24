@@ -1,0 +1,13 @@
+{
+  "dataAreaId": "glo",
+  "SourceKey": 5637145326,
+  "TypeCode": "",
+  "SysRecVersion": 1,
+  "BankStmtISOAccountStatement": 5637145326,
+  "ItemCount": 0,
+  "SysDataAreaId": "glo",
+  "BankStatementBalanceType": "Opening",
+  "CashBalanceAmount": 54263557,
+  "FundsType": "",
+  "AmountCreditDebitIndicator": "Debit"
+}

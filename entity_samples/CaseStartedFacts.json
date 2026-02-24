@@ -1,0 +1,17 @@
+{
+  "dataAreaId": "glo",
+  "ArrivalDate": "2020-06-03T12:00:00Z",
+  "CaseDate": "2019-08-06T12:00:00Z",
+  "CaseId": "OS-213801",
+  "CustAccount": "76823410-8",
+  "dataAreaId1": "glo",
+  "DeviceId": "KKPP49",
+  "EndDate": "2019-08-06T12:00:00Z",
+  "InventSiteId": "GLO",
+  "InvoiceAccount": "76823410-8",
+  "ParentId": "",
+  "ProjId": "PRY017201-0002",
+  "VendAccount": "",
+  "WorkerResponsible": 5637144590,
+  "NumberOfCasesStarted": 1
+}

@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzY0NDk3NDcxLDU2MzcxNDUzMjYn\"",
+  "dataAreaId": "GLO",
+  "DocumentId": "e3023377-9f44-4443-b31b-24be79b33e54",
+  "FileType": "",
+  "IsDefaultAttachment": "No",
+  "SalesOrderNumber": "PV-000000003",
+  "AccessRestriction": "Internal",
+  "LineCreationSequenceNumber": 1,
+  "AttachmentDescription": "CARGAR REPUESTOS",
+  "Notes": "CARGAR Y CONSUMIR PLUMILLAS DESDE BODEGA MATRIZ.",
+  "DocumentAttachmentTypeCode": "Nota",
+  "FileName": "",
+  "Attachment": null
+}

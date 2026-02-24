@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "FixedAssetGroupId": "CONSTR",
+  "ValueModelId": "FINANCIERO",
+  "AlternativeDepreciationProfileId": "",
+  "SpecialDepreciationAllocationPeriods": 0,
+  "ServiceLifeMonths": 0,
+  "ExtraordinaryDepreciationProfileId": "",
+  "SpecialDepreciationAllocationStartConvention": "FollowingFiscalYear",
+  "AcceleratedDepreciationProfileId": "",
+  "SpecialDepreciationAllocationUnit": "Yearly",
+  "DepreciationProfileId": "LINEAL",
+  "DepreciationPeriods": 600,
+  "DepreciationGroupId": "",
+  "AllowableLimitForAccumulatedDepreciation": "AcquisitionCost95",
+  "IsAssetGroupDepreciation": "No",
+  "DepreciationConvention": "None",
+  "ServiceLife": 50,
+  "CalculateDepreciation": "Yes",
+  "ServiceLifeYears": 0,
+  "AssetProRataDep_TR": "No"
+}

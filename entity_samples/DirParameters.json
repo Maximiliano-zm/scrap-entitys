@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzE5Mjg4MzQ4OCw1NjM3MTQ0NTc2Jw==\"",
+  "Key": 0,
+  "NameSequence": "FirstMiddleLast",
+  "DunsDisplayOnAddress": "No",
+  "DefaultPartyType": "Organization",
+  "EnableEditForExternallyMaintainedFields": "No",
+  "DeletePartiesWithNoRole": "No",
+  "UseDuplicateCheck": "Yes",
+  "DunsCheckUnique": "Yes",
+  "EnableSystemRelationships": "No",
+  "EnableEmailAddressFieldValidation": "No"
+}

@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PersonnelNumber": "15341418-1",
+  "LegalEntityId": "GLO",
+  "EmploymentStartDate": "2019-06-03T00:00:00Z",
+  "EmploymentEndDate": "2154-12-31T23:59:59Z",
+  "ValidFrom": "2019-06-03T00:00:00Z",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "WorkerNoticeAmount": 0,
+  "EmploymentType": "Employee",
+  "EmploymentCategoryId": "",
+  "TransitionDate": "2154-12-31T23:59:59Z",
+  "LastDateWorked": "1900-01-01T00:00:00Z",
+  "EmployerNoticeAmount": 0,
+  "EmploymentTypeId": "",
+  "ReasonCodeId": "",
+  "BenefitEmploymentStatus": "None",
+  "EmployerUnitOfNotice": "Week",
+  "AdjustedWorkerStartDate": "1900-01-01T00:00:00Z",
+  "WorkerStartDate": "1900-01-01T00:00:00Z",
+  "WorkerUnitOfNotice": "Week",
+  "PayFrequencyId": ""
+}

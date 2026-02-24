@@ -1,0 +1,17 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "TransDate": "2019-07-31T12:00:00Z",
+  "Voucher": "GLO-8000",
+  "InventTransOrigin": 5637144604,
+  "InventTransPostingType": "Physical",
+  "IsPosted": "No",
+  "ItemId": "M100-P5M-N-CIB91",
+  "PostingTypeOffset": "None",
+  "PostingType": "None",
+  "SysDataAreaId": "glo",
+  "SysRecVersion": 1,
+  "ProjId": "",
+  "SourceKey": 5637144576,
+  "TransBeginTime": "2019-08-05T01:36:26Z"
+}

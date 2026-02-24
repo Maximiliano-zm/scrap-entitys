@@ -1,0 +1,7 @@
+{
+  "@odata.etag": "W/\"JzExNzkwODIzNDQsNTYzNzE1NDM0Nic=\"",
+  "FeatureState_Name": "Dynamics.AX.Application.LeaveNano20W1TypePerTierFeature",
+  "Module": "HRM",
+  "FeatureName": "Configurar varios tipos de baja en un solo plan de bajas",
+  "FeatureState_IsEnabled": "Yes"
+}

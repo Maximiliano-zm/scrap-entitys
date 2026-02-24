@@ -1,0 +1,22 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "UserId": "",
+  "FiscalPeriodEnd": "1900-01-01T12:00:00Z",
+  "BudgetCycleTimeSpanName": "",
+  "BudgetCycleName": "",
+  "RevenueBudgetThresholdPercent": 100,
+  "ActiveForecastingProcess": "",
+  "BudgetAnalysisPeriod": "BudgetCycle",
+  "FiscalPeriodName": "",
+  "FiscalPeriodYear": "",
+  "BudgetCycleTimeSpanFiscalCalendar": "",
+  "IsDefault": "Yes",
+  "ExpenseBudgetThresholdPercent": 0,
+  "FiscalPeriodStart": "1900-01-01T12:00:00Z",
+  "OrganizationHierarchy": "",
+  "FiscalPeriodCalendar": "",
+  "ExpenseDimensionSet": "",
+  "RevenueDimensionSet": "",
+  "BudgetModelId": ""
+}

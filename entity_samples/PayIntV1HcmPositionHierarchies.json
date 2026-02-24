@@ -1,0 +1,8 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "PositionId": "000004",
+  "HierarchyTypeName": "Line",
+  "ValidFrom": "2019-08-01T04:00:00Z",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "ParentPositionId": "000005"
+}

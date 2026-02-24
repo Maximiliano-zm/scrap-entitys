@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEwODY2MTM3NzcsNTYzNzE0NDU3NjsxMzIzMDYyMDkzLDU2MzcxNDQ1NzYn\"",
+  "LocationId": "000000001",
+  "ValidFrom": "2018-11-30T17:45:25Z",
+  "IsPrivate": "No",
+  "Address": "CHL",
+  "TimeZone": null,
+  "Street": "",
+  "Latitude": 0,
+  "Description": "GAMA SERVICIOS FINANCIEROS S.A.",
+  "ValidTo": "2018-11-30T19:18:37Z",
+  "County": "",
+  "DistrictName": "",
+  "Longitude": 0,
+  "City": "",
+  "StreetNumber": "",
+  "CountryRegionId": "CHL",
+  "State": "",
+  "PostBox": "",
+  "BuildingCompliment": "",
+  "ZipCode": "",
+  "CountryRegionISOCode": "CL"
+}

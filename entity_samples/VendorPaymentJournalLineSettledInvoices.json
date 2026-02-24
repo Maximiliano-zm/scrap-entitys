@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzM4NjU5OTM5MSw1NjM3ODM0NTMwJw==\"",
+  "JournalLineCompany": "glo",
+  "JournalBatchNumber": "GLO-032319",
+  "JournalLineNumber": 1,
+  "InvoiceNumber": "630542",
+  "InvoiceCompany": "glo",
+  "InvoiceDueDate": "2020-08-23T12:00:00Z",
+  "InvoiceToPaymentCrossRate": 0,
+  "SettlementAmountInInvoiceCurrency": -196740,
+  "CashDiscountToTakeInInvoiceCurrency": 0,
+  "invoiceAccount": "84687500-K",
+  "AccountDisplayValue": "84687500\\-K"
+}

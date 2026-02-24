@@ -1,0 +1,15 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDYzMDsxLDU2MzcxNDQ1ODA7MCwwOzAsMCc=\"",
+  "Calendar": "CALENDARIO",
+  "FiscalYear": "2018",
+  "StartDate": "2018-01-01T12:00:00Z",
+  "EndDate": "2018-01-01T12:00:00Z",
+  "PeriodName": "Período 0",
+  "Quarter": "Q1",
+  "Days": 0,
+  "Comments": "",
+  "CalendarType": "Standard",
+  "Month": "Month1",
+  "Type": "Opening",
+  "ShortName": ""
+}

@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "dat",
+  "CalendarId": "24hr",
+  "WorkHours": 24,
+  "BaseWorkCalendarId": "",
+  "CalendarName": "24hr",
+  "IsSundayWorkingDay": "No",
+  "IsWednesdayWorkingDay": "No",
+  "IsFridayWorkingDay": "No",
+  "IsTuesdayWorkingDay": "No",
+  "IsMondayWorkingDay": "No",
+  "DefaultEndingTime": 0,
+  "DefaultStartingTime": 0,
+  "IsSaturdayWorkingDay": "No",
+  "IsThursdayWorkingDay": "No",
+  "WorkCalendarHolidayId": ""
+}

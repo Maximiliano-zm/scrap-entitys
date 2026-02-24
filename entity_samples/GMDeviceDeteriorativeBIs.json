@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzE1NjIxMDkxMTksNTYzNzE0NDU3OCc=\"",
+  "dataAreaId": "glo",
+  "GMRecId": 5637144578,
+  "Approved": "Yes",
+  "GMCreatedBy": "juan.pulgar",
+  "GMDeviceDeteriorativeType": "DevaluationAdjustment",
+  "GMCreatedDateTime": "2023-06-20T18:52:56Z",
+  "Value": 315333,
+  "GMModifiedBy": "juan.pulgar",
+  "AssetId": "9718",
+  "GMModifiedDateTime": "2023-06-20T18:54:41Z",
+  "Observation": "",
+  "DeviceRefId": 5637147602,
+  "DeviceName": "PARTNER COR 1.6D MT 4X2"
+}

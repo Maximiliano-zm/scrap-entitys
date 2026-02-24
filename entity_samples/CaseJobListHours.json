@@ -1,0 +1,23 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "JobListId": "LT-000001",
+  "LineNum": 1,
+  "OverrideStandardHours": "No",
+  "Txt": "",
+  "OprCategoryId": "",
+  "TriggerOnClaimOutbound": "No",
+  "MainOprId": "No",
+  "ProjLinePropertyId": "NO FACTURA",
+  "ProjCategoryId": "HRS_TEMPARIO",
+  "FinishDate": "1900-01-01T12:00:00Z",
+  "OprId": "MP-M1-000",
+  "TriggerOnClaimInbound": "No",
+  "Hours": 2.5,
+  "HoursMultiplier": 1,
+  "CancelDate": "1900-01-01T12:00:00Z",
+  "StartDate": "1900-01-01T12:00:00Z",
+  "TriggerOnCase": "No",
+  "WrkCtrCapabilityName": "",
+  "OprLinePropertyId": ""
+}

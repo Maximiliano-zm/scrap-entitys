@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nyc=\"",
+  "AccountingDistribution": 5637145331,
+  "ProjEmplTransCost": 0,
+  "ProjEmplTransSale": 0,
+  "ProjRevenueTransSale": 0,
+  "Currency": 5637144607,
+  "TaxItemGroupHeading": 5637145332,
+  "smmActivities": 0,
+  "TransactionCurrencyPrice": 0,
+  "ProjCostTransSale": 0,
+  "ProjFundingSource": 5637149085,
+  "ProjCategory": 5637144595,
+  "ProjItemTransSale": 0,
+  "ProjTable": 5637153585,
+  "TransactionCurrencyAmount": 0,
+  "ProjLineProperty": 5637144577,
+  "ProjItemTransCost": 0,
+  "TaxGroupHeading": 5637146083,
+  "ProjCostTransCost": 0
+}

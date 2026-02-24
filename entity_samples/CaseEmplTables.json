@@ -1,0 +1,20 @@
+{
+  "@odata.etag": "W/\"JzMzNTMwNDMyOCw1NjM3MTQ1MzI2Jw==\"",
+  "dataAreaId": "glo",
+  "BaseType": "External",
+  "DefaultWrkCtrId": "",
+  "DefaultCaseTypeId": "",
+  "CanViewAll": "Yes",
+  "DefaultWrkCtrGroupId": "SUCGAMA_08",
+  "PromptCustodian": "No",
+  "DefaultCaseStatus": null,
+  "HcmWorkerFinancial_PersonnelNumber": "10062619-5",
+  "HcmWorker_PersonnelNumber": "10062619-5",
+  "WorkshopLocationId": "SUCGAMA_08",
+  "DeviceLookup": "No",
+  "DefaultCasePriorityId": "NORMAL",
+  "DefaultCaseGroupId": "",
+  "HcmWorkerCoResponsible_PersonnelNumber": "10062619-5",
+  "DefaultDimensionDisplayValue": "---SCL-",
+  "DefaultPropertyId": ""
+}

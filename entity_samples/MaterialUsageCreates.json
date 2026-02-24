@@ -1,0 +1,16 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsyMDQ1MDc1NDI3LDU2MzcxNDQ1OTE7MTM4NDI1MzU5LDU2MzcyMDQ2MzQn\"",
+  "dataAreaId": "glo",
+  "ProjTransId": "GLO-000027",
+  "WarehouseId": "REP_EXTERN",
+  "CostPrice": 0,
+  "SalesUnit": "UN",
+  "ActivityNumber": "",
+  "ProjId": "PRY016425-0001",
+  "InventSiteId": "GLO",
+  "TransDate": "2019-08-06T12:00:00Z",
+  "ProductNumber": "906-025-N-PBG02",
+  "Txt": "PARABRISAS CAMIONETA INSTALADO N/I",
+  "Qty": 1,
+  "TransactionCategory": ""
+}

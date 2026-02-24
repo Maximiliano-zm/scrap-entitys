@@ -1,0 +1,18 @@
+{
+  "LegalEntity": "glo",
+  "PurchaseOrderNumber": "966953",
+  "LineNumber": 1,
+  "ItemNumber": "506-DIM-N-SEREV",
+  "PurchasePrice": 11610,
+  "CurrencyCode": "CLP",
+  "LineDiscountPercentage": 0,
+  "RequestedDeliveryDate": "2023-10-20T12:00:00Z",
+  "LineDiscountAmount": 0,
+  "PurchaseUnitSymbol": "un",
+  "WorkItemRecId": 5637705762,
+  "LineAmount": 11610,
+  "PurchasePriceQuantity": 1,
+  "ApprovalUser": "claudia.martinez",
+  "OrderedPurchaseQuantity": 1,
+  "VendorAccountNumber": "78701740-1"
+}

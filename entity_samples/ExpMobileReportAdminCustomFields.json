@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "GLO",
+  "LegalEntityId": "GLO",
+  "RefTableId": 12680,
+  "RefFieldId": 23,
+  "MethodName": "",
+  "Visibility": "Display",
+  "TableName": "",
+  "ShowInForm": "Yes",
+  "LocalisedLabelName": "Propósito",
+  "LabelName": "Propósito",
+  "FieldName": "Txt2"
+}

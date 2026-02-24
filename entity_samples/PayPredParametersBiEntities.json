@@ -1,0 +1,13 @@
+{
+  "SourceKey": 5637144576,
+  "CurrentModel": "00000000-0000-0000-0000-000000000000",
+  "FinanceInsightsExecutionId": "00000000-0000-0000-0000-000000000000",
+  "TrainingStartDate": "1900-01-01T12:00:00Z",
+  "Key": 0,
+  "SysRecVersion": 1,
+  "HasWarmupBeenStarted": "No",
+  "SysModifiedBy": "Admin",
+  "BucketLate1BoundaryDays": 30,
+  "SysModifiedDateTime": "2020-01-18T09:43:22Z",
+  "AcceptedTermsAndConditions": "No"
+}

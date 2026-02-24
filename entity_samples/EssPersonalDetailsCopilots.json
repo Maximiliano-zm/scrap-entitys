@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3NjsxNjI3NDk1MDI5LDU2MzcxNDQ1NzY7MTE0OTAxNTg2LDU2MzcxNDQ2Mjg7MTY1NTA0OTY0Niw1NjM3MTQ1MzI3Jw==\"",
+  "PositionId": "000004",
+  "DetailEffective": "2019-08-01T04:00:00Z",
+  "PositionTypeId": "",
+  "Description": "SUBGERENTE DE PLANIFICACION Y GESTION",
+  "Person": 5637149459,
+  "EmailAddress": "",
+  "DirPerson_RecId": 5637149459,
+  "JobId": "SUBGERENTE DE PLANIFICACION Y GESTION",
+  "ReportsToName": "FRANCISCO JOSÉ NAVARRO ZÁRATE",
+  "CompanyName": "GAMA LEASING OPERATIVO SPA",
+  "IsPrimaryPosition": "Yes",
+  "WorkerAssignmentEnd": "2154-12-31T23:59:59Z",
+  "DetailExpiration": "2154-12-31T23:59:59Z",
+  "PersonnelNumber": "13989977-6",
+  "WorkerAssignmentStart": "2019-08-01T04:00:00Z",
+  "Name": "ALFONSO CLAUDIO OLIVARÍ FERNANDEZ",
+  "Position": 5637144576,
+  "Worker": 5637144593
+}

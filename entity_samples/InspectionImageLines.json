@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU4Mic=\"",
+  "dataAreaId": "glo",
+  "AMInspectionImageType_Name": "CAMIONETA",
+  "AMInspectionImageType_Description": "CAMIONETA",
+  "GroupId": "",
+  "ClassId": "",
+  "ModelId": "",
+  "ItemId": "",
+  "RentDeviceId": "",
+  "ValidFrom": "2019-07-12T01:46:11Z",
+  "DeviceId": "",
+  "DeviceGroupCodeId": "",
+  "DeviceGroupId": "CAMIONETA",
+  "ValidTo": "2154-12-31T23:59:59Z",
+  "AMInspectionImage_ImageFormat": "png",
+  "AMInspectionImage_ImageName": "CAMIONETA"
+}

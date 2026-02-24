@@ -1,0 +1,13 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "gsf",
+  "ContractItemId": "CUOTAS_LEASING",
+  "ItemId": "",
+  "AMItemMajorGroupId": "",
+  "AMItemMinorGroupId": "",
+  "ItemGroupId": "",
+  "FunctionalType": "Generic",
+  "CollectedBy": "Period",
+  "UsageBracketCalcMethod": "Accumulative",
+  "SalesUnit": "Mes"
+}

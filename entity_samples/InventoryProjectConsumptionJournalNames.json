@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzczMjE1NjU4Miw1NjM3MTQ0NTgxJw==\"",
+  "dataAreaId": "glo",
+  "JournalNameId": "TAG",
+  "DefaultPostingSummationLevel": "Detail",
+  "DefaultVoucherNumberAllocationRule": "DateChange",
+  "DefaultInventoryReservationMethod": "None",
+  "DefaultJournalDescription": "CARGA DE TAG",
+  "DefaultPrivateUserGroupId": "",
+  "DefaultVoucherNumberSequenceCode": "Gest_475",
+  "DefaultVoucherNumberSelectionRule": "Post",
+  "IsPostingDeletingLinesByDefault": "No",
+  "ExcludeWarehouseInventoryUpdateLogs": "No"
+}

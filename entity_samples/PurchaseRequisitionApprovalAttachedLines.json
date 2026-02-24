@@ -1,0 +1,17 @@
+{
+  "RequisitionTableRecId": 5637170084,
+  "RequisitionLineNumber": 1,
+  "ItemNumber": "203-COL-N-COLA",
+  "PurchasePrice": 0,
+  "CurrencyCode": "CLP",
+  "LineDiscountPercentage": 0,
+  "RequestedDate": "2022-10-20T12:00:00Z",
+  "RequestedPurchaseQuantity": 1,
+  "LineDiscountAmount": 0,
+  "PurchaseUnitSymbol": "un",
+  "WorkItemRecId": 5637566651,
+  "LineAmount": 0,
+  "PurchasePriceQuantity": 1,
+  "ApprovalUser": "ivette.villablanca",
+  "VendorAccountNumber": ""
+}

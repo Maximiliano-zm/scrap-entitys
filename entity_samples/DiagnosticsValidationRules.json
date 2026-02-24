@@ -1,0 +1,10 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "ClassName": "NumberSeqUsageDiagnosticsRule",
+  "Area": "Foundation",
+  "FrameworkVersion": 1,
+  "Status": "Active",
+  "RuleDescription": "Check if a number sequence has enough available numbers.",
+  "RunFrequency": "Daily",
+  "RuleName": "Number sequence usage check"
+}

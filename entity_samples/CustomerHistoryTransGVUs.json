@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "rar",
+  "Voucher": "CCL_0000768",
+  "LineNumber": 1,
+  "AmountCurrency": -7820000,
+  "LetterID": "",
+  "DeliveryNumber": "",
+  "Currency": "CLP",
+  "SecuenceNumber": "0",
+  "LastVoucher": "GVU-10000814",
+  "TransTypeValue": "Pago",
+  "TransDate": "2018-09-30T12:00:00Z",
+  "Balance": 0,
+  "DocumentCode": "",
+  "Status": "Ninguno",
+  "Invoice": ""
+}

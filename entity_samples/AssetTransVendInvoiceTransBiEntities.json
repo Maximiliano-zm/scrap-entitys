@@ -1,0 +1,17 @@
+{
+  "dataAreaId": "glo",
+  "VendInvoiceInfoLine": 5637302884,
+  "AssetTransVoucher": "FCR-110010680",
+  "AssetTransDate": "2020-01-20T12:00:00Z",
+  "VendInvoiceTrans": 0,
+  "AssetBook": 0,
+  "InvoiceDate": "2020-01-20T12:00:00Z",
+  "SysRecVersion": 1,
+  "InvoiceId": "192156",
+  "SysDataAreaId": "glo",
+  "SourceKey": 5637144576,
+  "AssetTrans": 0,
+  "LedgerJournalTrans": 0,
+  "CreditNotePurchLine": 0,
+  "VendTransVoucher": "FCR-110010680"
+}

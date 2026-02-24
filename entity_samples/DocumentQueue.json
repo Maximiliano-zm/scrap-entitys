@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzgxNTUyMzIyMCw1NjM3MTQ0NTc2Jw==\"",
+  "dataAreaId": "glo",
+  "DocumentId": "{E5468A1A-4684-4346-816C-8BDBA3C6191C}",
+  "CheckSum": "",
+  "CorrelationId": "",
+  "Status": "Finished",
+  "MessageId": "",
+  "Description": "@AGP:GPGVIV068",
+  "DocumentDateTime": "2019-08-04T10:04:59Z",
+  "Direction": "Inbound",
+  "DocumentTypeId": "CaseJob",
+  "Filename": "Maintenance job lists.csv"
+}

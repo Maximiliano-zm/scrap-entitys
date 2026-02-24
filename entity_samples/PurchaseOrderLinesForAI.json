@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzkzMDY4ODEwLDU2MzcxNDQ1NzYn\"",
+  "dataAreaId": "glo",
+  "PurchaseOrderNumber": "799600",
+  "LineNumber": 1,
+  "PurchaseUnitSymbol": "UN",
+  "PurchaseOrderLineStatus": "Invoiced",
+  "VendorAccountNumber": "76269056-K",
+  "ItemNumber": "900-MOP-N-00000",
+  "IsDeleted": "No",
+  "ConfirmedShippingDate": "1900-01-01T12:00:00Z",
+  "ConfirmedDeliveryDate": "1900-01-01T12:00:00Z",
+  "OrderedPurchaseQuantity": 150,
+  "RequestedDeliveryDate": "2019-08-06T12:00:00Z",
+  "PurchasePrice": 18000,
+  "PurchasePriceQuantity": 1,
+  "PurchaseType": "Purch"
+}

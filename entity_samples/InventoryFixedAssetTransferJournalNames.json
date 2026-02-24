@@ -1,0 +1,14 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE0NDU3OCc=\"",
+  "dataAreaId": "glo",
+  "JournalNameId": "DAF",
+  "DefaultPostingSummationLevel": "Detail",
+  "DefaultVoucherNumberAllocationRule": "DateChange",
+  "DefaultInventoryReservationMethod": "None",
+  "DefaultJournalDescription": "DIARIO ACTIVO FIJO",
+  "DefaultPrivateUserGroupId": "",
+  "DefaultVoucherNumberSequenceCode": "Gest_475",
+  "DefaultVoucherNumberSelectionRule": "Post",
+  "IsPostingDeletingLinesByDefault": "No",
+  "ExcludeWarehouseInventoryUpdateLogs": "No"
+}

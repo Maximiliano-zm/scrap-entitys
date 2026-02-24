@@ -1,0 +1,21 @@
+{
+  "@odata.etag": "W/\"JzIwNTg3MTU5NTgsNTYzNzE0NDU3Nic=\"",
+  "dataAreaId": "glo",
+  "SalesId": "PV-000000001",
+  "SalesGroup": "",
+  "CustGroup": "CLI_NAC",
+  "ReceiptDateRequested": "2019-08-06T12:00:00Z",
+  "ProjId": "PRY017201-0002",
+  "ShippingDateConfirmed": "1900-01-01T12:00:00Z",
+  "TaxGroup": "NAC",
+  "PurchId": "",
+  "CustAccount": "76823410-8",
+  "PriceGroupId": "",
+  "SalesPoolId": "",
+  "SalesStatusName": "Invoiced",
+  "QuotationId": "",
+  "ReceiptDateConfirmed": "1900-01-01T12:00:00Z",
+  "DeliveryName": "FEDERAL SEGURIDAD MOVIL S.A.",
+  "DeliveryDate": "2019-08-06T12:00:00Z",
+  "SalesStatus": "Invoiced"
+}

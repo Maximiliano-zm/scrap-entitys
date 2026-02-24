@@ -1,0 +1,18 @@
+{
+  "@odata.etag": "W/\"JzEsNTYzNzE1MDU3Njs1OTg3MzE1NTQsNTYzNzE3MjMyNic=\"",
+  "dataAreaId": "glo",
+  "TransId": "GLO-053589",
+  "ProjInvoiceEmplRecId": 5637150576,
+  "InvoiceDate": "2019-09-25T12:00:00Z",
+  "DataArea": "glo",
+  "TaxAmount": 0,
+  "TransDate": "2019-09-02T12:00:00Z",
+  "ProjInvoiceEmplTableId": 4288,
+  "SalesPrice": 0,
+  "LedgerVoucher": "GLO-180001340",
+  "ProjInvoiceId": "REP-33-000119661",
+  "Txt": "MANTENIMIENTO CHAPA DE PUERTA",
+  "LineAmount": 0,
+  "Qty": 0.7,
+  "TaxGroupId": "NAC"
+}
